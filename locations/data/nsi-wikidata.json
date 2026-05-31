@@ -1,9 +1,9 @@
 {
 	"_meta": {
-		"generated": "2026-05-15T14:45:12.384Z",
-		"hash": "19d489c59b9c27176b4a9aa6fa39aa71",
-		"url": "https://cdn.jsdelivr.net/npm/name-suggestion-index@7.2.20260515/dist/wikidata/wikidata.json",
-		"version": "7.2.20260515"
+		"generated": "2026-05-30T15:58:55.628Z",
+		"hash": "e06399cdf04975b3b68949a2c41e04a2",
+		"url": "https://cdn.jsdelivr.net/npm/name-suggestion-index@7.2.20260530/dist/wikidata/wikidata.json",
+		"version": "7.2.20260530"
 	},
 	"wikidata": {
 		"Q1000": {
@@ -369,9 +369,6 @@
 				"website": "https://www.street-shoes.com"
 			},
 			"label": "Street Shoes",
-			"logos": {
-				"facebook": "https://graph.facebook.com/mystreetshoes/picture?type=large"
-			},
 			"officialWebsites": [
 				"https://www.street-shoes.com"
 			]
@@ -774,7 +771,7 @@
 			]
 		},
 		"Q100406310": {
-			"description": "German fast food chain serving asian food",
+			"description": "German fast food chain serving Asian food",
 			"identities": {
 				"facebook": "asiahung.Restaurants",
 				"website": "https://www.asiahung.de/"
@@ -1107,9 +1104,13 @@
 		"Q100707270": {
 			"description": "County in Norway",
 			"identities": {
+				"facebook": "Agderfylke",
 				"website": "https://agderfk.no/"
 			},
 			"label": "Agder County Municipality",
+			"logos": {
+				"facebook": "https://graph.facebook.com/Agderfylke/picture?type=large"
+			},
 			"officialWebsites": [
 				"https://agderfk.no/"
 			]
@@ -1409,7 +1410,7 @@
 				"twitter": "BLMNational",
 				"website": "https://blm.gov"
 			},
-			"label": "Bureau of Land Management",
+			"label": "United States Bureau of Land Management",
 			"logos": {
 				"facebook": "https://graph.facebook.com/BLMNational/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo of the United States Bureau of Land Management.svg"
@@ -10527,7 +10528,8 @@
 			},
 			"label": "Kronans Apotek",
 			"logos": {
-				"facebook": "https://graph.facebook.com/KronansApotek/picture?type=large"
+				"facebook": "https://graph.facebook.com/KronansApotek/picture?type=large",
+				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FKronans%20Apotek%20logo.png&width=150"
 			},
 			"officialWebsites": [
 				"https://www.kronansapotek.se"
@@ -11282,7 +11284,8 @@
 			},
 			"label": "Athleta Inc",
 			"logos": {
-				"facebook": "https://graph.facebook.com/Athleta/picture?type=large"
+				"facebook": "https://graph.facebook.com/Athleta/picture?type=large",
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Athleta logo.svg"
 			},
 			"officialWebsites": [
 				"https://athleta.gap.com/"
@@ -11475,6 +11478,7 @@
 		"Q10580005": {
 			"description": "Finnish private healthcare company",
 			"identities": {
+				"instagram": "mehilainenoy",
 				"website": "https://www.mehilainen.fi"
 			},
 			"label": "Mehil\u00e4inen",
@@ -14178,14 +14182,15 @@
 			"description": "network of medical biology laboratories in mainland France",
 			"identities": {
 				"facebook": "EurofinsBiologieMedicaleFR",
-				"website": "https://www.eurofins-biologie-medicale.com/"
+				"website": "https://www.biomed.eurofins.com/fr/"
 			},
 			"label": "Eurofins Biolab",
 			"logos": {
 				"facebook": "https://graph.facebook.com/EurofinsBiologieMedicaleFR/picture?type=large"
 			},
 			"officialWebsites": [
-				"https://www.eurofins-biologie-medicale.com/"
+				"https://www.eurofins-biologie-medicale.com/",
+				"https://www.biomed.eurofins.com/fr/"
 			]
 		},
 		"Q106842053": {
@@ -14393,6 +14398,7 @@
 			},
 			"label": "Vereinigte Stadtwerke",
 			"logos": {
+				"facebook": "https://graph.facebook.com/VereinigteStadtwerkeVerbund/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Vereinigte Stadtwerke logo.svg"
 			},
 			"officialWebsites": [
@@ -14563,13 +14569,20 @@
 		"Q106940660": {
 			"description": "Norwegian hairdresser chain",
 			"identities": {
-				"facebook": "cuttersglobal",
+				"facebook": "cuttersfinland",
 				"instagram": "cutters",
-				"website": "https://www.cutters.no/"
+				"tiktok": "cutters_finland",
+				"website": "https://cutters.se/en"
 			},
 			"label": "Cutters",
+			"logos": {
+				"facebook": "https://graph.facebook.com/cuttersfinland/picture?type=large"
+			},
 			"officialWebsites": [
-				"https://www.cutters.no/"
+				"https://www.cutters.no/",
+				"https://cutters.fi/",
+				"https://cutters.se/",
+				"https://cutters.se/en"
 			]
 		},
 		"Q106947294": {
@@ -14829,14 +14842,18 @@
 			]
 		},
 		"Q107113639": {
-			"description": "German furniture retail chain",
+			"description": "Dutch furniture retail chain",
 			"identities": {
-				"facebook": "seatsandsofas.deutschland",
-				"website": "https://www.seatsandsofas.be"
+				"facebook": "seatsandsofas.be",
+				"instagram": "seats_sofas_de",
+				"linkedin": "seats-and-sofas",
+				"tiktok": "seatsandsofas_de",
+				"website": "https://www.seatsandsofas.be",
+				"youtube": "UC6A7ylkZRNMYrxv7WbiTAuA"
 			},
 			"label": "Seats and Sofas",
 			"logos": {
-				"facebook": "https://graph.facebook.com/seatsandsofas.deutschland/picture?type=large"
+				"facebook": "https://graph.facebook.com/seatsandsofas.be/picture?type=large"
 			},
 			"officialWebsites": [
 				"https://www.seatsandsofas.de/",
@@ -15261,7 +15278,7 @@
 			},
 			"label": "FiberCop",
 			"logos": {
-				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/FiberCop Logo.svg"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/FiberCop logo (2025-present).svg"
 			},
 			"officialWebsites": [
 				"https://www.fibercop.com/",
@@ -15663,8 +15680,13 @@
 		},
 		"Q107352347": {
 			"description": "French energy company",
+			"identities": {
+				"website": "https://www.strasbourg-electricite-reseaux.fr/"
+			},
 			"label": "Strasbourg \u00c9lectricit\u00e9 R\u00e9seaux",
-			"officialWebsites": []
+			"officialWebsites": [
+				"https://www.strasbourg-electricite-reseaux.fr/"
+			]
 		},
 		"Q1073540": {
 			"description": "Chinese state-owned telecommunication company",
@@ -15884,7 +15906,7 @@
 				"facebook": "https://graph.facebook.com/MIXUECAMBODIA/picture?type=large"
 			},
 			"officialWebsites": [
-				"https://mxbc.com/",
+				"https://www.mxbc.com/",
 				"https://mixuemenus.org/"
 			]
 		},
@@ -16011,6 +16033,24 @@
 			"officialWebsites": [
 				"https://www.rontec.com/",
 				"https://rontec-servicestations.co.uk/"
+			]
+		},
+		"Q107463014": {
+			"description": "electric bicycle and scooter rental company",
+			"identities": {
+				"facebook": "ridedott",
+				"instagram": "ridedott",
+				"linkedin": "wearedott",
+				"twitter": "Dott",
+				"website": "https://ridedott.com/"
+			},
+			"label": "Dott",
+			"logos": {
+				"facebook": "https://graph.facebook.com/ridedott/picture?type=large",
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Dott logo black.svg"
+			},
+			"officialWebsites": [
+				"https://ridedott.com/"
 			]
 		},
 		"Q107463316": {
@@ -16187,19 +16227,19 @@
 			"description": "Petroleum industry distribution",
 			"identities": {
 				"facebook": "giap.net",
-				"website": "https://giap.net",
+				"instagram": "giap_gm",
+				"linkedin": "g.i.a.p.-s.r.l.",
+				"website": "https://www.giap.net/",
 				"youtube": "UC3mVnWFsBvYDsEMAmazjMcQ",
 				"youtubeHandle": "g.i.a.p.2768"
 			},
-			"label": "Giap (fuels)",
-			"locationInfoWebsites": [
-				"https://giap.net/trova-le-stazioni/"
-			],
+			"label": "Giap",
 			"logos": {
-				"facebook": "https://graph.facebook.com/giap.net/picture?type=large"
+				"facebook": "https://graph.facebook.com/giap.net/picture?type=large",
+				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FGiap%20logo.png&width=150"
 			},
 			"officialWebsites": [
-				"https://giap.net"
+				"https://www.giap.net/"
 			]
 		},
 		"Q107610595": {
@@ -17542,15 +17582,18 @@
 			"description": "International fashion house",
 			"identities": {
 				"facebook": "karllagerfeld",
-				"website": "https://www.karllagerfeld.com/"
+				"instagram": "karllagerfeld",
+				"linkedin": "karl-lagerfeld",
+				"tiktok": "karllagerfeld",
+				"website": "https://www.karllagerfeld.com/",
+				"youtube": "UC-eakROqaDB3ntsM9TH9orw"
 			},
 			"label": "Karl Lagerfeld",
 			"logos": {
 				"facebook": "https://graph.facebook.com/karllagerfeld/picture?type=large"
 			},
 			"officialWebsites": [
-				"https://www.karllagerfeld.com/",
-				"https://www.karl.com/"
+				"https://www.karllagerfeld.com/"
 			]
 		},
 		"Q108024323": {
@@ -18526,7 +18569,7 @@
 		"Q108210209": {
 			"description": "spicy hot pot chain restaurant from China",
 			"identities": {
-				"website": "https://daitengen.com/"
+				"website": "http://www.ygfchina.com/"
 			},
 			"label": "YGF Malatang",
 			"officialWebsites": [
@@ -19666,9 +19709,6 @@
 				"website": "https://www.habitat.org/restores"
 			},
 			"label": "Habitat for Humanity ReStore",
-			"logos": {
-				"facebook": "https://graph.facebook.com/habitat/picture?type=large"
-			},
 			"officialWebsites": [
 				"https://www.habitat.org/restores"
 			]
@@ -19807,6 +19847,9 @@
 				"website": "http://www.bus.es"
 			},
 			"label": "Spanish intercity buses",
+			"locationInfoWebsites": [
+				"https://apps.fomento.gob.es/portalsitranbus/Mapa.jsp?modulo=General"
+			],
 			"logos": {
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo BusES 2026.svg"
 			},
@@ -21925,7 +21968,7 @@
 			]
 		},
 		"Q10887049": {
-			"description": "Taiwanese English cram school chain",
+			"description": "English cram school chain in Taiwan",
 			"identities": {
 				"youtube": "UCGM1DyHynIU0FU6PDnHKWUg",
 				"youtubeHandle": "joy97456687"
@@ -22675,6 +22718,8 @@
 		"Q108964742": {
 			"description": "sports club",
 			"identities": {
+				"facebook": "349591999448631",
+				"instagram": "djk_schweinfurt",
 				"website": "https://www.djk-schweinfurt.de"
 			},
 			"label": "DJK Schweinfurt",
@@ -22937,7 +22982,6 @@
 			"identities": {
 				"website": "http://www.zhbit.com/"
 			},
-			"label": "Beijing Institute of Technology, Zhuhai",
 			"officialWebsites": [
 				"http://www.zhbit.com/"
 			]
@@ -25930,9 +25974,11 @@
 			]
 		},
 		"Q109653563": {
+			"description": "Japanese izakaya chain",
 			"identities": {
 				"website": "https://www.oizumifoods.co.jp/wan/"
 			},
+			"label": "Kuimono Ya Wan",
 			"officialWebsites": [
 				"https://www.oizumifoods.co.jp/wan/"
 			]
@@ -28342,47 +28388,14 @@
 				"https://yardsalepizza.com/"
 			]
 		},
-		"Q110066889": {
-			"description": "Romanian supermarket chain",
-			"identities": {
-				"facebook": "SupecoRomania",
-				"website": "https://www.supeco.ro",
-				"youtube": "UCtFkCCvjq6MEFAkgKPfoN2A",
-				"youtubeHandle": "supecoromania"
-			},
-			"label": "Supeco",
-			"locationInfoWebsites": [
-				"https://www.supeco.ro/magazine/"
-			],
-			"logos": {
-				"facebook": "https://graph.facebook.com/SupecoRomania/picture?type=large"
-			},
-			"officialWebsites": [
-				"https://www.supeco.ro"
-			]
-		},
-		"Q110067041": {
-			"description": "Spanish supermarket chain",
-			"identities": {
-				"facebook": "Supeco",
-				"website": "http://www.supeco.es"
-			},
-			"label": "Supeco",
-			"logos": {
-				"facebook": "https://graph.facebook.com/Supeco/picture?type=large"
-			},
-			"officialWebsites": [
-				"http://www.supeco.es"
-			]
-		},
 		"Q110067293": {
-			"description": "French supermarket chain",
+			"description": "supermarket brand of the Carrefour Group",
 			"identities": {
 				"facebook": "SupecoFR",
 				"linkedin": "supeco-france",
 				"website": "https://www.supeco.fr"
 			},
-			"label": "supeco",
+			"label": "Supeco",
 			"locationInfoWebsites": [
 				"https://www.supeco.fr/content/7-vos-magasins"
 			],
@@ -28821,9 +28834,6 @@
 			"locationInfoWebsites": [
 				"https://locations.willamettedental.com/"
 			],
-			"logos": {
-				"facebook": "https://graph.facebook.com/WillametteDentalGroupAdmin/picture?type=large"
-			},
 			"officialWebsites": [
 				"https://willamettedental.com/"
 			]
@@ -31714,10 +31724,14 @@
 			]
 		},
 		"Q11060757": {
+			"description": "Japanese supermarket chain",
 			"identities": {
 				"website": "https://www.heiwado.jp/"
 			},
 			"label": "Heiwado",
+			"logos": {
+				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FHeiwado%20Co.%2C%20Ltd.%20Logo.png&width=150"
+			},
 			"officialWebsites": [
 				"https://www.heiwado.jp/"
 			]
@@ -32424,11 +32438,12 @@
 			"identities": {
 				"facebook": "RideTCRTA",
 				"instagram": "ridetcrta",
-				"website": "https://www.tcrtacares.com/"
+				"website": "https://ridetc.org/"
 			},
-			"label": "Tulare County Regional Transit Agency",
+			"label": "RIDE Tulare County",
 			"officialWebsites": [
-				"https://www.tcrtacares.com/"
+				"https://www.tcrtacares.com/",
+				"https://ridetc.org/"
 			]
 		},
 		"Q110722964": {
@@ -33662,7 +33677,7 @@
 			"identities": {
 				"website": "https://inpost.co.uk/parcel-lockers"
 			},
-			"label": "InPost Locker",
+			"label": "InPost locker",
 			"logos": {
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/InPost logo.svg"
 			},
@@ -34285,14 +34300,15 @@
 				"facebook": "earlysettlerfurnitureAU",
 				"instagram": "earlysettlerfurniture",
 				"pinterest": "early_settler",
-				"website": "https://earlysettler.com.au/"
+				"website": "https://earlysettler.co.nz/"
 			},
 			"label": "Early Settler",
 			"logos": {
 				"facebook": "https://graph.facebook.com/earlysettlerfurnitureAU/picture?type=large"
 			},
 			"officialWebsites": [
-				"https://earlysettler.com.au/"
+				"https://earlysettler.com.au/",
+				"https://earlysettler.co.nz/"
 			]
 		},
 		"Q111080640": {
@@ -35151,10 +35167,12 @@
 		"Q111223030": {
 			"description": "Bike share system in Ireland",
 			"identities": {
+				"facebook": "TransportforIreland",
 				"website": "https://www.bikeshare.ie/"
 			},
 			"label": "TFI Bikes",
 			"logos": {
+				"facebook": "https://graph.facebook.com/TransportforIreland/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FTFI---Bike-Share-logo-Green.png&width=150"
 			},
 			"officialWebsites": [
@@ -35432,13 +35450,16 @@
 		"Q11131335": {
 			"description": "chain of breakfast restaurants in Taiwan",
 			"identities": {
-				"facebook": "230903596538"
+				"facebook": "230903596538",
+				"website": "https://www.soymilk.com.tw/"
 			},
 			"label": "Yonghe Soy Milk",
 			"logos": {
 				"facebook": "https://graph.facebook.com/230903596538/picture?type=large"
 			},
-			"officialWebsites": []
+			"officialWebsites": [
+				"https://www.soymilk.com.tw/"
+			]
 		},
 		"Q11132113": {
 			"description": "Taiwanese real estate company",
@@ -36479,6 +36500,21 @@
 				"https://www.onezotea.com"
 			]
 		},
+		"Q11153709": {
+			"description": "Chinese style restaurant in Hong Kong with overseas branches",
+			"identities": {
+				"facebook": "TimHoWanDimSumSpecialistHK",
+				"instagram": "timhowan_sg",
+				"website": "http://www.timhowan.com"
+			},
+			"label": "Tim Ho Wan",
+			"logos": {
+				"facebook": "https://graph.facebook.com/TimHoWanDimSumSpecialistHK/picture?type=large"
+			},
+			"officialWebsites": [
+				"http://www.timhowan.com"
+			]
+		},
 		"Q111540507": {
 			"description": "German beverage retailer",
 			"identities": {
@@ -36989,7 +37025,6 @@
 				"https://www.gwm.co.za/dealerships"
 			],
 			"logos": {
-				"facebook": "https://graph.facebook.com/GreatWallMotorGlobal/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/GWM 2025 logo.svg"
 			},
 			"officialWebsites": [
@@ -38068,7 +38103,7 @@
 			]
 		},
 		"Q111951487": {
-			"description": "New Zealand and Australian paint store chain.",
+			"description": "New Zealand and Australian paint store chain",
 			"identities": {
 				"facebook": "Resene",
 				"instagram": "resenecolour",
@@ -40064,18 +40099,19 @@
 		"Q1124060": {
 			"description": "Spanish energy company",
 			"identities": {
-				"facebook": "EnagasOficiall",
+				"facebook": "EnagasOficial",
 				"twitter": "enagas",
-				"website": "http://www.enagas.com",
+				"website": "https://www.enagas.es/",
 				"youtube": "UC1gEGcl-G7p8INsNKe9YZyg",
 				"youtubeHandle": "enagasoficial"
 			},
 			"label": "Enag\u00e1s",
 			"logos": {
+				"facebook": "https://graph.facebook.com/EnagasOficial/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Enagas.svg"
 			},
 			"officialWebsites": [
-				"http://www.enagas.com"
+				"https://www.enagas.es/"
 			]
 		},
 		"Q112406961": {
@@ -40230,7 +40266,7 @@
 			"identities": {
 				"linkedin": "skylark-group-jp",
 				"twitter": "skylark_reco",
-				"website": "https://www.skylark.co.jp/",
+				"website": "https://corp.skylark.co.jp/",
 				"youtube": "UCFM8HWIzSKnNWNkGH6kJcWQ"
 			},
 			"label": "Skylark Holdings",
@@ -40238,7 +40274,7 @@
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/\u3059\u304b\u3044\u3089\u30fc\u304f\u30ed\u30b4svg.svg"
 			},
 			"officialWebsites": [
-				"https://www.skylark.co.jp/"
+				"https://corp.skylark.co.jp/"
 			]
 		},
 		"Q112543637": {
@@ -41670,7 +41706,8 @@
 			"identities": {
 				"instagram": "yellowhat_ltd",
 				"twitter": "yellowhat_ltd",
-				"website": "https://www.yellowhat.jp/"
+				"website": "https://www.yellowhat.jp/",
+				"youtube": "UCiFf1G3XvWaxVi2AuImXIHA"
 			},
 			"label": "Yellow Hat",
 			"officialWebsites": [
@@ -46293,7 +46330,7 @@
 				"facebook": "darwinapl",
 				"website": "https://darwina.pl/"
 			},
-			"label": "Darwina.pl",
+			"label": "DARWINA.PL",
 			"officialWebsites": [
 				"https://darwina.pl/"
 			]
@@ -47729,26 +47766,6 @@
 			"label": "UKA",
 			"officialWebsites": [
 				"http://www.uka-gruppe.de"
-			]
-		},
-		"Q113465154": {
-			"description": "Italian utility company",
-			"identities": {
-				"facebook": "AceaGruppo",
-				"instagram": "aceagruppo",
-				"linkedin": "acea-spa",
-				"twitter": "aceagruppo",
-				"website": "https://gruppo.acea.it/",
-				"youtube": "UCpQcqxYici8AXu6-JJJ1-Ow",
-				"youtubeHandle": "aceagruppo"
-			},
-			"label": "Acea",
-			"logos": {
-				"facebook": "https://graph.facebook.com/AceaGruppo/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FLogo-acea-2024.png&width=150"
-			},
-			"officialWebsites": [
-				"https://gruppo.acea.it/"
 			]
 		},
 		"Q113465226": {
@@ -51877,7 +51894,7 @@
 			"label": "Grupo Elektra",
 			"logos": {
 				"facebook": "https://graph.facebook.com/Elektra.mx/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FMural%20Elektra.JPG&width=150"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Grupo Elektra logo.svg"
 			},
 			"officialWebsites": [
 				"http://www.grupoelektra.com.mx/",
@@ -53020,7 +53037,7 @@
 				"youtube": "UC4W64avFlyr1xOHqn3GCHwg",
 				"youtubeHandle": "lidlsrbija"
 			},
-			"label": "Lidl Serbia",
+			"label": "Lidl Srbija",
 			"logos": {
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Lidl-Logo.svg"
 			},
@@ -53459,7 +53476,7 @@
 				"facebook": "enerpetrolisrl",
 				"instagram": "enerpetroli",
 				"linkedin": "enerpetroli-s.r.l.",
-				"website": "https://www.enerpetroli.it/"
+				"website": "http://www.enerpetroli.it/"
 			},
 			"label": "Enerpetroli",
 			"logos": {
@@ -53467,7 +53484,7 @@
 				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FLogo%20Enerpetroli.jpg&width=150"
 			},
 			"officialWebsites": [
-				"https://www.enerpetroli.it/"
+				"http://www.enerpetroli.it/"
 			]
 		},
 		"Q114647790": {
@@ -56443,7 +56460,8 @@
 			},
 			"label": "NTT East",
 			"logos": {
-				"facebook": "https://graph.facebook.com/NTTeast/picture?type=large"
+				"facebook": "https://graph.facebook.com/NTTeast/picture?type=large",
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/NTT East 2025.svg"
 			},
 			"officialWebsites": [
 				"https://www.ntt-east.co.jp/"
@@ -57960,7 +57978,13 @@
 		},
 		"Q115594794": {
 			"description": "Pub brand owned by Greene King in the United Kingdom",
+			"identities": {
+				"facebook": "PubPartners"
+			},
 			"label": "Hive Pubs",
+			"logos": {
+				"facebook": "https://graph.facebook.com/PubPartners/picture?type=large"
+			},
 			"officialWebsites": []
 		},
 		"Q115598077": {
@@ -59717,11 +59741,11 @@
 		"Q115955849": {
 			"description": "renewable energy company",
 			"identities": {
-				"linkedin": "ventient-energy",
+				"linkedin": "nadaralivingenergy",
 				"twitter": "ventientenergy",
 				"website": "https://www.ventientenergy.com/"
 			},
-			"label": "Ventient Energy",
+			"label": "Nadara",
 			"officialWebsites": [
 				"https://www.ventientenergy.com/"
 			]
@@ -61012,8 +61036,8 @@
 				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FHGI-Logo-Color%20HR.png&width=150"
 			},
 			"officialWebsites": [
-				"https://hiltongardeninn3.hilton.com",
-				"https://www.hilton.com/en/hilton-garden-inn/"
+				"https://www.hilton.com/en/hilton-garden-inn/",
+				"https://hiltongardeninn3.hilton.com"
 			]
 		},
 		"Q11628761": {
@@ -61821,13 +61845,16 @@
 		"Q116474020": {
 			"description": "operator of sports facilities owned by the City of Zagreb, Croatia",
 			"identities": {
-				"facebook": "spmladost",
+				"facebook": "sportskiobjektizagreb",
 				"website": "https://www.sportskiobjekti.hr"
 			},
 			"label": "Sportski park Mladost",
 			"locationInfoWebsites": [
 				"https://www.sportskiobjekti.hr/objekti/14"
 			],
+			"logos": {
+				"facebook": "https://graph.facebook.com/sportskiobjektizagreb/picture?type=large"
+			},
 			"officialWebsites": [
 				"https://www.sportskiobjekti.hr"
 			]
@@ -64069,9 +64096,6 @@
 				"website": "http://www.torikizoku.co.jp/"
 			},
 			"label": "Torikizoku",
-			"logos": {
-				"facebook": "https://graph.facebook.com/torikizoku/picture?type=large"
-			},
 			"officialWebsites": [
 				"http://www.torikizoku.co.jp/"
 			]
@@ -67330,6 +67354,24 @@
 				"https://app.payuca.com"
 			]
 		},
+		"Q117306689": {
+			"description": "Caf\u00e9 and Porridge chain in Germany.",
+			"identities": {
+				"facebook": "Haferkater",
+				"instagram": "haferkater",
+				"website": "https://haferkater.com"
+			},
+			"label": "Haferkater",
+			"locationInfoWebsites": [
+				"https://haferkater.com/stores/"
+			],
+			"logos": {
+				"facebook": "https://graph.facebook.com/Haferkater/picture?type=large"
+			},
+			"officialWebsites": [
+				"https://haferkater.com"
+			]
+		},
 		"Q117306739": {
 			"description": "Bulgarian shop for pet food and toys",
 			"identities": {
@@ -68230,9 +68272,6 @@
 				"website": "https://www.barandblock.co.uk/en-gb"
 			},
 			"label": "Bar + Block",
-			"logos": {
-				"facebook": "https://graph.facebook.com/barandblock/picture?type=large"
-			},
 			"officialWebsites": [
 				"https://www.barandblock.co.uk/en-gb"
 			]
@@ -68304,9 +68343,10 @@
 		"Q117610578": {
 			"description": "French auto repair shop",
 			"identities": {
+				"facebook": "Autoprimo-France",
 				"website": "http://www.autoprimo.com/"
 			},
-			"label": "AUTOPRIMO",
+			"label": "Autoprimo",
 			"officialWebsites": [
 				"http://www.autoprimo.com/"
 			]
@@ -72062,7 +72102,13 @@
 		},
 		"Q118555096": {
 			"description": "municipal government of Saint-Paul-l\u00e8s-Dax, France",
+			"identities": {
+				"facebook": "saintpaullesdax"
+			},
 			"label": "municipality of Saint-Paul-l\u00e8s-Dax",
+			"logos": {
+				"facebook": "https://graph.facebook.com/saintpaullesdax/picture?type=large"
+			},
 			"officialWebsites": []
 		},
 		"Q118555147": {
@@ -72871,6 +72917,7 @@
 		"Q11870854": {
 			"description": "Finnish energy company",
 			"identities": {
+				"instagram": "kemijoki_oy",
 				"twitter": "KemijokiOy",
 				"website": "https://www.kemijoki.fi/"
 			},
@@ -73538,6 +73585,7 @@
 			"description": "Finnish private healthcare company",
 			"identities": {
 				"facebook": "Terveystalo",
+				"instagram": "terveystalo",
 				"linkedin": "suomen-terveystalo-oy",
 				"twitter": "Terveystalo",
 				"website": "https://www.terveystalo.com/en/"
@@ -73947,6 +73995,7 @@
 			"description": "Italian gas station chain",
 			"identities": {
 				"facebook": "RetitaliaSpa",
+				"instagram": "retitalia_spa",
 				"linkedin": "retitalia-spa",
 				"website": "https://www.retitalia.eu/",
 				"youtube": "UC-zRRM2EWloS1_yMVUMW0MA",
@@ -73954,7 +74003,8 @@
 			},
 			"label": "Retitalia",
 			"logos": {
-				"facebook": "https://graph.facebook.com/RetitaliaSpa/picture?type=large"
+				"facebook": "https://graph.facebook.com/RetitaliaSpa/picture?type=large",
+				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FRetitalia%20logo.png&width=150"
 			},
 			"officialWebsites": [
 				"https://www.retitalia.eu/"
@@ -74899,6 +74949,23 @@
 				"https://fyidoctors.com/"
 			]
 		},
+		"Q11958427": {
+			"description": "Norwegian listed sports clothing chain",
+			"identities": {
+				"facebook": "antonsport",
+				"instagram": "anton_sport",
+				"snapchat": "antonsport22",
+				"tiktok": "antonsport.no",
+				"website": "https://www.antonsport.no/"
+			},
+			"label": "Anton Sport",
+			"logos": {
+				"facebook": "https://graph.facebook.com/antonsport/picture?type=large"
+			},
+			"officialWebsites": [
+				"https://www.antonsport.no/"
+			]
+		},
 		"Q119586667": {
 			"description": "American convenience store brand",
 			"identities": {
@@ -75011,6 +75078,19 @@
 				"https://www.mecklenburg-vorpommern.de/"
 			]
 		},
+		"Q11960022": {
+			"identities": {
+				"facebook": "bakerhansenbakeri",
+				"website": "https://www.bakerhansen.no/"
+			},
+			"label": "Baker Hansen",
+			"logos": {
+				"facebook": "https://graph.facebook.com/bakerhansenbakeri/picture?type=large"
+			},
+			"officialWebsites": [
+				"https://www.bakerhansen.no/"
+			]
+		},
 		"Q119605": {
 			"description": "flag of the U.S. state of New Jersey",
 			"label": "flag of New Jersey",
@@ -75050,6 +75130,20 @@
 			},
 			"officialWebsites": [
 				"https://www.bolia.com"
+			]
+		},
+		"Q11962280": {
+			"identities": {
+				"facebook": "brilleland",
+				"instagram": "brilleland",
+				"website": "https://www.brilleland.no/"
+			},
+			"label": "Brilleland",
+			"logos": {
+				"facebook": "https://graph.facebook.com/brilleland/picture?type=large"
+			},
+			"officialWebsites": [
+				"https://www.brilleland.no/"
 			]
 		},
 		"Q11962715": {
@@ -75142,6 +75236,20 @@
 			},
 			"officialWebsites": [
 				"https://www.deburen.nl/"
+			]
+		},
+		"Q11965047": {
+			"description": "Norwegian convenience store",
+			"identities": {
+				"facebook": "delidelucaofficial",
+				"website": "https://www.delideluca.no/"
+			},
+			"label": "Deli de Luca",
+			"logos": {
+				"facebook": "https://graph.facebook.com/delidelucaofficial/picture?type=large"
+			},
+			"officialWebsites": [
+				"https://www.delideluca.no/"
 			]
 		},
 		"Q119658858": {
@@ -76141,11 +76249,17 @@
 		"Q12002324": {
 			"description": "British brewer and pub company based in Faversham Kent",
 			"identities": {
+				"facebook": "shepherdneame",
 				"instagram": "shepherdneame",
+				"linkedin": "shepherd-neame-ltd",
 				"twitter": "shepherdneame",
-				"website": "https://www.shepherdneame.co.uk/"
+				"website": "https://www.shepherdneame.co.uk/",
+				"youtube": "UCswYT5YNCdenUPfZMBr31xw"
 			},
 			"label": "Shepherd Neame Limited",
+			"locationInfoWebsites": [
+				"https://www.shepherdneame.co.uk/pubs"
+			],
 			"officialWebsites": [
 				"https://www.shepherdneame.co.uk/"
 			]
@@ -76223,6 +76337,7 @@
 		"Q120058589": {
 			"description": "Danish chain of automotive part shops",
 			"identities": {
+				"linkedin": "ftz-autodele-&-v-rkt-j-a-s",
 				"website": "https://www.ftz.dk"
 			},
 			"label": "FTZ",
@@ -77742,15 +77857,12 @@
 			]
 		},
 		"Q120599684": {
-			"description": "American IT company",
+			"description": "American artificial intelligence and social media division of SpaceX",
 			"identities": {
 				"twitter": "xai",
 				"website": "https://x.ai"
 			},
-			"label": "xAI",
-			"logos": {
-				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/XAI.svg"
-			},
+			"label": "SpaceXAI",
 			"officialWebsites": [
 				"https://x.ai"
 			]
@@ -82562,7 +82674,7 @@
 				"twitter": "DEMAT__",
 				"website": "https://www.demat.org.uk/"
 			},
-			"label": "Diocese of Ely Multi-Academy Trust",
+			"label": "Grace Schools",
 			"officialWebsites": [
 				"https://www.demat.org.uk/"
 			]
@@ -83469,6 +83581,25 @@
 				"https://www.saib.com.sa/en/"
 			]
 		},
+		"Q12184644": {
+			"description": "Egyptian bank",
+			"identities": {
+				"facebook": "aaibofficial",
+				"instagram": "aaibofficial",
+				"linkedin": "aaibofficial",
+				"website": "https://www.aaib.com/",
+				"youtubeHandle": "AAIBofficial"
+			},
+			"label": "Arab African International Bank",
+			"logos": {
+				"facebook": "https://graph.facebook.com/aaibofficial/picture?type=large",
+				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2F%D8%A7%D9%84%D8%A8%D9%86%D9%83%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%89%20%D8%A7%D9%84%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%89%20%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%89.png&width=150"
+			},
+			"officialWebsites": [
+				"https://aaib.com/",
+				"https://www.aaib.com/"
+			]
+		},
 		"Q121851498": {
 			"description": "American convenience store and gas station chain",
 			"identities": {
@@ -84050,7 +84181,7 @@
 			"label": "Vodafone",
 			"logos": {
 				"facebook": "https://graph.facebook.com/thevodafonegroup/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FVodafone%20logo%202017.png&width=150"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Vodafone logo 2017.svg"
 			},
 			"officialWebsites": [
 				"https://www.vodafone.com/"
@@ -86015,7 +86146,7 @@
 				"twitter": "MagnificatMac",
 				"website": "https://www.magnificat.org.uk/"
 			},
-			"label": "Our Lady of The Magnificat Multi-Academy Company",
+			"label": "St Raphael The Archangel Catholic Multi-Academy Trust",
 			"logos": {
 				"facebook": "https://graph.facebook.com/MagnificatMac/picture?type=large"
 			},
@@ -86945,9 +87076,6 @@
 				"website": "https://www.tovelearning.org.uk/"
 			},
 			"label": "Tove Learning Trust",
-			"logos": {
-				"facebook": "https://graph.facebook.com/TheToveLearningTrust/picture?type=large"
-			},
 			"officialWebsites": [
 				"https://www.tovelearning.org.uk/"
 			]
@@ -87265,10 +87393,15 @@
 		"Q122616508": {
 			"description": "UK multi academy trust",
 			"identities": {
+				"facebook": "advancelearningpartnership",
 				"linkedin": "alplearning",
-				"website": "https://alplearning.org.uk/"
+				"website": "https://alplearning.org.uk/",
+				"youtube": "UCyF3BWxY8dmCligPcAlqIKQ"
 			},
 			"label": "Advance Learning Partnership",
+			"logos": {
+				"facebook": "https://graph.facebook.com/advancelearningpartnership/picture?type=large"
+			},
 			"officialWebsites": [
 				"https://alplearning.org.uk/"
 			]
@@ -89625,6 +89758,8 @@
 			"description": "drug store chain in India",
 			"identities": {
 				"facebook": "zeelabpharmacy.official",
+				"instagram": "zeelabpharmacy",
+				"linkedin": "zeelab-pharmacy",
 				"website": "https://zeelabpharmacy.com/"
 			},
 			"label": "Zeelab Pharmacy",
@@ -90270,11 +90405,18 @@
 		"Q123118540": {
 			"description": "fuel brand in the Mountain West of the United States",
 			"identities": {
-				"website": "http://www.bigdoil.com"
+				"facebook": "bigdoilco",
+				"website": "https://www.bigdoil.com"
 			},
 			"label": "Big D Oil",
+			"locationInfoWebsites": [
+				"https://www.bigdoil.com/store-locator"
+			],
+			"logos": {
+				"facebook": "https://graph.facebook.com/bigdoilco/picture?type=large"
+			},
 			"officialWebsites": [
-				"http://www.bigdoil.com"
+				"https://www.bigdoil.com"
 			]
 		},
 		"Q123120984": {
@@ -90812,7 +90954,7 @@
 			]
 		},
 		"Q123271999": {
-			"description": "Chain of pharmacies in Europe.",
+			"description": "chain of pharmacies in Europe",
 			"identities": {
 				"website": "https://www.alphega-pharmacy.co.uk"
 			},
@@ -90915,6 +91057,21 @@
 			"label": "OK a.m.b.a.",
 			"officialWebsites": [
 				"https://www.ok.dk/"
+			]
+		},
+		"Q12329792": {
+			"description": "Danish clothing brand and retail chain with over 700 stores worldwide",
+			"identities": {
+				"facebook": "ONLY",
+				"instagram": "only_official",
+				"website": "https://www.only.com/"
+			},
+			"label": "ONLY",
+			"logos": {
+				"facebook": "https://graph.facebook.com/ONLY/picture?type=large"
+			},
+			"officialWebsites": [
+				"https://www.only.com/"
 			]
 		},
 		"Q123298588": {
@@ -91119,12 +91276,14 @@
 				"facebook": "61557122229200",
 				"instagram": "cotticoffee.jp",
 				"tiktok": "cotticoffee.id",
-				"website": "https://www.cotticoffee.co.jp",
+				"website": "https://www.cotticoffee.global",
 				"weibo": "7791266545"
 			},
 			"label": "Cotti Coffee",
 			"officialWebsites": [
-				"https://www.cotticoffee.co.jp"
+				"https://www.cotticoffee.global",
+				"https://www.cotticoffee.co.jp",
+				"https://www.cotticoffee.com"
 			]
 		},
 		"Q12337197": {
@@ -93030,6 +93189,21 @@
 				"https://elika-delivery.com/"
 			]
 		},
+		"Q12384941": {
+			"description": "Galician cooperative bank",
+			"identities": {
+				"facebook": "caixaruralgalega",
+				"website": "https://www.caixaruralgalega.gal/es"
+			},
+			"label": "Caixa Rural Galega",
+			"logos": {
+				"facebook": "https://graph.facebook.com/caixaruralgalega/picture?type=large"
+			},
+			"officialWebsites": [
+				"https://www.caixaruralgalega.gal/gl/quen-son",
+				"https://www.caixaruralgalega.gal/es"
+			]
+		},
 		"Q123856059": {
 			"description": "Ukrainian bakery chain",
 			"identities": {
@@ -93821,6 +93995,9 @@
 		"Q124128386": {
 			"description": "flag representing the Green Flag Award",
 			"label": "flag for the Green Flag Award",
+			"logos": {
+				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FGreen%20Flag%20Award.jpg&width=150"
+			},
 			"officialWebsites": []
 		},
 		"Q124128783": {
@@ -94770,6 +94947,11 @@
 			"officialWebsites": [
 				"https://bretagneaffichage.com/"
 			]
+		},
+		"Q124366383": {
+			"description": "American restaurant chain",
+			"label": "The Kickin' Crab",
+			"officialWebsites": []
 		},
 		"Q124369250": {
 			"description": "regional distribution system operator in Germany",
@@ -96738,6 +96920,10 @@
 				"http://www.rks-gov.net"
 			]
 		},
+		"Q124606117": {
+			"label": "NSW TrainLink network",
+			"officialWebsites": []
+		},
 		"Q124607006": {
 			"description": "company based in Latvia",
 			"identities": {
@@ -97290,6 +97476,7 @@
 		"Q12474517": {
 			"description": "Qatar company in Indonesia",
 			"identities": {
+				"linkedin": "pt-bank-qnb-indonesia-tbk",
 				"website": "http://qnb.co.id"
 			},
 			"label": "Bank QNB Indonesia",
@@ -97865,6 +98052,20 @@
 			},
 			"officialWebsites": [
 				"https://commuterline.id"
+			]
+		},
+		"Q125022585": {
+			"description": "French organic supermarket chain",
+			"identities": {
+				"facebook": "marceletfilsbio",
+				"website": "https://marceletfils.com"
+			},
+			"label": "Marcel & fils",
+			"logos": {
+				"facebook": "https://graph.facebook.com/marceletfilsbio/picture?type=large"
+			},
+			"officialWebsites": [
+				"https://marceletfils.com"
 			]
 		},
 		"Q12502751": {
@@ -100103,7 +100304,7 @@
 			]
 		},
 		"Q126000881": {
-			"description": "french electric vehicle charging network",
+			"description": "French electric vehicle charging network",
 			"identities": {
 				"linkedin": "reseau-eborn",
 				"website": "https://www.eborn.fr/"
@@ -101644,25 +101845,6 @@
 				"https://zes.net/"
 			]
 		},
-		"Q126391861": {
-			"description": "Egyptian bank",
-			"identities": {
-				"facebook": "aaibofficial",
-				"instagram": "aaibofficial",
-				"linkedin": "aaibofficial",
-				"website": "https://www.aaib.com/",
-				"youtubeHandle": "AAIBofficial"
-			},
-			"label": "Arab African International Bank",
-			"logos": {
-				"facebook": "https://graph.facebook.com/aaibofficial/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2F%D8%A7%D9%84%D8%A8%D9%86%D9%83%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%89%20%D8%A7%D9%84%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%89%20%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%89.png&width=150"
-			},
-			"officialWebsites": [
-				"https://aaib.com/",
-				"https://www.aaib.com/"
-			]
-		},
 		"Q126391992": {
 			"description": "administrative territorial body of the city of Vercelli, Italy",
 			"label": "Municipality of Vercelli",
@@ -102055,7 +102237,13 @@
 		},
 		"Q126483556": {
 			"description": "city council of Benic\u00e0ssim, Spain",
+			"identities": {
+				"facebook": "AytoBenicassim"
+			},
 			"label": "Benic\u00e0ssim city council",
+			"logos": {
+				"facebook": "https://graph.facebook.com/AytoBenicassim/picture?type=large"
+			},
 			"officialWebsites": []
 		},
 		"Q126483871": {
@@ -102084,7 +102272,7 @@
 			"label": "Diakonisches Werk",
 			"logos": {
 				"facebook": "https://graph.facebook.com/diakonie/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo Diakonie.svg"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo Diakonie Deutschland.svg"
 			},
 			"officialWebsites": [
 				"https://www.diakonie.de"
@@ -102134,9 +102322,16 @@
 		"Q126539797": {
 			"description": "Clinic for aesthetic laser therapy and dermatological cosmetics",
 			"identities": {
+				"facebook": "LaserClinics",
 				"website": "https://www.laserclinics.com.au/"
 			},
 			"label": "Laser Clinics Australia",
+			"locationInfoWebsites": [
+				"https://www.laserclinics.com.au/skin-care-clinic/"
+			],
+			"logos": {
+				"facebook": "https://graph.facebook.com/LaserClinics/picture?type=large"
+			},
 			"officialWebsites": [
 				"https://www.laserclinics.com.au/"
 			]
@@ -102864,6 +103059,9 @@
 				"website": "https://www.goodwillcfl.org/"
 			},
 			"label": "Goodwill Industries of Central Florida",
+			"logos": {
+				"facebook": "https://graph.facebook.com/gwcfl/picture?type=large"
+			},
 			"officialWebsites": [
 				"https://www.goodwillcfl.org/"
 			]
@@ -103232,6 +103430,20 @@
 			"label": "Elbkinder Vereinigung Hamburger Kitas",
 			"officialWebsites": [
 				"https://www.elbkinder-kitas.de"
+			]
+		},
+		"Q126896645": {
+			"description": "Mexican coffee chain",
+			"identities": {
+				"facebook": "TheItalianCoffeeSadeCv",
+				"website": "https://www.italiancoffee.com/"
+			},
+			"label": "The Italian Coffee Company",
+			"logos": {
+				"facebook": "https://graph.facebook.com/TheItalianCoffeeSadeCv/picture?type=large"
+			},
+			"officialWebsites": [
+				"https://www.italiancoffee.com/"
 			]
 		},
 		"Q126897617": {
@@ -104347,6 +104559,21 @@
 			},
 			"officialWebsites": [
 				"https://www.cityzmedia.fr/"
+			]
+		},
+		"Q126909004": {
+			"description": "hair salon suite company",
+			"identities": {
+				"facebook": "mysalonsuite",
+				"linkedin": "my-salon-suite",
+				"website": "https://www.mysalonsuite.com/"
+			},
+			"label": "MY SALON Suite",
+			"logos": {
+				"facebook": "https://graph.facebook.com/mysalonsuite/picture?type=large"
+			},
+			"officialWebsites": [
+				"https://www.mysalonsuite.com/"
 			]
 		},
 		"Q126909850": {
@@ -107127,7 +107354,7 @@
 			"identities": {
 				"website": "https://arriva.sk/trnava/"
 			},
-			"label": "City Bus",
+			"label": "Mestsk\u00fd bus",
 			"officialWebsites": [
 				"https://arriva.sk/trnava/"
 			]
@@ -107445,6 +107672,17 @@
 			},
 			"officialWebsites": [
 				"https://www.dunntire.com/"
+			]
+		},
+		"Q127790786": {
+			"description": "Interior design and textiles",
+			"identities": {
+				"facebook": "PrincessInterior",
+				"website": "https://www.princessbutikken.no/"
+			},
+			"label": "Princess",
+			"officialWebsites": [
+				"https://www.princessbutikken.no/"
 			]
 		},
 		"Q12779145": {
@@ -108649,9 +108887,13 @@
 		"Q128608417": {
 			"description": "financial services",
 			"identities": {
+				"facebook": "Banca360FVG",
 				"website": "https://www.banca360fvg.it"
 			},
 			"label": "Banca 360 Credito Cooperativo FVG - Societ\u00e0 cooperativa",
+			"logos": {
+				"facebook": "https://graph.facebook.com/Banca360FVG/picture?type=large"
+			},
 			"officialWebsites": [
 				"https://www.banca360fvg.it",
 				"https://www.bancater.it"
@@ -109884,7 +110126,7 @@
 			]
 		},
 		"Q129416138": {
-			"description": "portuguese chain of self-service laundromats",
+			"description": "Portuguese chain of self-service laundromats",
 			"identities": {
 				"website": "https://www.washy.pt"
 			},
@@ -110214,11 +110456,6 @@
 			"officialWebsites": [
 				"https://www.westtexasgas.com/"
 			]
-		},
-		"Q129652114": {
-			"description": "Colombian solar parking station network",
-			"label": "Parque Fotovoltaico Guayepo",
-			"officialWebsites": []
 		},
 		"Q129699985": {
 			"description": "subsidiary of ExxonMobil specializing in pipeline operations",
@@ -112150,7 +112387,7 @@
 				"tiktok": "plato.coffee",
 				"website": "https://plato.coffee/"
 			},
-			"label": "Plato Coffee",
+			"label": "Plat\u014d Coffee",
 			"locationInfoWebsites": [
 				"https://plato.coffee/pages/our-branches"
 			],
@@ -113952,7 +114189,7 @@
 			]
 		},
 		"Q13027570": {
-			"description": "Thai home improvement retailing company in Thailand and Malaysia.",
+			"description": "Thai home improvement retailing company in Thailand and Malaysia",
 			"identities": {
 				"facebook": "homeprothailand",
 				"website": "https://www.homepro.co.th"
@@ -115679,6 +115916,7 @@
 			"description": "bus network serving Longview, Texas, United States",
 			"identities": {
 				"facebook": "LongviewTransit",
+				"twitter": "longviewtransit",
 				"website": "https://www.longviewtransit.com/"
 			},
 			"label": "Longview Transit",
@@ -126487,7 +126725,8 @@
 				"https://www.hoag.org/locations/"
 			],
 			"logos": {
-				"facebook": "https://graph.facebook.com/HoagOfficial/picture?type=large"
+				"facebook": "https://graph.facebook.com/HoagOfficial/picture?type=large",
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Hoag wordmark.svg"
 			},
 			"officialWebsites": [
 				"https://www.hoag.org/"
@@ -128728,6 +128967,7 @@
 		"Q1311806": {
 			"description": "company",
 			"identities": {
+				"twitter": "loterias_es",
 				"website": "https://www.loteriasyapuestas.es/"
 			},
 			"label": "Loter\u00edas y Apuestas del Estado",
@@ -128869,7 +129109,7 @@
 			"label": "Free Democratic Party",
 			"logos": {
 				"facebook": "https://graph.facebook.com/FDP/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo der Freien Demokraten (gelbes).svg"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo der FDP 2026.svg"
 			},
 			"officialWebsites": [
 				"https://www.fdp.de"
@@ -134066,7 +134306,7 @@
 			]
 		},
 		"Q131811236": {
-			"description": "French company that finances, designs, builds, and operates charging infrastructure for electric vehicles.",
+			"description": "French company that finances, designs, builds, and operates charging infrastructure for electric vehicles",
 			"identities": {
 				"linkedin": "easycharge-vinci",
 				"website": "https://www.easycharge-vinci.com"
@@ -134170,7 +134410,7 @@
 			"description": "coffee shop chain in the United States",
 			"identities": {
 				"facebook": "7brewcoffee",
-				"website": "https://7brew.com/",
+				"website": "https://7brewus.com/",
 				"youtube": "UCUcpbYFnHJF65Sn29LfflYQ",
 				"youtubeHandle": "7brewcoffee"
 			},
@@ -134179,7 +134419,7 @@
 				"facebook": "https://graph.facebook.com/7brewcoffee/picture?type=large"
 			},
 			"officialWebsites": [
-				"https://7brew.com/"
+				"https://7brewus.com/"
 			]
 		},
 		"Q131838287": {
@@ -134191,8 +134431,12 @@
 				"website": "https://www.ellianos.com/"
 			},
 			"label": "Ellianos Coffee",
+			"locationInfoWebsites": [
+				"https://ellianos.com/pages/locations"
+			],
 			"logos": {
-				"facebook": "https://graph.facebook.com/ellianos/picture?type=large"
+				"facebook": "https://graph.facebook.com/ellianos/picture?type=large",
+				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FEllianos%20coffee%20logo.png&width=150"
 			},
 			"officialWebsites": [
 				"https://www.ellianos.com/"
@@ -137648,6 +137892,24 @@
 				"https://www.thewineshops.com/"
 			]
 		},
+		"Q133257590": {
+			"description": "Czech gas supplier",
+			"identities": {
+				"facebook": "tomegas.cz",
+				"instagram": "tomegas.cz",
+				"website": "https://www.tomegas.cz/"
+			},
+			"label": "TOMEGAS",
+			"locationInfoWebsites": [
+				"https://www.tomegas.cz/lpg-stanice/#velkamapastanic"
+			],
+			"logos": {
+				"facebook": "https://graph.facebook.com/tomegas.cz/picture?type=large"
+			},
+			"officialWebsites": [
+				"https://www.tomegas.cz/"
+			]
+		},
 		"Q133262589": {
 			"description": "Slovak butcher chain",
 			"identities": {
@@ -139050,7 +139312,7 @@
 			]
 		},
 		"Q133856230": {
-			"description": "polish pharmacy chain",
+			"description": "Polish pharmacy chain",
 			"identities": {
 				"facebook": "apteki.burchacinscy",
 				"instagram": "apteki_burchacinscy",
@@ -139096,6 +139358,11 @@
 			"officialWebsites": [
 				"https://www.allgaeukraft.de/"
 			]
+		},
+		"Q133863594": {
+			"description": "chain of cafes",
+			"label": "Junbi",
+			"officialWebsites": []
 		},
 		"Q133865932": {
 			"description": "police department for the municipality of Altoona, Iowa, United States",
@@ -140112,7 +140379,8 @@
 			},
 			"label": "Energieversorgung Offenbach",
 			"logos": {
-				"facebook": "https://graph.facebook.com/Energieversorgung.Offenbach/picture?type=large"
+				"facebook": "https://graph.facebook.com/Energieversorgung.Offenbach/picture?type=large",
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Energieversorgung-Offenbach-Logo.svg"
 			},
 			"officialWebsites": [
 				"https://www.evo-ag.de/"
@@ -142670,20 +142938,6 @@
 			"label": "Amboli",
 			"officialWebsites": []
 		},
-		"Q134735986": {
-			"description": "Georgian vehicle inspection service",
-			"identities": {
-				"facebook": "umartivesad.ge",
-				"website": "https://greenway.ge/"
-			},
-			"label": "Greenway",
-			"logos": {
-				"facebook": "https://graph.facebook.com/umartivesad.ge/picture?type=large"
-			},
-			"officialWebsites": [
-				"https://greenway.ge/"
-			]
-		},
 		"Q134736471": {
 			"description": "Georgian money lending, currency exchange and pawnshop financial institution",
 			"label": "Rico Credit",
@@ -142752,7 +143006,7 @@
 			"identities": {
 				"website": "https://www.we-energies.com/"
 			},
-			"label": "WE Energies",
+			"label": "We Energies",
 			"logos": {
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/We Energies Logo.svg"
 			},
@@ -142834,7 +143088,7 @@
 			"description": "national flag of the Kingdom of Thailand",
 			"label": "flag of Thailand",
 			"logos": {
-				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag of Thailand (construction sheet).svg"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag of Thailand.svg"
 			},
 			"officialWebsites": []
 		},
@@ -143167,7 +143421,7 @@
 			]
 		},
 		"Q134985138": {
-			"description": "polish kebab restaurant chain",
+			"description": "Polish kebab restaurant chain",
 			"identities": {
 				"website": "https://www.bollywoodkebab.pl/"
 			},
@@ -144645,6 +144899,20 @@
 				"https://www.fcc-group.eu/ceska-republika/provozovny/fcc-bec-s-r-o-lovosice"
 			]
 		},
+		"Q135843213": {
+			"description": "Czech company",
+			"identities": {
+				"facebook": "100063733435814",
+				"website": "https://www.flaga.cz/"
+			},
+			"label": "Flaga",
+			"locationInfoWebsites": [
+				"https://www.flaga.cz/plyn-v-lahvich/na-vareni#GoogleMap"
+			],
+			"officialWebsites": [
+				"https://www.flaga.cz/"
+			]
+		},
 		"Q1358690": {
 			"description": "American chain serving fast-food Chinese cuisine",
 			"identities": {
@@ -144737,6 +145005,9 @@
 				"website": "https://365obrador.com/"
 			},
 			"label": "365",
+			"logos": {
+				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2F365%20Logo.png&width=150"
+			},
 			"officialWebsites": [
 				"https://365obrador.com/"
 			]
@@ -145171,7 +145442,7 @@
 			]
 		},
 		"Q136092887": {
-			"description": "Chain of UK art galleries selling original art",
+			"description": "Chain of UK art galleries selling original and limited edition art",
 			"identities": {
 				"facebook": "CastleFineArtHQ",
 				"website": "https://www.castlefineart.com/"
@@ -145881,12 +146152,10 @@
 				"https://menlo-digital.com/"
 			]
 		},
-		"Q136333342": {
-			"description": "Moroccan hypermarket chain",
-			"label": "Marjane",
-			"logos": {
-				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FMarjane-logo.png&width=150"
-			},
+		"Q136333342": {},
+		"Q136333353": {
+			"description": "Moroccan convenience store chain",
+			"label": "Marjane City",
 			"officialWebsites": []
 		},
 		"Q136333394": {
@@ -146212,8 +146481,20 @@
 		},
 		"Q136412253": {
 			"description": "hotel brand by Hilton Worldwide",
+			"identities": {
+				"facebook": "sparkbyhilton",
+				"website": "https://www.hilton.com/en/brands/spark-by-hilton/"
+			},
 			"label": "Spark by Hilton",
-			"officialWebsites": []
+			"locationInfoWebsites": [
+				"https://www.hilton.com/en/locations/spark-by-hilton/"
+			],
+			"logos": {
+				"facebook": "https://graph.facebook.com/sparkbyhilton/picture?type=large"
+			},
+			"officialWebsites": [
+				"https://www.hilton.com/en/brands/spark-by-hilton/"
+			]
 		},
 		"Q1364344": {
 			"description": "Catholic archdiocese in the United States",
@@ -147680,18 +147961,19 @@
 				"instagram": "carrefourtaiwan",
 				"threads": "carrefourtaiwan",
 				"tiktok": "carrefourtaiwan",
-				"website": "https://www.carrefour.com.tw/",
+				"website": "https://www.uni-prosperity.com.tw",
 				"youtubeHandle": "C4TVShow"
 			},
 			"label": "Carrefour (Taiwan)",
 			"locationInfoWebsites": [
-				"https://www.carrefour.com.tw/stores/"
+				"https://www.uni-prosperity.com.tw/stores/"
 			],
 			"logos": {
 				"facebook": "https://graph.facebook.com/carrefour.tw/picture?type=large"
 			},
 			"officialWebsites": [
-				"https://www.carrefour.com.tw/"
+				"https://www.carrefour.com.tw/",
+				"https://www.uni-prosperity.com.tw"
 			]
 		},
 		"Q1367756": {
@@ -147717,10 +147999,16 @@
 		},
 		"Q136796344": {
 			"identities": {
-				"instagram": "zetteria_jp"
+				"instagram": "zetteria_jp",
+				"website": "https://www.zetteria.jp/"
 			},
 			"label": "Zetteria",
-			"officialWebsites": []
+			"logos": {
+				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FZetteria%20logo.png&width=150"
+			},
+			"officialWebsites": [
+				"https://www.zetteria.jp/"
+			]
 		},
 		"Q136802400": {
 			"description": "fitness center chain based in Poland",
@@ -148435,6 +148723,17 @@
 			"officialWebsites": []
 		},
 		"Q137216000": {},
+		"Q137217049": {
+			"description": "mediterranean restaurant chain",
+			"identities": {
+				"facebook": "Roti"
+			},
+			"label": "Roti",
+			"logos": {
+				"facebook": "https://graph.facebook.com/Roti/picture?type=large"
+			},
+			"officialWebsites": []
+		},
 		"Q137258997": {
 			"description": "premium supermarket chain of the SPAR group",
 			"label": "SPAR Gourmet",
@@ -148800,8 +149099,18 @@
 		},
 		"Q137571344": {
 			"description": "Italian pizzeria chain",
+			"identities": {
+				"facebook": "damichele1870",
+				"instagram": "pizzeriadamichele",
+				"website": "https://www.damichele.net/"
+			},
 			"label": "L'Antica Pizzeria da Michele",
-			"officialWebsites": []
+			"logos": {
+				"facebook": "https://graph.facebook.com/damichele1870/picture?type=large"
+			},
+			"officialWebsites": [
+				"https://www.damichele.net/"
+			]
 		},
 		"Q137579363": {
 			"description": "convenience store brand of the Casino Group",
@@ -149900,10 +150209,12 @@
 			]
 		},
 		"Q138426657": {
-			"description": "indoor play area chain based in the Netherlands",
+			"description": "Indoor play area chain based in the Netherlands",
 			"identities": {
 				"facebook": "MonkeyTownNederland",
-				"website": "https://monkeytown.eu/"
+				"instagram": "monkeytownnederland",
+				"website": "https://monkeytown.eu/",
+				"youtube": "UCiEstjNYjIhEQnEIZe6okdw"
 			},
 			"label": "Monkey Town",
 			"locationInfoWebsites": [
@@ -151223,9 +151534,13 @@
 		"Q139255278": {
 			"description": "Belgian food brand",
 			"identities": {
+				"facebook": "MaisonDandoy",
 				"website": "https://maisondandoy.com"
 			},
 			"label": "Maison Dandoy",
+			"logos": {
+				"facebook": "https://graph.facebook.com/MaisonDandoy/picture?type=large"
+			},
 			"officialWebsites": [
 				"https://maisondandoy.com"
 			]
@@ -151436,6 +151751,26 @@
 				"https://www.trefasupermarket.cz/"
 			]
 		},
+		"Q139439366": {
+			"description": "government of Broward County, Florida, United States",
+			"identities": {
+				"facebook": "BrowardCountyGovernment",
+				"instagram": "browardcountylife",
+				"twitter": "BrowardCounty",
+				"website": "https://www.broward.org/",
+				"youtube": "UCkFUpAuNegNExxOKo_5KJ6w"
+			},
+			"label": "Broward County Government",
+			"logos": {
+				"facebook": "https://graph.facebook.com/BrowardCountyGovernment/picture?type=large",
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo of Broward County, Florida.svg"
+			},
+			"officialWebsites": [
+				"https://www.broward.org/",
+				"http://www.co.broward.fl.us/",
+				"http://www.broward.org/"
+			]
+		},
 		"Q13947": {
 			"description": "French administrative region",
 			"identities": {
@@ -151582,6 +151917,17 @@
 				"https://www.caf.fr"
 			]
 		},
+		"Q139549831": {
+			"description": "caf\u00e9 and bakery chain",
+			"identities": {
+				"instagram": "vivari_coffee",
+				"website": "https://vivari.es/"
+			},
+			"label": "Vivari",
+			"officialWebsites": [
+				"https://vivari.es/"
+			]
+		},
 		"Q139554652": {
 			"description": "Russian coffeehouse chain",
 			"identities": {
@@ -151641,6 +151987,16 @@
 			"label": "Pravda Coffee",
 			"officialWebsites": [
 				"https://pravdacoffee.ru/"
+			]
+		},
+		"Q139555308": {
+			"description": "organisation for secondary education in North Holland, the Netherlands",
+			"identities": {
+				"website": "https://www.dunamare.nl"
+			},
+			"label": "Dunamare",
+			"officialWebsites": [
+				"https://www.dunamare.nl"
 			]
 		},
 		"Q139559068": {
@@ -151815,6 +152171,8 @@
 		"Q139622987": {
 			"description": "Germany company for construction, operation, and acquisition of stakes in padel tennis and other sports facilities, as well as the development and distribution of related products and services",
 			"identities": {
+				"facebook": "100084223325300",
+				"instagram": "padelcity.de",
 				"website": "https://padelcity.de"
 			},
 			"label": "PadelCity",
@@ -151867,6 +152225,8 @@
 		"Q139679401": {
 			"identities": {
 				"facebook": "BioburgerFrance",
+				"instagram": "bioburgerfrance",
+				"linkedin": "bioburger",
 				"website": "https://www.bioburger.fr/"
 			},
 			"label": "Bioburger",
@@ -152086,6 +152446,22 @@
 				"https://www.tanteenso.de"
 			]
 		},
+		"Q139764897": {
+			"description": "Italian petrol stations chain",
+			"identities": {
+				"facebook": "7SetteTurrizianiPetroli",
+				"instagram": "turrizianipetroli",
+				"linkedin": "turriziani-petroli-srl",
+				"website": "https://www.7sette.it/"
+			},
+			"label": "7Sette",
+			"logos": {
+				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2F7Sette%20logo.png&width=150"
+			},
+			"officialWebsites": [
+				"https://www.7sette.it/"
+			]
+		},
 		"Q139770153": {
 			"description": "Spanish chain of Japanese restaurants",
 			"identities": {
@@ -152157,6 +152533,187 @@
 				"http://www.fatburger.com"
 			]
 		},
+		"Q139816885": {
+			"description": "Russian sportswear and shoes retail chain",
+			"identities": {
+				"vk": "amazingredstore",
+				"website": "https://amazingred.ru/"
+			},
+			"label": "Amazing Red",
+			"officialWebsites": [
+				"https://amazingred.ru/"
+			]
+		},
+		"Q139816894": {
+			"description": "Russian chain of women's clothing stores",
+			"identities": {
+				"website": "https://www.charuel.ru"
+			},
+			"label": "Charuel",
+			"officialWebsites": [
+				"https://www.charuel.ru"
+			]
+		},
+		"Q139817040": {
+			"description": "Russian chain of men's clothing stores",
+			"identities": {
+				"vk": "henderson_fashion",
+				"website": "https://henderson.ru/"
+			},
+			"label": "Henderson",
+			"officialWebsites": [
+				"https://henderson.ru/"
+			]
+		},
+		"Q139817047": {
+			"description": "Russian chain of men's clothing stores",
+			"identities": {
+				"vk": "kanzlerstyle",
+				"website": "https://kanzler-style.ru/"
+			},
+			"label": "Kanzler",
+			"officialWebsites": [
+				"https://kanzler-style.ru/"
+			]
+		},
+		"Q139851332": {
+			"description": "beauty shop franchise in Brazil",
+			"identities": {
+				"facebook": "fastescova",
+				"instagram": "fastescova",
+				"linkedin": "fast-escova-oficial",
+				"website": "https://fastescova.com.br/"
+			},
+			"label": "Fast Escova",
+			"logos": {
+				"facebook": "https://graph.facebook.com/fastescova/picture?type=large"
+			},
+			"officialWebsites": [
+				"https://fastescova.com.br/"
+			]
+		},
+		"Q139888158": {
+			"description": "government of Coquitlam, British Columbia, Canada",
+			"identities": {
+				"facebook": "cityofcoquitlam",
+				"instagram": "cityofcoquitlam",
+				"linkedin": "city-of-coquitlam",
+				"twitter": "cityofcoquitlam",
+				"website": "https://www.coquitlam.ca/",
+				"youtube": "UCroRvUh1bUyB6KQCL5mX6rg"
+			},
+			"label": "City of Coquitlam",
+			"logos": {
+				"facebook": "https://graph.facebook.com/cityofcoquitlam/picture?type=large"
+			},
+			"officialWebsites": [
+				"https://www.coquitlam.ca/",
+				"http://www.city.coquitlam.bc.ca/"
+			]
+		},
+		"Q139891834": {
+			"description": "supermarket chain",
+			"label": "Kazyon Market",
+			"officialWebsites": []
+		},
+		"Q139895750": {
+			"description": "Subsidiary of Love's that operates alternative fuel stations",
+			"identities": {
+				"linkedin": "loves-alternative-energy",
+				"website": "https://www.lovesalternativeenergy.com",
+				"youtube": "UC0fkFjGfXq9szsOjgwQxYwQ"
+			},
+			"label": "Love's Alternative Energy",
+			"locationInfoWebsites": [
+				"https://www.lovesalternativeenergy.com/location-and-fuel-price-search"
+			],
+			"officialWebsites": [
+				"https://www.lovesalternativeenergy.com",
+				"https://www.trilliumenergy.com"
+			]
+		},
+		"Q139903164": {
+			"description": "Park district in the United States",
+			"identities": {
+				"facebook": "hpparks",
+				"instagram": "hanoverparkparkdistrict",
+				"website": "https://www.hpparks.org/"
+			},
+			"label": "Hanover Park Park District",
+			"logos": {
+				"facebook": "https://graph.facebook.com/hpparks/picture?type=large"
+			},
+			"officialWebsites": [
+				"https://www.hpparks.org/"
+			]
+		},
+		"Q139913214": {
+			"description": "Park district in the United States",
+			"identities": {
+				"facebook": "elkgroveparks",
+				"instagram": "elkgroveparks",
+				"twitter": "elkgroveparks",
+				"website": "https://www.elkgroveparks.org/"
+			},
+			"label": "Elk Grove Park District",
+			"officialWebsites": [
+				"https://www.elkgroveparks.org/"
+			]
+		},
+		"Q139913917": {
+			"description": "Park district in the United States",
+			"identities": {
+				"facebook": "BartlettParks",
+				"instagram": "bartlettparks",
+				"linkedin": "bartlett-park-district",
+				"website": "https://bartlettparks.org/"
+			},
+			"label": "Bartlett Park District",
+			"logos": {
+				"facebook": "https://graph.facebook.com/BartlettParks/picture?type=large"
+			},
+			"officialWebsites": [
+				"https://bartlettparks.org/"
+			]
+		},
+		"Q139916268": {
+			"description": "department of the government of Hillsborough County, Florida, United States",
+			"identities": {
+				"website": "https://hcfl.gov/departments/parks"
+			},
+			"label": "Hillsborough County Parks and Recreation Department",
+			"officialWebsites": [
+				"https://hcfl.gov/departments/parks"
+			]
+		},
+		"Q139916297": {
+			"description": "department of the government of Hillsborough County, Florida, United States",
+			"identities": {
+				"website": "https://hcfl.gov/departments/conservation"
+			},
+			"label": "Hillsborough County Conservation and Environmental Lands Management",
+			"officialWebsites": [
+				"https://hcfl.gov/departments/conservation"
+			]
+		},
+		"Q139917217": {
+			"description": "French pizza chain",
+			"identities": {
+				"facebook": "lapizzadenicofr",
+				"instagram": "lapizzadenicofr",
+				"website": "https://lapizzadenico.com/"
+			},
+			"label": "La Pizza de Nico",
+			"locationInfoWebsites": [
+				"https://lapizzadenico.com/restaurants/"
+			],
+			"logos": {
+				"facebook": "https://graph.facebook.com/lapizzadenicofr/picture?type=large"
+			},
+			"officialWebsites": [
+				"https://lapizzadenico.com/"
+			]
+		},
 		"Q1399195": {
 			"description": "American-Italian fast food company",
 			"identities": {
@@ -152174,6 +152731,20 @@
 			},
 			"officialWebsites": [
 				"https://fazolis.com/"
+			]
+		},
+		"Q139972572": {
+			"description": "bank based in Nebraska and South Dakota, United States",
+			"identities": {
+				"facebook": "SecFirstBank.NE.SD",
+				"website": "https://security1stbank.com/"
+			},
+			"label": "Security First Bank",
+			"logos": {
+				"facebook": "https://graph.facebook.com/SecFirstBank.NE.SD/picture?type=large"
+			},
+			"officialWebsites": [
+				"https://security1stbank.com/"
 			]
 		},
 		"Q1400": {
@@ -153385,6 +153956,8 @@
 			"identities": {
 				"facebook": "montblanc",
 				"instagram": "montblanc",
+				"pinterest": "montblanc",
+				"snapchat": "montblancworld",
 				"twitter": "montblanc_world",
 				"website": "https://www.montblanc.com/",
 				"weibo": "montblancchina",
@@ -153486,7 +154059,7 @@
 			]
 		},
 		"Q143": {
-			"description": "international auxiliary language designed by L.\u00a0L.\u00a0Zamenhof",
+			"description": "international auxiliary language designed by L. L. Zamenhof",
 			"label": "Esperanto",
 			"logos": {
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Jubilea simbolo.svg"
@@ -153866,6 +154439,9 @@
 		},
 		"Q1440014": {
 			"label": "Express InterCity",
+			"logos": {
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/EIC-2024.svg"
+			},
 			"officialWebsites": []
 		},
 		"Q1440267": {
@@ -156519,14 +157095,17 @@
 		"Q1508": {
 			"description": "highly urbanized city in Metro Manila, Philippines",
 			"identities": {
-				"facebook": "MyMakatiVerified"
+				"facebook": "MyMakatiVerified",
+				"website": "https://www.makati.gov.ph"
 			},
 			"label": "Makati",
 			"logos": {
 				"facebook": "https://graph.facebook.com/MyMakatiVerified/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Makati City.svg"
 			},
-			"officialWebsites": []
+			"officialWebsites": [
+				"https://www.makati.gov.ph"
+			]
 		},
 		"Q15081643": {
 			"description": "beverage brand",
@@ -158201,7 +158780,7 @@
 			],
 			"logos": {
 				"facebook": "https://graph.facebook.com/Vodafone.Egypt/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FVodafone%20logo%202017.png&width=150"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Vodafone logo 2017.svg"
 			},
 			"officialWebsites": [
 				"https://vodafone.com.eg/"
@@ -158265,7 +158844,7 @@
 		"Q1543874": {
 			"description": "American car rental company",
 			"identities": {
-				"facebook": "hertz",
+				"facebook": "HertzIT",
 				"instagram": "hertz",
 				"linkedin": "4326",
 				"threads": "hertz",
@@ -158275,7 +158854,7 @@
 			},
 			"label": "The Hertz Corporation",
 			"logos": {
-				"facebook": "https://graph.facebook.com/hertz/picture?type=large",
+				"facebook": "https://graph.facebook.com/HertzIT/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Hertz Car Rental logo.svg"
 			},
 			"officialWebsites": [
@@ -158511,16 +159090,18 @@
 		"Q1548951": {
 			"description": "Italian luxury fashion company",
 			"identities": {
-				"facebook": "MonclerJapan",
+				"facebook": "moncler",
 				"instagram": "moncler",
+				"linkedin": "moncler",
 				"threads": "moncler",
+				"tiktok": "moncler",
 				"twitter": "Moncler",
 				"website": "https://www.moncler.com",
 				"youtube": "UCDxC3docO5KxmmTG5txBDbA"
 			},
 			"label": "Moncler",
 			"logos": {
-				"facebook": "https://graph.facebook.com/MonclerJapan/picture?type=large",
+				"facebook": "https://graph.facebook.com/moncler/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo Moncler Group.svg"
 			},
 			"officialWebsites": [
@@ -158568,7 +159149,25 @@
 			"officialWebsites": [
 				"https://www.shell.com/",
 				"https://www.shell.es/",
-				"https://www.shell.com.hk/"
+				"https://www.shell.com.hk/",
+				"https://www.shell.com.tr/",
+				"https://www.shell.si/",
+				"https://www.shell.rs/",
+				"https://www.shell.com.ro/",
+				"https://www.ru.shell/",
+				"https://www.shell.pl/",
+				"https://www.kosovo.shell.com/",
+				"https://www.shell.hu/",
+				"https://www.shell.fi/",
+				"https://www.shell.bg/",
+				"https://www.shell.no/",
+				"https://www.shell.gr/",
+				"https://www.shell.se/",
+				"https://www.shell.dk/",
+				"https://www.shell.nl/",
+				"https://www.shell.pt/",
+				"https://www.shell.it/",
+				"https://www.shell.fr/"
 			]
 		},
 		"Q1549511": {
@@ -158655,7 +159254,7 @@
 			]
 		},
 		"Q1551094": {
-			"description": "Gas trading company based in Germany",
+			"description": "gas trading company based in Germany",
 			"identities": {
 				"linkedin": "wingas-gmbh",
 				"website": "https://www.sefe-energy.eu/"
@@ -158665,8 +159264,8 @@
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/SEFE Logo-RGB.svg"
 			},
 			"officialWebsites": [
-				"https://www.wingas.com/",
-				"https://www.sefe-energy.eu/"
+				"https://www.sefe-energy.eu/",
+				"https://www.wingas.com/"
 			]
 		},
 		"Q1551163": {
@@ -158947,7 +159546,7 @@
 			"description": "former cable television operator in Germany",
 			"dissolutions": [
 				{
-					"date": "2025-11-13T00:00:00.000Z"
+					"date": "2025-11-17T00:00:00.000Z"
 				}
 			],
 			"identities": {
@@ -158957,11 +159556,10 @@
 			"label": "Vodafone Deutschland",
 			"logos": {
 				"facebook": "https://graph.facebook.com/VodafoneKabel/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FVodafone%20logo%202017.png&width=150"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Vodafone logo 2017.svg"
 			},
 			"officialWebsites": [
-				"https://www.vodafone.de/",
-				"https://shops.vodafone.de/"
+				"https://www.vodafone.de/"
 			]
 		},
 		"Q156125": {
@@ -159146,7 +159744,10 @@
 		"Q1563486": {
 			"description": "German energy and infrastructure service provider and supplier of green electricity and natural gas based in Darmstadt",
 			"identities": {
+				"facebook": "Entega",
+				"instagram": "entega_karriere",
 				"linkedin": "entega-ag",
+				"tiktok": "entega_ausbildung",
 				"twitter": "entega",
 				"website": "https://www.entega.ag/",
 				"youtube": "UCa6Cv8Rj8ZZ7VK90MWICxPg"
@@ -159156,6 +159757,7 @@
 				"https://www.entega.ag/geschaeftsfelder/netze/"
 			],
 			"logos": {
+				"facebook": "https://graph.facebook.com/Entega/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo Entega 2017.svg"
 			},
 			"officialWebsites": [
@@ -159530,6 +160132,7 @@
 			"description": "Finnish convenience store chain",
 			"identities": {
 				"facebook": "rkioski",
+				"instagram": "rkioski",
 				"website": "https://rkiosk.ee/"
 			},
 			"label": "R-kioski",
@@ -159766,7 +160369,7 @@
 			"label": "German Aerospace Center",
 			"logos": {
 				"facebook": "https://graph.facebook.com/dlren/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/DLR Logo.svg"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/German Aerospace Center (DLR) logo.svg"
 			},
 			"officialWebsites": [
 				"https://www.dlr.de/EN/Home/home_node.html",
@@ -163396,7 +163999,7 @@
 			"label": "Hervis",
 			"logos": {
 				"facebook": "https://graph.facebook.com/hervissports.at/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FHervis.png&width=150"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Hervis logo.svg"
 			},
 			"officialWebsites": [
 				"https://www.hervis.at",
@@ -164455,7 +165058,7 @@
 				"twitter": "HCAhealthcare",
 				"website": "https://hcahealthcare.com/"
 			},
-			"label": "HCA Corporation",
+			"label": "HCA Healthcare",
 			"logos": {
 				"facebook": "https://graph.facebook.com/HCACare/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/2019 HCA logo.svg"
@@ -164632,7 +165235,9 @@
 		"Q1632546": {
 			"description": "Croatian company",
 			"identities": {
-				"website": "https://www.hac.hr/"
+				"instagram": "hrvatske_autoceste",
+				"website": "https://www.hac.hr/",
+				"youtube": "UC-We-2_JBZJ2mPO5fCmm6yw"
 			},
 			"label": "Hrvatske autoceste",
 			"officialWebsites": [
@@ -165079,7 +165684,7 @@
 				"instagram": "udg_oficial",
 				"threads": "udg_oficial",
 				"twitter": "udg_oficial",
-				"website": "http://www.udg.mx/en"
+				"website": "https://www.udg.mx/en"
 			},
 			"label": "University of Guadalajara",
 			"logos": {
@@ -165087,8 +165692,8 @@
 				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FEscudo%20UdeG.png&width=150"
 			},
 			"officialWebsites": [
-				"http://www.udg.mx/",
-				"http://www.udg.mx/en"
+				"https://www.udg.mx/",
+				"https://www.udg.mx/en"
 			]
 		},
 		"Q1640290": {
@@ -165459,14 +166064,14 @@
 			]
 		},
 		"Q16489444": {
-			"description": "private Argentine bank",
+			"description": "Argentine financial conglomerate",
 			"identities": {
 				"facebook": "bindARG",
 				"instagram": "bind.arg",
 				"twitter": "bindARG",
 				"website": "https://www.bind.com.ar/"
 			},
-			"label": "BIND Industrial Bank",
+			"label": "BIND Group",
 			"logos": {
 				"facebook": "https://graph.facebook.com/bindARG/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FLogo-banco-industrial-arg.png&width=150"
@@ -166106,11 +166711,11 @@
 		"Q16552124": {
 			"description": "part of the ANEP (National Administration of Public Education) of Uruguay",
 			"identities": {
-				"website": "http://www.cfe.edu.uy/"
+				"website": "https://www.cfe.edu.uy/"
 			},
 			"label": "Consejo de Formaci\u00f3n en Educaci\u00f3n",
 			"officialWebsites": [
-				"http://www.cfe.edu.uy/"
+				"https://www.cfe.edu.uy/"
 			]
 		},
 		"Q165538": {
@@ -166155,7 +166760,7 @@
 			"description": "national flag of the Republic of Ecuador",
 			"label": "flag of Ecuador",
 			"logos": {
-				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag of Ecuador.svg"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Bandera de Ecuador.svg"
 			},
 			"officialWebsites": []
 		},
@@ -166304,16 +166909,6 @@
 			"officialWebsites": [
 				"https://www.myvi.in/",
 				"https://www.vodafoneidea.com/"
-			]
-		},
-		"Q16568": {
-			"description": "city in Duval County, and largest city in State of Florida, United States",
-			"label": "Jacksonville",
-			"logos": {
-				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FSeal%20of%20Jacksonville%2C%20Florida.png&width=150"
-			},
-			"officialWebsites": [
-				"https://www.jacksonville.gov/"
 			]
 		},
 		"Q165684": {
@@ -166789,7 +167384,7 @@
 				"linkedin": "indra",
 				"threads": "indracompany",
 				"twitter": "IndraCompany",
-				"website": "https://www.indracompany.com/pt-br/",
+				"website": "https://www.indragroup.com/pt-br/",
 				"youtube": "UCU4hJWWBils_53MEkxMHSjw"
 			},
 			"label": "Indra Sistemas",
@@ -166798,8 +167393,8 @@
 			},
 			"officialWebsites": [
 				"https://www.indracompany.com/en/",
-				"https://www.indracompany.com/",
-				"https://www.indracompany.com/pt-br/"
+				"https://www.indragroup.com/",
+				"https://www.indragroup.com/pt-br/"
 			]
 		},
 		"Q16618278": {
@@ -166883,7 +167478,8 @@
 			},
 			"label": "TenneT TSO",
 			"logos": {
-				"facebook": "https://graph.facebook.com/TenneTGermany/picture?type=large"
+				"facebook": "https://graph.facebook.com/TenneTGermany/picture?type=large",
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo of TenneT.svg"
 			},
 			"officialWebsites": [
 				"http://www.tennettso.de",
@@ -167096,8 +167692,13 @@
 		},
 		"Q16642975": {
 			"description": "French-Spanish electrical interconnection project",
+			"identities": {
+				"website": "https://www.inelfe.eu/"
+			},
 			"label": "INELFE",
-			"officialWebsites": []
+			"officialWebsites": [
+				"https://www.inelfe.eu/"
+			]
 		},
 		"Q16643324": {
 			"description": "children goods retailer in Russia and Kazakhstan",
@@ -168090,11 +168691,11 @@
 		"Q16733607": {
 			"description": "government of the republic of Ghana",
 			"identities": {
-				"website": "http://www.ghana.gov.gh/"
+				"website": "https://www.ghana.gov.gh/"
 			},
 			"label": "Government of Ghana",
 			"officialWebsites": [
-				"http://www.ghana.gov.gh/"
+				"https://www.ghana.gov.gh/"
 			]
 		},
 		"Q16733950": {
@@ -169805,7 +170406,7 @@
 			"officialWebsites": []
 		},
 		"Q1694737": {
-			"description": "German multinational retail company with a broad product range.",
+			"description": "German multinational retail company with a broad product range",
 			"identities": {
 				"facebook": "manufactum",
 				"instagram": "manufactum",
@@ -169891,7 +170492,6 @@
 		"Q16950815": {
 			"description": "American building materials retailer",
 			"identities": {
-				"facebook": "BeaconBuildingProducts",
 				"twitter": "beaconbuilds",
 				"website": "https://www.becn.com/welcome-to-beacon"
 			},
@@ -170348,6 +170948,11 @@
 			"officialWebsites": [
 				"https://www.vets4pets.com/"
 			]
+		},
+		"Q16961135": {
+			"description": "Food retailer and manufacturer",
+			"label": "Lollicup Coffee & Tea",
+			"officialWebsites": []
 		},
 		"Q16961246": {
 			"description": "payday lending company",
@@ -172624,7 +173229,7 @@
 			]
 		},
 		"Q17016820": {
-			"description": "Humberside County Council",
+			"description": "unitary council in Lincolnshire, England",
 			"identities": {
 				"twitter": "nelcouncil",
 				"website": "https://www.nelincs.gov.uk"
@@ -174735,6 +175340,9 @@
 				"website": "https://www.naperville.il.us/services/naperville-fire-department/"
 			},
 			"label": "Naperville Fire Department",
+			"logos": {
+				"facebook": "https://graph.facebook.com/NapervilleFireDepartment/picture?type=large"
+			},
 			"officialWebsites": [
 				"https://www.naperville.il.us/services/naperville-fire-department/"
 			]
@@ -179408,10 +180016,12 @@
 		"Q1778212": {
 			"description": "company in Barcelona, Spain",
 			"identities": {
+				"facebook": "TransportsMetropolitansdeBarcelona",
 				"website": "https://www.tmb.cat/"
 			},
 			"label": "Transports Metropolitans de Barcelona",
 			"logos": {
+				"facebook": "https://graph.facebook.com/TransportsMetropolitansdeBarcelona/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo-TMB.svg"
 			},
 			"officialWebsites": [
@@ -179633,7 +180243,7 @@
 			"label": "Vodafone Turkey",
 			"logos": {
 				"facebook": "https://graph.facebook.com/vodafoneTR/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FVodafone%20logo%202017.png&width=150"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Vodafone logo 2017.svg"
 			},
 			"officialWebsites": [
 				"http://www.vodafone.com.tr/"
@@ -181631,7 +182241,7 @@
 			]
 		},
 		"Q181697": {
-			"description": "transport company",
+			"description": "Hungarian-Austrian railway company",
 			"identities": {
 				"facebook": "183678639025327",
 				"instagram": "gysevcsoport",
@@ -183409,14 +184019,14 @@
 			"identities": {
 				"facebook": "alko.palvelee",
 				"twitter": "alko_oy",
-				"website": "http://www.alko.fi"
+				"website": "https://www.alko.fi/"
 			},
 			"label": "Alko",
 			"logos": {
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Alko.svg"
 			},
 			"officialWebsites": [
-				"http://www.alko.fi"
+				"https://www.alko.fi/"
 			]
 		},
 		"Q18499520": {
@@ -184368,12 +184978,11 @@
 				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FSteuerring-Logo%20ohne-Claim%20freistehend%20RGB%20klein.jpg&width=150"
 			},
 			"officialWebsites": [
-				"https://www.steuerring.de/",
-				"https://www.lhrd.com"
+				"https://www.steuerring.de/"
 			]
 		},
 		"Q1868258": {
-			"description": "German nationwide wage tax assistance association",
+			"description": "German income tax assistance association",
 			"identities": {
 				"facebook": "lohnsteuerhilfe.bayern",
 				"website": "https://www.lohi.de/",
@@ -184383,7 +184992,7 @@
 			"label": "Lohnsteuerhilfe Bayern",
 			"logos": {
 				"facebook": "https://graph.facebook.com/lohnsteuerhilfe.bayern/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FLohi-Signet.png&width=150"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Lohnsteuerhilfe Bayern Logo 2013.svg"
 			},
 			"officialWebsites": [
 				"https://www.lohi.de/"
@@ -184525,9 +185134,13 @@
 		"Q18720350": {
 			"description": "Spanish cooperative credit institution",
 			"identities": {
+				"facebook": "crjaen",
 				"website": "https://www.cajaruraldejaen.com/es"
 			},
 			"label": "Caja Rural de Ja\u00e9n, Barcelona y Madrid, S.C.C",
+			"logos": {
+				"facebook": "https://graph.facebook.com/crjaen/picture?type=large"
+			},
 			"officialWebsites": [
 				"https://www.cajaruraldejaen.com/es"
 			]
@@ -184906,7 +185519,7 @@
 			"label": "Hans Anders",
 			"logos": {
 				"facebook": "https://graph.facebook.com/hansanders.nl/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FHans%20Anders%20Logo.png&width=150"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo of Hans Anders.svg"
 			},
 			"officialWebsites": [
 				"https://www.hansanders.nl/",
@@ -186016,7 +186629,6 @@
 			"identities": {
 				"facebook": "metrodemadrid",
 				"instagram": "metro_madrid",
-				"linkedin": "metro-de-madrid",
 				"twitter": "metro_madrid",
 				"website": "https://www.metromadrid.es/en"
 			},
@@ -186326,7 +186938,7 @@
 			"label": "Harley-Davidson",
 			"logos": {
 				"facebook": "https://graph.facebook.com/harley-davidson/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Harley-Davidson logo.svg"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Harley Davidson orange logo.svg"
 			},
 			"officialWebsites": [
 				"https://www.harley-davidson.com/",
@@ -186797,11 +187409,16 @@
 		"Q19381396": {
 			"description": "Norwegian florist chain",
 			"identities": {
-				"website": "https://www.mestergronn.no"
+				"facebook": "mestergronn",
+				"website": "https://www.mestergronn.no/"
 			},
 			"label": "Mester gr\u00f8nn",
+			"logos": {
+				"facebook": "https://graph.facebook.com/mestergronn/picture?type=large",
+				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FMester%20Gronn%20Logo%20Ny.png&width=150"
+			},
 			"officialWebsites": [
-				"https://www.mestergronn.no"
+				"https://www.mestergronn.no/"
 			]
 		},
 		"Q19382082": {
@@ -186827,6 +187444,27 @@
 			"label": "Sm\u00e5kraft AS",
 			"officialWebsites": [
 				"http://www.smaakraft.no/"
+			]
+		},
+		"Q19392507": {
+			"description": "Norwegian interior and kitchenware retail chain",
+			"identities": {
+				"facebook": "Tilbords",
+				"instagram": "tilbords",
+				"linkedin": "tilbords-as",
+				"tiktok": "tilbordsno",
+				"website": "https://www.tilbords.no/",
+				"youtubeHandle": "tilbords3760"
+			},
+			"label": "Tilbords",
+			"locationInfoWebsites": [
+				"https://www.tilbords.no/butikker/"
+			],
+			"logos": {
+				"facebook": "https://graph.facebook.com/Tilbords/picture?type=large"
+			},
+			"officialWebsites": [
+				"https://www.tilbords.no/"
 			]
 		},
 		"Q1939269": {
@@ -187051,6 +187689,7 @@
 			"description": "postal service of the \u00c5land Islands",
 			"identities": {
 				"facebook": "alandpost.ax",
+				"instagram": "alandpost",
 				"website": "https://www.alandpost.ax",
 				"youtube": "UCQGyNf-mhb3OT1Ce2bvDerw",
 				"youtubeHandle": "postaland"
@@ -188076,7 +188715,7 @@
 			"label": "Sam's Club",
 			"logos": {
 				"facebook": "https://graph.facebook.com/samsclub/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Sam's Club Logo 2020.svg"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Sam's Club logo 2026.svg"
 			},
 			"officialWebsites": [
 				"https://www.samsclub.com/",
@@ -189548,7 +190187,7 @@
 			"label": "Norli",
 			"logos": {
 				"facebook": "https://graph.facebook.com/NorliBokhandel/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Norli.svg"
+				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FNorli-logo%20Siden-1890%202023.png&width=150"
 			},
 			"officialWebsites": [
 				"https://www.norli.no"
@@ -193074,7 +193713,7 @@
 				"website": "https://www.victoriassecret.com/pink",
 				"youtube": "UCAx72qxfBq_df6gTB1yNWwA"
 			},
-			"label": "Pink",
+			"label": "morin Christophe Pink",
 			"locationInfoWebsites": [
 				"https://stores.victoriassecret.com/"
 			],
@@ -193653,7 +194292,8 @@
 			},
 			"label": "Pfalzwerke",
 			"logos": {
-				"facebook": "https://graph.facebook.com/PfalzwerkeAktiengesellschaft/picture?type=large"
+				"facebook": "https://graph.facebook.com/PfalzwerkeAktiengesellschaft/picture?type=large",
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Pfalzwerke logo.svg"
 			},
 			"officialWebsites": [
 				"https://www.pfalzwerke.de"
@@ -197059,6 +197699,16 @@
 				"http://www.metro.kyiv.ua/"
 			]
 		},
+		"Q21592512": {
+			"description": "Norwegian company",
+			"identities": {
+				"website": "https://espira.no/"
+			},
+			"label": "Espira Gruppen",
+			"officialWebsites": [
+				"https://espira.no/"
+			]
+		},
 		"Q215934": {
 			"description": "London-based international non-profit organization",
 			"identities": {
@@ -197687,7 +198337,7 @@
 				"weibo": "1892475055",
 				"youtube": "UCclHSnngVTZK7LEOQAzcg1w"
 			},
-			"label": "chanella",
+			"label": "Chanel",
 			"logos": {
 				"facebook": "https://graph.facebook.com/chanel/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Chanel logo.svg"
@@ -197850,7 +198500,7 @@
 			]
 		},
 		"Q219060": {
-			"description": "country in West Asia",
+			"description": "state in West Asia",
 			"identities": {
 				"website": "https://president.ps/"
 			},
@@ -198134,7 +198784,7 @@
 			]
 		},
 		"Q22004746": {
-			"description": "bus company operating services in the English county of Cornwall",
+			"description": "bus company operating services in Cornwall",
 			"identities": {
 				"facebook": "CornwallbyKernow",
 				"twitter": "by_Kernow",
@@ -198810,8 +199460,7 @@
 				"https://www.regiojet.sk/",
 				"https://www.regiojet.cz",
 				"https://www.regiojet.de/",
-				"https://www.regiojet.hu/",
-				"http://rj.cz/"
+				"https://www.regiojet.hu/"
 			]
 		},
 		"Q22128125": {
@@ -200729,14 +201378,17 @@
 			"identities": {
 				"facebook": "PIERRECARDINOFFICIAL",
 				"twitter": "pierrecardin",
-				"website": "https://pierrecardin.com"
+				"website": "http://www.pierrecardin.com.tr/"
 			},
 			"label": "Pierre Cardin",
 			"logos": {
-				"facebook": "https://graph.facebook.com/PIERRECARDINOFFICIAL/picture?type=large"
+				"facebook": "https://graph.facebook.com/PIERRECARDINOFFICIAL/picture?type=large",
+				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FPierre%20cardin%20textlogo.png&width=150"
 			},
 			"officialWebsites": [
-				"https://pierrecardin.com"
+				"https://pierrecardin.com",
+				"http://pierrecardin.com/en/",
+				"http://www.pierrecardin.com.tr/"
 			]
 		},
 		"Q22926586": {
@@ -202842,7 +203494,6 @@
 			},
 			"label": "Rolls-Royce Motor Cars",
 			"logos": {
-				"facebook": "https://graph.facebook.com/rollsroycemotorcars/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Rolls-Royce Motor Cars logo.svg"
 			},
 			"officialWebsites": [
@@ -203214,14 +203865,14 @@
 		"Q2359984": {
 			"description": "German energy company",
 			"identities": {
-				"website": "http://www.sw-magdeburg.de/"
+				"website": "https://www.sw-magdeburg.de"
 			},
 			"label": "St\u00e4dtische Werke Magdeburg",
 			"logos": {
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/SWM Magdeburg Logo 2026.svg"
 			},
 			"officialWebsites": [
-				"http://www.sw-magdeburg.de/"
+				"https://www.sw-magdeburg.de"
 			]
 		},
 		"Q236": {
@@ -203832,7 +204483,7 @@
 		"Q2381223": {
 			"description": "retail chain specializing in electronics and consumer appliances",
 			"identities": {
-				"facebook": "mediamarkt",
+				"facebook": "mediamarktsaturn",
 				"instagram": "mediamarkt_deutschland",
 				"linkedin": "mediamarkt-deutschland",
 				"tiktok": "mediamarkt",
@@ -203842,7 +204493,7 @@
 			},
 			"label": "MediaMarkt",
 			"logos": {
-				"facebook": "https://graph.facebook.com/mediamarkt/picture?type=large",
+				"facebook": "https://graph.facebook.com/mediamarktsaturn/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Media Markt logo.svg"
 			},
 			"officialWebsites": [
@@ -209750,7 +210401,7 @@
 			"label": "Vodafone Germany",
 			"logos": {
 				"facebook": "https://graph.facebook.com/vodafoneDE/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FVodafone%20logo%202017.png&width=150"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Vodafone logo 2017.svg"
 			},
 			"officialWebsites": [
 				"https://www.vodafone.de/"
@@ -211504,7 +212155,7 @@
 			},
 			"label": "M\u00fcnchner Verkehrs- und Tarifverbund",
 			"logos": {
-				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/MVV Logo 2022.svg"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Icon MVV white.svg"
 			},
 			"officialWebsites": [
 				"https://www.mvv-muenchen.de"
@@ -211711,7 +212362,8 @@
 			},
 			"label": "Airtel Nigeria",
 			"logos": {
-				"facebook": "https://graph.facebook.com/airtelng/picture?type=large"
+				"facebook": "https://graph.facebook.com/airtelng/picture?type=large",
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Airtel Africa logo.svg"
 			},
 			"officialWebsites": [
 				"https://www.airtel.com.ng/"
@@ -212294,10 +212946,13 @@
 		"Q26251945": {
 			"description": "governing body for Valencia, Spain",
 			"identities": {
+				"facebook": "AjuntamentVLC",
+				"instagram": "ajuntamentvlc",
 				"website": "http://www.valencia.es/"
 			},
 			"label": "Valencia City Council",
 			"logos": {
+				"facebook": "https://graph.facebook.com/AjuntamentVLC/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Ajuntament de Val\u00e8ncia (dreta compacte).svg"
 			},
 			"officialWebsites": [
@@ -214380,7 +215035,8 @@
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Honor Logo (2020).svg"
 			},
 			"officialWebsites": [
-				"https://www.honor.com/"
+				"https://www.honor.com/",
+				"https://www.hihonor.com/"
 			]
 		},
 		"Q27074": {
@@ -214431,7 +215087,8 @@
 				"linkedin": "van-cleef-&-arpels",
 				"pinterest": "vancleefarpels",
 				"twitter": "vancleefarpels",
-				"website": "https://www.vancleefarpels.com"
+				"website": "https://www.vancleefarpels.com",
+				"youtube": "UCgu20z_Tg8l5maKgVHDYQNA"
 			},
 			"label": "Van Cleef & Arpels",
 			"logos": {
@@ -215230,11 +215887,15 @@
 		"Q2745140": {
 			"description": "city in Michigan, USA",
 			"identities": {
-				"website": "http://www.ci.alma.mi.us/"
+				"facebook": "CityofAlma",
+				"website": "https://myalma.org/"
 			},
 			"label": "Alma",
+			"logos": {
+				"facebook": "https://graph.facebook.com/CityofAlma/picture?type=large"
+			},
 			"officialWebsites": [
-				"http://www.ci.alma.mi.us/"
+				"https://myalma.org/"
 			]
 		},
 		"Q274591": {
@@ -217157,7 +217818,7 @@
 			},
 			"label": "\u00d6BB Nightjet",
 			"logos": {
-				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Nightjet Hungary.svg"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Nightjet NJ letters gray.svg"
 			},
 			"officialWebsites": [
 				"https://www.nightjet.com/"
@@ -218021,15 +218682,14 @@
 		"Q282335": {
 			"description": "municipality of Bahia State, Brazil",
 			"identities": {
-				"website": "https://rodoviaria.de/teixeira-de-freitas-ba/"
+				"website": "http://www.teixeiradefreitas.ba.gov.br/"
 			},
 			"label": "Teixeira de Freitas",
 			"logos": {
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Bras\u00e3o Teixeira de Freitas - BA.svg"
 			},
 			"officialWebsites": [
-				"http://www.teixeiradefreitas.ba.gov.br/",
-				"https://rodoviaria.de/teixeira-de-freitas-ba/"
+				"http://www.teixeiradefreitas.ba.gov.br/"
 			]
 		},
 		"Q28233673": {
@@ -220460,6 +221120,16 @@
 			},
 			"officialWebsites": [
 				"https://www.petz.com.br/"
+			]
+		},
+		"Q28682440": {
+			"description": "restaurant chain",
+			"identities": {
+				"website": "http://www.nanasgreentea.com/"
+			},
+			"label": "Nana's Green Tea",
+			"officialWebsites": [
+				"http://www.nanasgreentea.com/"
 			]
 		},
 		"Q2868678": {
@@ -223285,7 +223955,7 @@
 			],
 			"logos": {
 				"facebook": "https://graph.facebook.com/grupocodere/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FCodere%20favicon.png&width=150"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo-codere.svg"
 			},
 			"officialWebsites": [
 				"https://www.grupocodere.com/",
@@ -224169,7 +224839,7 @@
 			"identities": {
 				"facebook": "alsaautobuses",
 				"twitter": "ALSA_Autobuses",
-				"website": "https://www.alsa.ma/"
+				"website": "https://www.alsa.com/fr/"
 			},
 			"label": "ALSA",
 			"logos": {
@@ -224177,7 +224847,7 @@
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/ALSA 2019 logo.svg"
 			},
 			"officialWebsites": [
-				"https://www.alsa.ma/",
+				"https://www.alsa.com/fr/",
 				"https://www.alsa.es/"
 			]
 		},
@@ -224622,6 +225292,7 @@
 				"facebook": "chevrolet",
 				"instagram": "chevrolet",
 				"pinterest": "chevroletco",
+				"threads": "chevrolet",
 				"tiktok": "chevrolet",
 				"twitter": "ChevyTrucks",
 				"website": "https://www.chevrolet.com/",
@@ -224798,7 +225469,7 @@
 			]
 		},
 		"Q29610": {
-			"description": "US automotive company",
+			"description": "American automotive brand",
 			"identities": {
 				"facebook": "Chrysler",
 				"instagram": "chrysler",
@@ -224810,7 +225481,7 @@
 			"label": "Chrysler",
 			"logos": {
 				"facebook": "https://graph.facebook.com/Chrysler/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Chrysler 1998 wordmark.svg"
+				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FChrysler%20brand%20logo26.png&width=150"
 			},
 			"officialWebsites": [
 				"https://www.chrysler.com/",
@@ -224820,6 +225491,7 @@
 		"Q296108": {
 			"description": "German parking management company",
 			"identities": {
+				"facebook": "apcoaparkingnorway",
 				"twitter": "APCOAUK",
 				"website": "https://www.apcoa.com/"
 			},
@@ -229816,7 +230488,7 @@
 			]
 		},
 		"Q3065651": {
-			"description": "school district in Cincinnati, Ohio, U.S.",
+			"description": "school district in Cincinnati, Ohio, United States",
 			"identities": {
 				"facebook": "CincinnatiPublicSchools",
 				"instagram": "iamcps",
@@ -230709,6 +231381,7 @@
 			"identities": {
 				"facebook": "Lacoste",
 				"instagram": "lacoste",
+				"pinterest": "lacoste",
 				"threads": "lacoste",
 				"twitter": "lacoste",
 				"website": "https://www.lacoste.com/",
@@ -231476,14 +232149,14 @@
 		"Q3109506": {
 			"description": "train service in Spain",
 			"identities": {
-				"website": "http://www.renfe.com/viajeros/mediadistancia/"
+				"website": "https://www.renfe.com/es/es/viajar/prepara-tu-viaje/trenes-media-distancia-avant"
 			},
 			"label": "Media Distancia Renfe",
 			"logos": {
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Renfe Media Distancia.svg"
 			},
 			"officialWebsites": [
-				"http://www.renfe.com/viajeros/mediadistancia/"
+				"https://www.renfe.com/es/es/viajar/prepara-tu-viaje/trenes-media-distancia-avant"
 			]
 		},
 		"Q3110654": {
@@ -231588,7 +232261,7 @@
 			},
 			"label": "McCaf\u00e9",
 			"logos": {
-				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/McCaf\u00e9 logo 2019.svg"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/McCaf\u00e9 logo 2026.svg"
 			},
 			"officialWebsites": [
 				"https://www.mcdonalds.com/mccafe"
@@ -231792,6 +232465,7 @@
 		"Q31188679": {
 			"description": "bank in Northern Cyprus",
 			"identities": {
+				"facebook": "61555750179826",
 				"website": "https://www.capitalbank.com.tr/"
 			},
 			"label": "CapitalBank",
@@ -233984,15 +234658,19 @@
 			"identities": {
 				"facebook": "lorangebleuefrance",
 				"instagram": "lorangebleuefrance",
+				"tiktok": "lorangebleuefrance",
 				"twitter": "LOrangeBleueFR",
-				"website": "https://www.lorangebleue.fr"
+				"website": "https://www.lorangebleue.fr",
+				"youtube": "UCSQxGvlqBg7K16PPhEN0J1A"
 			},
-			"label": "L'Orange Bleue",
+			"label": "L'Orange bleue",
 			"logos": {
 				"facebook": "https://graph.facebook.com/lorangebleuefrance/picture?type=large"
 			},
 			"officialWebsites": [
-				"https://www.lorangebleue.fr"
+				"https://www.lorangebleue.fr",
+				"https://www.lorangebleue.es",
+				"https://www.lorangebleue.pt"
 			]
 		},
 		"Q320514": {
@@ -234092,7 +234770,7 @@
 			]
 		},
 		"Q3206431": {
-			"description": "French bank",
+			"description": "French postal bank",
 			"identities": {
 				"facebook": "labanquepostale",
 				"twitter": "LaBanquePostale",
@@ -234779,7 +235457,6 @@
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Waldorf-Astoria-Logo.svg"
 			},
 			"officialWebsites": [
-				"http://waldorfastoria3.hilton.com/",
 				"https://www.hilton.com/en/waldorf-astoria/"
 			]
 		},
@@ -236304,6 +236981,8 @@
 		"Q3300005": {
 			"description": "French jewelry store chain",
 			"identities": {
+				"facebook": "MATY.bijoutier",
+				"instagram": "maty_officiel",
 				"website": "https://www.maty.com"
 			},
 			"label": "Maty",
@@ -236311,6 +236990,7 @@
 				"https://www.maty.com/bijouteries.html"
 			],
 			"logos": {
+				"facebook": "https://graph.facebook.com/MATY.bijoutier/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo MATY.svg"
 			},
 			"officialWebsites": [
@@ -236477,7 +237157,7 @@
 			]
 		},
 		"Q330658": {
-			"description": "Aerial service branch of Indian Military",
+			"description": "Aerial service branch of the Indian Armed Forces",
 			"identities": {
 				"website": "http://indianairforce.nic.in/"
 			},
@@ -238145,7 +238825,7 @@
 				"facebook": "rcmpns",
 				"instagram": "grcrcmppolice",
 				"twitter": "rcmpgrcpolice",
-				"website": "https://rcmp.ca"
+				"website": "https://grc.ca/fr"
 			},
 			"label": "Royal Canadian Mounted Police",
 			"logos": {
@@ -238153,7 +238833,9 @@
 				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FPatch%20of%20the%20Royal%20Canadian%20Mountain%20Police.png&width=150"
 			},
 			"officialWebsites": [
-				"https://rcmp.ca"
+				"https://rcmp.ca/en",
+				"https://rcmp.ca/fr",
+				"https://grc.ca/fr"
 			]
 		},
 		"Q33518": {
@@ -239994,14 +240676,22 @@
 		"Q3437804": {
 			"description": "Danish retail company",
 			"identities": {
-				"website": "http://www.hifiklubben.com"
+				"facebook": "hifiklubbennl",
+				"website": "https://www.hifiklubben.no/"
 			},
 			"label": "HiFi Klubben",
 			"logos": {
+				"facebook": "https://graph.facebook.com/hifiklubbennl/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/HiFi Klubben.svg"
 			},
 			"officialWebsites": [
-				"http://www.hifiklubben.com"
+				"https://www.hifiklubben.com",
+				"https://www.hifiklubben.fi/",
+				"https://www.hifiklubben.de/",
+				"https://www.hifiklubben.nl/",
+				"https://www.hifiklubben.se/",
+				"https://www.hifiklubben.dk/",
+				"https://www.hifiklubben.no/"
 			]
 		},
 		"Q3438398": {
@@ -240183,15 +240873,15 @@
 			"identities": {
 				"facebook": "freenet",
 				"instagram": "freenet",
-				"website": "https://www.freenet-mobilfunk.de/"
+				"website": "https://www.freenet.de/"
 			},
-			"label": "Freenet DLS",
+			"label": "freenet DLS GmbH",
 			"logos": {
 				"facebook": "https://graph.facebook.com/freenet/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FFreenet-logo-aufblau-rgb%20(1).jpg&width=150"
 			},
 			"officialWebsites": [
-				"https://www.freenet-mobilfunk.de/"
+				"https://www.freenet.de/"
 			]
 		},
 		"Q3448655": {
@@ -243913,12 +244603,17 @@
 			"identities": {
 				"facebook": "vandenborrebelgium",
 				"instagram": "vandenborre",
-				"website": "https://www.vandenborre.be/nl"
+				"linkedin": "fnac-vanden-borre",
+				"pinterest": "vandenborre",
+				"tiktok": "vandenborre.be",
+				"twitter": "VandenBorre",
+				"website": "https://www.vandenborre.be/nl",
+				"youtube": "UCqCT5ZNYK3PoqyC9RGmO1hQ"
 			},
 			"label": "Vanden Borre",
 			"logos": {
 				"facebook": "https://graph.facebook.com/vandenborrebelgium/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Vanden Borre logo (2017).svg"
+				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FVanden%20Borre%20favicon%20512x512.png&width=150"
 			},
 			"officialWebsites": [
 				"https://www.vandenborre.be/fr",
@@ -244201,7 +244896,7 @@
 			"label": "Vodafone Portugal",
 			"logos": {
 				"facebook": "https://graph.facebook.com/vodafonePT/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FVodafone%20logo%202017.png&width=150"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Vodafone logo 2017.svg"
 			},
 			"officialWebsites": [
 				"https://www.vodafone.pt/"
@@ -244272,7 +244967,7 @@
 			},
 			"label": "Indian Navy",
 			"logos": {
-				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian Navy crest.svg"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian Navy Insignia (2022).svg"
 			},
 			"officialWebsites": [
 				"https://indiannavy.gov.in/"
@@ -244688,8 +245383,13 @@
 		},
 		"Q3577882": {
 			"description": "French network of training centers",
+			"identities": {
+				"website": "https://reseau-e2c.fr/"
+			},
 			"label": "Ecole de la Deuxi\u00e8me Chance",
-			"officialWebsites": []
+			"officialWebsites": [
+				"https://reseau-e2c.fr/"
+			]
 		},
 		"Q35794": {
 			"description": "collegiate public research university in Cambridge, England, United Kingdom",
@@ -245685,11 +246385,16 @@
 		"Q3633687": {
 			"description": "Italian cooperative bank",
 			"identities": {
-				"website": "https://www.bapr.it"
+				"linkedin": "baps-banca-agricola-popolare-di-sicilia",
+				"website": "https://www.baps.it/"
 			},
 			"label": "Banca Agricola Popolare di Sicilia",
+			"logos": {
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/BAPS icon.svg"
+			},
 			"officialWebsites": [
-				"https://www.bapr.it"
+				"https://www.bapr.it",
+				"https://www.baps.it/"
 			]
 		},
 		"Q3633705": {
@@ -245834,22 +246539,21 @@
 			]
 		},
 		"Q3639256": {
-			"description": "Italian petrol chain",
+			"description": "Italian energy company",
 			"identities": {
-				"facebook": "beyfinmodena",
+				"facebook": "beyfinspa",
 				"instagram": "beyfin_spa",
 				"linkedin": "beyfin-sapa",
-				"website": "https://www.beyfin.it"
+				"website": "https://www.beyfin.it/",
+				"youtube": "UC7PrrVWGpplOAwiGhiGxl0A"
 			},
 			"label": "Beyfin",
-			"locationInfoWebsites": [
-				"https://www.beyfin.it/stazioni-servizio-beyfin/"
-			],
 			"logos": {
-				"facebook": "https://graph.facebook.com/beyfinmodena/picture?type=large"
+				"facebook": "https://graph.facebook.com/beyfinspa/picture?type=large",
+				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FBeyfin%20(cropped).jpg&width=150"
 			},
 			"officialWebsites": [
-				"https://www.beyfin.it"
+				"https://www.beyfin.it/"
 			]
 		},
 		"Q3644563": {
@@ -245912,17 +246616,6 @@
 			"label": "Caff\u00e8 Vergnano",
 			"officialWebsites": [
 				"http://www.caffevergnano.com"
-			]
-		},
-		"Q3649971": {
-			"description": "autonomous Spanish credit cooperative",
-			"identities": {
-				"linkedin": "grupo-caja-rural",
-				"website": "https://www.grupocajarural.es/"
-			},
-			"label": "Caja Rural Group",
-			"officialWebsites": [
-				"https://www.grupocajarural.es/"
 			]
 		},
 		"Q365": {
@@ -246768,16 +247461,6 @@
 			"label": "Invitel",
 			"officialWebsites": [
 				"https://www.invitel.hu/"
-			]
-		},
-		"Q37320": {
-			"description": "city in and county seat of Cuyahoga County, Ohio, United States",
-			"label": "Cleveland",
-			"logos": {
-				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Seal of Cleveland, Ohio.svg"
-			},
-			"officialWebsites": [
-				"https://www.clevelandohio.gov/"
 			]
 		},
 		"Q37333": {
@@ -248449,7 +249132,7 @@
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Bixi logo.svg"
 			},
 			"officialWebsites": [
-				"http://bixi.com/",
+				"https://bixi.com/fr",
 				"https://montreal.bixi.com",
 				"https://bixi.com/en/"
 			]
@@ -250022,7 +250705,7 @@
 				"twitter": "Ferragamo",
 				"website": "https://www.ferragamo.com/"
 			},
-			"label": "Salvatore Ferragamo Italia S.p.A.",
+			"label": "Salvatore Ferragamo",
 			"logos": {
 				"facebook": "https://graph.facebook.com/FERRAGAMO/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Fergamo - logo (Italy, 2022).svg"
@@ -250532,7 +251215,7 @@
 			"label": "Vodafone Italy",
 			"logos": {
 				"facebook": "https://graph.facebook.com/vodafoneit/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FVodafone%20logo%202017.png&width=150"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Vodafone logo 2017.svg"
 			},
 			"officialWebsites": [
 				"https://www.vodafone.it/",
@@ -250823,9 +251506,13 @@
 		"Q4034834": {
 			"description": "Polish bank",
 			"identities": {
+				"facebook": "Bank.Pocztowy",
 				"website": "https://www.pocztowy.pl"
 			},
 			"label": "Bank Pocztowy",
+			"logos": {
+				"facebook": "https://graph.facebook.com/Bank.Pocztowy/picture?type=large"
+			},
 			"officialWebsites": [
 				"https://www.pocztowy.pl"
 			]
@@ -251507,15 +252194,15 @@
 				"facebook": "WilliamHillSports",
 				"instagram": "williamhillus",
 				"twitter": "WilliamHill",
-				"website": "https://www.williamhill.com/"
+				"website": "https://www.williamhill.it"
 			},
 			"label": "William Hill",
 			"logos": {
 				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FWilliam%20Hill%20logo.png&width=150"
 			},
 			"officialWebsites": [
-				"https://www.williamhill.com/",
-				"https://williamhill.co.uk"
+				"https://www.williamhill.it",
+				"https://williamhill.com"
 			]
 		},
 		"Q405337": {
@@ -253059,7 +253746,7 @@
 			]
 		},
 		"Q4166519": {
-			"description": "Saudi joint stock company",
+			"description": "Saudi Arabian bank",
 			"identities": {
 				"facebook": "alawwalsab",
 				"instagram": "sabbbank",
@@ -253067,7 +253754,7 @@
 				"twitter": "SABBBank",
 				"website": "https://www.sab.com"
 			},
-			"label": "Saudi British Bank",
+			"label": "Saudi Awwal Bank",
 			"logos": {
 				"facebook": "https://graph.facebook.com/alawwalsab/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/SAB logo (since 2023).svg"
@@ -254139,7 +254826,7 @@
 			"description": "national flag of the United States of America",
 			"label": "flag of the United States of America",
 			"logos": {
-				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag of the United States (Web Colors).svg"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag of the United States (DDD-F-416E specifications).svg"
 			},
 			"officialWebsites": []
 		},
@@ -255619,7 +256306,7 @@
 			]
 		},
 		"Q43448": {
-			"description": "former overseas territory in the Indian Ocean",
+			"description": "British overseas territory in the Indian Ocean",
 			"label": "British Indian Ocean Territory",
 			"logos": {
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Coat of arms of the British Indian Ocean Territory.svg"
@@ -257076,10 +257763,9 @@
 				"facebook": "tinkoffbank",
 				"instagram": "tinkoffbank",
 				"threads": "tinkoffbank",
-				"twitter": "tinkoff_bank",
-				"vk": "club62464795",
-				"website": "https://www.tbank.ru",
-				"youtube": "UC-0ow7EjE96DhSVpC19IOVg"
+				"twitter": "tbank_ru",
+				"vk": "tbank",
+				"website": "https://www.tbank.ru"
 			},
 			"label": "T-Bank",
 			"logos": {
@@ -257436,13 +258122,16 @@
 				"facebook": "CenterParcsDE",
 				"instagram": "centerparcsnld",
 				"twitter": "centerparcs",
+				"website": "https://www.centerparcs.eu/",
 				"youtube": "UCL4LQZR97q3MGolEj3JTVCw"
 			},
 			"label": "Center Parcs",
 			"logos": {
 				"facebook": "https://graph.facebook.com/CenterParcsDE/picture?type=large"
 			},
-			"officialWebsites": []
+			"officialWebsites": [
+				"https://www.centerparcs.eu/"
+			]
 		},
 		"Q4481676": {
 			"description": "federal executive body in Russia",
@@ -257559,7 +258248,7 @@
 			]
 		},
 		"Q448931": {
-			"description": "high-speed rail class in Spain, running on both the AVE high-speed rail network and on conventional railway lines",
+			"description": "high-speed rail class in Spain",
 			"identities": {
 				"website": "http://www.renfe.com/"
 			},
@@ -258411,10 +259100,12 @@
 		"Q4581428": {
 			"description": "pharmacy chain in Norway",
 			"identities": {
+				"facebook": "Apotek1",
 				"website": "https://www.apotek1.no/"
 			},
 			"label": "Apotek 1",
 			"logos": {
+				"facebook": "https://graph.facebook.com/Apotek1/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FApotek%201.png&width=150"
 			},
 			"officialWebsites": [
@@ -259675,7 +260366,6 @@
 			},
 			"label": "Access Bank",
 			"logos": {
-				"facebook": "https://graph.facebook.com/AccessBankPlc/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FAccessbank1.png&width=150"
 			},
 			"officialWebsites": [
@@ -260884,6 +261574,7 @@
 			"description": "Finnish grocery store chain",
 			"identities": {
 				"facebook": "alepaan",
+				"instagram": "alepafi",
 				"website": "https://www.alepa.fi/"
 			},
 			"label": "Alepa",
@@ -262152,19 +262843,25 @@
 			]
 		},
 		"Q4750893": {
-			"description": "American bus company",
+			"description": "defunct American bus company",
+			"dissolutions": [
+				{
+					"date": "2026-03-31T00:00:00.000Z"
+				}
+			],
 			"identities": {
 				"facebook": "RideARTbus",
 				"instagram": "rideartbus",
 				"twitter": "RideARTbus",
-				"website": "http://www.rideart.org/"
+				"website": "https://www.rideart.org/"
 			},
 			"label": "Anaheim Resort Transit",
+			"locationInfoWebsites": [],
 			"logos": {
 				"facebook": "https://graph.facebook.com/RideARTbus/picture?type=large"
 			},
 			"officialWebsites": [
-				"http://www.rideart.org/"
+				"https://www.rideart.org/"
 			]
 		},
 		"Q4750896": {
@@ -262243,6 +262940,21 @@
 			"description": "organization",
 			"label": "Andhra Pradesh Board of Secondary Education",
 			"officialWebsites": []
+		},
+		"Q4754837": {
+			"description": "Dutch hotel chain",
+			"identities": {
+				"facebook": "postillionhotels",
+				"website": "https://postillionhotels.com"
+			},
+			"label": "Postillion Hotels",
+			"logos": {
+				"facebook": "https://graph.facebook.com/postillionhotels/picture?type=large",
+				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FPostillion%20logoURL.jpg&width=150"
+			},
+			"officialWebsites": [
+				"https://postillionhotels.com"
+			]
 		},
 		"Q475652": {
 			"description": "nuclear power plant in Seabrook, New Hampshire, United States",
@@ -263099,9 +263811,14 @@
 		"Q48020044": {
 			"description": "governing and administrative body of Barbastro, Spain",
 			"identities": {
+				"facebook": "ayuntamiento.debarbastro",
+				"instagram": "aytobarbastro",
 				"website": "https://www.barbastro.org/"
 			},
 			"label": "Barbastro City Council",
+			"logos": {
+				"facebook": "https://graph.facebook.com/ayuntamiento.debarbastro/picture?type=large"
+			},
 			"officialWebsites": [
 				"https://www.barbastro.org/"
 			]
@@ -264449,9 +265166,6 @@
 				"website": "https://bwoc.co.uk/index.php"
 			},
 			"label": "BWOC",
-			"logos": {
-				"facebook": "https://graph.facebook.com/BWOCFuelSolutions/picture?type=large"
-			},
 			"officialWebsites": [
 				"https://bwoc.co.uk/index.php"
 			]
@@ -264998,12 +265712,16 @@
 		"Q4854103": {
 			"description": "Venezuelan financial institution providing universal private capital banking",
 			"identities": {
+				"facebook": "BNCbanco",
 				"instagram": "bncbanco",
 				"twitter": "bnc_corporativo",
 				"website": "https://www.bncenlinea.com/",
 				"youtube": "UCKpJEu1G5x9WaoNtGdBqw_Q"
 			},
 			"label": "Banco Nacional de Cr\u00e9dito",
+			"logos": {
+				"facebook": "https://graph.facebook.com/BNCbanco/picture?type=large"
+			},
 			"officialWebsites": [
 				"https://www.bncenlinea.com/"
 			]
@@ -267675,6 +268393,24 @@
 				"https://www.lier.kommune.no/"
 			]
 		},
+		"Q48862619": {
+			"description": "transit district in the Katowice metropolitan area, Poland",
+			"identities": {
+				"facebook": "TransportGZM",
+				"linkedin": "zarzad-transportu-metropolitalnego",
+				"website": "https://www.metropoliaztm.pl/"
+			},
+			"label": "Zarz\u0105d Transportu Metropolitalnego",
+			"logos": {
+				"facebook": "https://graph.facebook.com/TransportGZM/picture?type=large",
+				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FZarz%C4%85d%20Transportu%20Metropolitalnego.png&width=150"
+			},
+			"officialWebsites": [
+				"https://www.metropoliaztm.pl/",
+				"https://www.metropoliaztm.pl/en/",
+				"https://www.metropoliaztm.pl/uk/"
+			]
+		},
 		"Q488643": {
 			"description": "Swedish fast food restaurant chain",
 			"identities": {
@@ -267925,20 +268661,6 @@
 			},
 			"officialWebsites": [
 				"https://www.biomarkt.de/"
-			]
-		},
-		"Q488874": {
-			"description": "county in Florida, United States",
-			"identities": {
-				"facebook": "HillsboroughFL"
-			},
-			"label": "Hillsborough County",
-			"logos": {
-				"facebook": "https://graph.facebook.com/HillsboroughFL/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FSeal%20of%20Hillsborough%20County%2C%20Florida.png&width=150"
-			},
-			"officialWebsites": [
-				"https://hcfl.gov/"
 			]
 		},
 		"Q4888750": {
@@ -270928,10 +271650,11 @@
 		"Q4944037": {
 			"description": "chain of ophthalmic and dispensing optician stores in the United Kingdom",
 			"identities": {
-				"website": "https://www.boots.com/opticians"
+				"website": "https://www.bootsopticians.com/"
 			},
 			"label": "Boots Opticians",
 			"officialWebsites": [
+				"https://www.bootsopticians.com/",
 				"https://www.boots.com/opticians"
 			]
 		},
@@ -270959,16 +271682,6 @@
 			},
 			"officialWebsites": [
 				"http://www.dtro.or.kr/"
-			]
-		},
-		"Q494624": {
-			"description": "county in Florida, United States",
-			"identities": {
-				"youtube": "UCkFUpAuNegNExxOKo_5KJ6w"
-			},
-			"label": "Broward County",
-			"officialWebsites": [
-				"https://www.broward.org/"
 			]
 		},
 		"Q494711": {
@@ -274315,10 +275028,14 @@
 				"linkedin": "camden-property-trust",
 				"pinterest": "camdenliving",
 				"threads": "camdenliving",
+				"twitter": "CamdenLiving",
 				"website": "https://www.camdenliving.com/",
 				"youtubeHandle": "CamdenTV"
 			},
 			"label": "Camden Property Trust",
+			"locationInfoWebsites": [
+				"https://www.camdenliving.com/"
+			],
 			"logos": {
 				"facebook": "https://graph.facebook.com/CamdenLiving/picture?type=large"
 			},
@@ -275371,6 +276088,7 @@
 			},
 			"label": "Carulla",
 			"logos": {
+				"facebook": "https://graph.facebook.com/SupermercadosCarulla/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FCarulla%20logo.png&width=150"
 			},
 			"officialWebsites": [
@@ -275615,6 +276333,7 @@
 			"description": "Convenience store chain located in the UK",
 			"identities": {
 				"facebook": "keystores",
+				"tiktok": "keystoreuk",
 				"twitter": "KeyStores",
 				"website": "https://www.keystore.co.uk/"
 			},
@@ -280117,7 +280836,7 @@
 			]
 		},
 		"Q5175488": {
-			"description": "Retail chain operated by Outdoor and Cycle Concepts Ltd",
+			"description": "Retail chain operated by Cotswold Outdoor Group Ltd",
 			"identities": {
 				"facebook": "CotswoldOutdoor",
 				"instagram": "cotswoldoutdoor",
@@ -280998,6 +281717,7 @@
 			},
 			"label": "Curves International",
 			"logos": {
+				"facebook": "https://graph.facebook.com/Curves/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Curves fitness logo.svg"
 			},
 			"officialWebsites": [
@@ -281029,7 +281749,7 @@
 			"officialWebsites": []
 		},
 		"Q5197076": {
-			"description": "public library in the United States",
+			"description": "public library in Ohio, United States",
 			"identities": {
 				"website": "http://www.cuyahogalibrary.org"
 			},
@@ -281527,7 +282247,12 @@
 			]
 		},
 		"Q52159668": {
-			"description": "German DIY store chain",
+			"description": "former German DIY store chain",
+			"dissolutions": [
+				{
+					"date": "2026-01-01T00:00:00.000Z"
+				}
+			],
 			"identities": {
 				"facebook": "hammerraumstylisten",
 				"instagram": "hammerfachmarkt",
@@ -282225,7 +282950,7 @@
 		},
 		"Q525410": {
 			"description": "flag of the French overseas department of R\u00e9union",
-			"label": "flag of R\u00e9union",
+			"label": "Flag of R\u00e9union",
 			"logos": {
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag of France.svg"
 			},
@@ -284453,11 +285178,13 @@
 			]
 		},
 		"Q5322728": {
-			"description": "private for-profit university based in Virginia Beach, Virginia",
+			"description": "private university based in Virginia Beach, Virginia",
 			"identities": {
 				"facebook": "ecpiuniversity",
 				"instagram": "ecpiuniversity",
+				"linkedin": "ecpi-university",
 				"threads": "ecpiuniversity",
+				"tiktok": "ecpiuniversity",
 				"twitter": "ECPIUniversity",
 				"website": "http://www.ecpi.edu"
 			},
@@ -286377,7 +287104,7 @@
 			]
 		},
 		"Q5369829": {
-			"description": "building in Vienna, Austria",
+			"description": "diplomatic mission of Poland to Austria",
 			"identities": {
 				"website": "https://www.gov.pl/austria"
 			},
@@ -289389,24 +290116,6 @@
 				"http://www.firstnational.com/"
 			]
 		},
-		"Q5453752": {
-			"description": "former American financial services company based in San Francisco, California",
-			"dissolutions": [
-				{
-					"date": "2023-05-01T00:00:00.000Z",
-					"upgrade": "Q192314"
-				}
-			],
-			"identities": {
-				"instagram": "firstrepublic",
-				"twitter": "firstrepublic",
-				"website": "http://www.firstrepublic.com/"
-			},
-			"label": "First Republic Bank",
-			"officialWebsites": [
-				"http://www.firstrepublic.com/"
-			]
-		},
 		"Q5453756": {
 			"description": "American private equity firm",
 			"identities": {
@@ -291396,6 +292105,26 @@
 				"https://www.hksuning.com"
 			]
 		},
+		"Q54935547": {
+			"description": "gas company in the Czech Republic",
+			"identities": {
+				"facebook": "PrimagasCZ",
+				"instagram": "primagas_cz",
+				"linkedin": "primagas",
+				"website": "https://www.primagas.cz/",
+				"youtube": "UCidinXCDrh0sDCPXBnPUDgA"
+			},
+			"label": "PRIMAGAS",
+			"locationInfoWebsites": [
+				"https://www.primagas.cz/prodejci?view=map&dealerType=Autogas"
+			],
+			"logos": {
+				"facebook": "https://graph.facebook.com/PrimagasCZ/picture?type=large"
+			},
+			"officialWebsites": [
+				"https://www.primagas.cz/"
+			]
+		},
 		"Q5493608": {
 			"description": "health care organization in British Columbia, Canada",
 			"identities": {
@@ -291415,9 +292144,15 @@
 		"Q5493657": {
 			"description": "school district in Michigan",
 			"identities": {
+				"facebook": "FraserSchools",
+				"instagram": "fraserschools",
+				"linkedin": "fraser-public-schools",
 				"website": "https://www.fraser.k12.mi.us/"
 			},
 			"label": "Fraser Public Schools",
+			"logos": {
+				"facebook": "https://graph.facebook.com/FraserSchools/picture?type=large"
+			},
 			"officialWebsites": [
 				"https://www.fraser.k12.mi.us/"
 			]
@@ -294030,13 +294765,18 @@
 			"description": "Brazilian restaurant chain",
 			"identities": {
 				"facebook": "redegiraffas",
-				"twitter": "redegiraffas",
-				"website": "http://www.giraffas.com.br"
+				"instagram": "redegiraffas",
+				"linkedin": "giraffas",
+				"threads": "redegiraffas",
+				"tiktok": "giraffinhasoficial",
+				"twitter": "GiraffasOficial",
+				"website": "http://www.giraffas.com.br",
+				"youtube": "UCKWWKktqqDirIHEhNdRfp3A"
 			},
 			"label": "Giraffas",
 			"logos": {
 				"facebook": "https://graph.facebook.com/redegiraffas/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Giraffas (fast food).svg"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Giraffas logo.svg"
 			},
 			"officialWebsites": [
 				"http://www.giraffas.com.br"
@@ -295735,19 +296475,6 @@
 				"https://araratbank.am"
 			]
 		},
-		"Q5600185": {
-			"description": "regional bank based in South Dakota",
-			"identities": {
-				"facebook": "500391873328778",
-				"linkedin": "great-western-bank",
-				"twitter": "bank_great",
-				"website": "https://www.greatwesternbank.com/"
-			},
-			"label": "Great Western Bank",
-			"officialWebsites": [
-				"https://www.greatwesternbank.com/"
-			]
-		},
 		"Q5600272": {
 			"description": "American quick-serve restaurant chain",
 			"identities": {
@@ -295782,7 +296509,7 @@
 			]
 		},
 		"Q5600434": {
-			"description": "operator of public and medical transportation in and around the cities of Attleboro and Taunton, Massachusetts, United States",
+			"description": "bus network in Massachusetts, US",
 			"identities": {
 				"facebook": "GATRATRANSIT",
 				"website": "http://www.gatra.org/"
@@ -296838,8 +297565,7 @@
 			},
 			"label": "Afriquia",
 			"logos": {
-				"facebook": "https://graph.facebook.com/afriquia.officiel/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FAfriquia-smdc-175639.png&width=150"
+				"facebook": "https://graph.facebook.com/afriquia.officiel/picture?type=large"
 			},
 			"officialWebsites": [
 				"http://www.afriquia.ma"
@@ -299505,11 +300231,16 @@
 		"Q57076": {
 			"description": "municipality in Akershus County, Norway",
 			"identities": {
+				"facebook": "baerumkommune",
+				"instagram": "kommunebaerum",
+				"linkedin": "baerumkommune",
 				"twitter": "baerumkommune",
-				"website": "https://baerum.kommune.no"
+				"website": "https://baerum.kommune.no",
+				"youtube": "UCamdT_2clP85R_nNaxCk6BQ"
 			},
 			"label": "B\u00e6rum Municipality",
 			"logos": {
+				"facebook": "https://graph.facebook.com/baerumkommune/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/B\u00e6rum komm.svg"
 			},
 			"officialWebsites": [
@@ -299640,19 +300371,28 @@
 		"Q5714792": {
 			"description": "municipal governing body of Algeciras, Spain",
 			"identities": {
-				"website": "http://www.algeciras.es/es/index.html"
+				"facebook": "aytoalgeciras",
+				"website": "https://www.algeciras.es/"
 			},
 			"label": "Algeciras City Council",
+			"logos": {
+				"facebook": "https://graph.facebook.com/aytoalgeciras/picture?type=large",
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Escudo de Algeciras (C\u00e1diz).svg"
+			},
 			"officialWebsites": [
-				"http://www.algeciras.es/es/index.html"
+				"https://www.algeciras.es/"
 			]
 		},
 		"Q5714812": {
 			"description": "local government of Castell\u00f3 de la Plana, Valencian Community (Spain)",
 			"identities": {
+				"facebook": "ajuntamentdecastello",
 				"website": "https://www.castello.es/es/inicio"
 			},
 			"label": "Castell\u00f3 de la Plana City Council",
+			"logos": {
+				"facebook": "https://graph.facebook.com/ajuntamentdecastello/picture?type=large"
+			},
 			"officialWebsites": [
 				"https://www.castello.es/es/inicio"
 			]
@@ -299696,11 +300436,14 @@
 			]
 		},
 		"Q5714931": {
-			"description": "cultural property in Santa Cruz de Tenerife, Spain",
 			"identities": {
+				"facebook": "AyuntamientoSantaCruz",
 				"website": "http://www.santacruzdetenerife.es/"
 			},
 			"label": "Santa Cruz de Tenerife City Council",
+			"logos": {
+				"facebook": "https://graph.facebook.com/AyuntamientoSantaCruz/picture?type=large"
+			},
 			"officialWebsites": [
 				"http://www.santacruzdetenerife.es/"
 			]
@@ -299868,6 +300611,11 @@
 				"https://www.gruposupervielle.com/"
 			]
 		},
+		"Q5718037": {
+			"description": "guatemalan bank",
+			"label": "Banco Agromercantil",
+			"officialWebsites": []
+		},
 		"Q5718071": {
 			"description": "Argentine bank",
 			"identities": {
@@ -299966,6 +300714,7 @@
 		"Q5719155": {
 			"description": "Spanish cooperative credit institution",
 			"identities": {
+				"facebook": "100063831711372",
 				"instagram": "cajaruraldearagon",
 				"twitter": "cajaruralaragon",
 				"website": "https://www.cajaruraldearagon.es"
@@ -300404,6 +301153,24 @@
 			},
 			"officialWebsites": [
 				"https://puntadelcielo.com.mx/"
+			]
+		},
+		"Q5739398": {
+			"description": "banking organization",
+			"identities": {
+				"facebook": "CRASTURIAS",
+				"linkedin": "crasturias",
+				"website": "http://www.cajaruraldeasturias.com"
+			},
+			"label": "Caja Rural de Asturias",
+			"locationInfoWebsites": [
+				"https://www.cajaruraldeasturias.com/es/buscador-oficinas-cajeros"
+			],
+			"logos": {
+				"facebook": "https://graph.facebook.com/CRASTURIAS/picture?type=large"
+			},
+			"officialWebsites": [
+				"http://www.cajaruraldeasturias.com"
 			]
 		},
 		"Q574": {
@@ -301344,6 +302111,7 @@
 		"Q578252": {
 			"description": "Spanish bank",
 			"identities": {
+				"instagram": "bancamarch",
 				"linkedin": "banca-march",
 				"twitter": "bancamarch",
 				"website": "https://www.bancamarch.es/es/",
@@ -303750,7 +304518,7 @@
 				"instagram": "quironsalud",
 				"linkedin": "quironsalud",
 				"twitter": "quironsalud",
-				"website": "https://www.hmhospitales.com/",
+				"website": "https://www.quironsalud.com/",
 				"youtube": "UC1Xp5xg-r2Au-kQdIorviwg"
 			},
 			"label": "Quir\u00f3nsalud Hospital Group",
@@ -303758,7 +304526,7 @@
 				"facebook": "https://graph.facebook.com/quironsalud.es/picture?type=large"
 			},
 			"officialWebsites": [
-				"https://www.hmhospitales.com/"
+				"https://www.quironsalud.com/"
 			]
 		},
 		"Q5887912": {
@@ -305652,6 +306420,20 @@
 				"https://www.avangrid.com/"
 			]
 		},
+		"Q59843664": {
+			"description": "Georgian vehicle inspection service",
+			"identities": {
+				"facebook": "umartivesad.ge",
+				"website": "https://greenway.ge/"
+			},
+			"label": "Greenway",
+			"logos": {
+				"facebook": "https://graph.facebook.com/umartivesad.ge/picture?type=large"
+			},
+			"officialWebsites": [
+				"https://greenway.ge/"
+			]
+		},
 		"Q5984914": {
 			"description": "public transport bus service in the Historical Territory of Gipuzkoa (Spain)",
 			"identities": {
@@ -305744,7 +306526,7 @@
 		"Q598884": {
 			"description": "hotel brand by Hilton Worldwide",
 			"identities": {
-				"facebook": "hilton",
+				"facebook": "HiltonHotels",
 				"instagram": "hiltonhotels",
 				"linkedin": "hilton",
 				"pinterest": "hiltonhotels",
@@ -305754,7 +306536,7 @@
 			},
 			"label": "Hilton Hotels & Resorts",
 			"logos": {
-				"facebook": "https://graph.facebook.com/hilton/picture?type=large",
+				"facebook": "https://graph.facebook.com/HiltonHotels/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FHI%20mk%20logo%20hiltonbrandlogo.jpg&width=150"
 			},
 			"officialWebsites": [
@@ -306199,9 +306981,13 @@
 		"Q60051077": {
 			"description": "local government in Spain",
 			"identities": {
+				"facebook": "AytoPonferrada",
 				"website": "https://www.ponferrada.org/"
 			},
 			"label": "Ponferrada City Council",
+			"logos": {
+				"facebook": "https://graph.facebook.com/AytoPonferrada/picture?type=large"
+			},
 			"officialWebsites": [
 				"https://www.ponferrada.org/"
 			]
@@ -306216,13 +307002,22 @@
 		},
 		"Q60051355": {
 			"description": "local government in Spain",
+			"identities": {
+				"facebook": "100069378122260"
+			},
 			"label": "Los Corrales de Buelna City Council",
 			"officialWebsites": []
 		},
 		"Q60051501": {
 			"description": "local government in Spain",
+			"identities": {
+				"facebook": "100060829945931",
+				"website": "https://sanfelicesdebuelna.es/"
+			},
 			"label": "San Felices de Buelna City Council",
-			"officialWebsites": []
+			"officialWebsites": [
+				"https://sanfelicesdebuelna.es/"
+			]
 		},
 		"Q60052546": {
 			"description": "local government in Spain",
@@ -306242,8 +307037,17 @@
 		},
 		"Q60053482": {
 			"description": "local government in Spain",
+			"identities": {
+				"facebook": "multimedia.sanroque",
+				"website": "https://www.sanroque.es/"
+			},
 			"label": "San Roque city government",
-			"officialWebsites": []
+			"logos": {
+				"facebook": "https://graph.facebook.com/multimedia.sanroque/picture?type=large"
+			},
+			"officialWebsites": [
+				"https://www.sanroque.es/"
+			]
 		},
 		"Q6005623": {
 			"description": "St. Louis based pizza chain",
@@ -306713,6 +307517,9 @@
 				"website": "http://www.in.gov/dnr/"
 			},
 			"label": "Indiana Department of Natural Resources",
+			"logos": {
+				"facebook": "https://graph.facebook.com/INdnr/picture?type=large"
+			},
 			"officialWebsites": [
 				"http://www.in.gov/dnr/"
 			]
@@ -307468,11 +308275,6 @@
 			"logos": {
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Flag of Tennessee.svg"
 			},
-			"officialWebsites": []
-		},
-		"Q6052214": {
-			"description": "municipal ordinance applied in several Spanish cities",
-			"label": "Ordenanza Reguladora de Aparcamiento",
 			"officialWebsites": []
 		},
 		"Q60537": {
@@ -308864,7 +309666,6 @@
 			},
 			"label": "M\u00f6bius",
 			"logos": {
-				"facebook": "https://graph.facebook.com/stgalofficielle/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo M\u00f6bius.svg"
 			},
 			"officialWebsites": [
@@ -309799,23 +310600,6 @@
 			},
 			"label": "With Wheat",
 			"officialWebsites": []
-		},
-		"Q6106": {
-			"description": "seat of\u00a0Multnomah County, and largest city in state of Oregon, United States",
-			"identities": {
-				"facebook": "PortlandORGov",
-				"twitter": "PortlandGov",
-				"website": "https://www.portland.gov/"
-			},
-			"label": "Portland",
-			"logos": {
-				"facebook": "https://graph.facebook.com/PortlandORGov/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Seal of Portland, Oregon.svg"
-			},
-			"officialWebsites": [
-				"https://www.portland.gov/",
-				"https://www.portlandoregon.gov/"
-			]
 		},
 		"Q61062124": {
 			"description": "Danish sporting goods retailer",
@@ -311500,9 +312284,14 @@
 		"Q61612780": {
 			"description": "government of the Brazilian state of Minas Gerais",
 			"identities": {
+				"facebook": "governomg",
+				"instagram": "governomg",
 				"website": "https://www.mg.gov.br/"
 			},
 			"label": "Government of Minas Gerais",
+			"logos": {
+				"facebook": "https://graph.facebook.com/governomg/picture?type=large"
+			},
 			"officialWebsites": [
 				"https://www.mg.gov.br/"
 			]
@@ -312051,21 +312840,6 @@
 			"officialWebsites": [
 				"https://www.jennycraig.com/",
 				"https://www.jennycraig.com.au/"
-			]
-		},
-		"Q61799370": {
-			"description": "Danish clothing brand and retail chain with over 700 stores worldwide",
-			"identities": {
-				"facebook": "ONLY",
-				"instagram": "only_official",
-				"website": "https://www.only.com/"
-			},
-			"label": "ONLY",
-			"logos": {
-				"facebook": "https://graph.facebook.com/ONLY/picture?type=large"
-			},
-			"officialWebsites": [
-				"https://www.only.com/"
 			]
 		},
 		"Q61803820": {
@@ -313342,8 +314116,7 @@
 				"facebook": "https://graph.facebook.com/OPTICALIAGRUPO/picture?type=large"
 			},
 			"officialWebsites": [
-				"https://www.opticalia.com/",
-				"https://www.opticalia.es"
+				"https://www.opticalia.com/"
 			]
 		},
 		"Q62082410": {
@@ -313498,7 +314271,7 @@
 		"Q620875": {
 			"description": "American multinational tire manufacturer",
 			"identities": {
-				"facebook": "GoodyearNorthAmerica",
+				"facebook": "Goodyear",
 				"instagram": "goodyear",
 				"threads": "goodyear",
 				"twitter": "goodyear",
@@ -313508,6 +314281,9 @@
 			"locationInfoWebsites": [
 				"https://www.goodyear.com/en_US/stores-find"
 			],
+			"logos": {
+				"facebook": "https://graph.facebook.com/Goodyear/picture?type=large"
+			},
 			"officialWebsites": [
 				"https://www.goodyear.com/",
 				"http://www.goodyear.eu/",
@@ -316320,9 +317096,13 @@
 		"Q6275177": {
 			"description": "community college in Ellisville, Mississippi, U.S.",
 			"identities": {
+				"facebook": "JonesCollege",
 				"website": "http://www.jcjc.edu/"
 			},
 			"label": "Jones County Junior College",
+			"logos": {
+				"facebook": "https://graph.facebook.com/JonesCollege/picture?type=large"
+			},
 			"officialWebsites": [
 				"http://www.jcjc.edu/"
 			]
@@ -316826,6 +317606,7 @@
 			"description": "state-owned enterprise in Finland",
 			"identities": {
 				"facebook": "metsahallitus",
+				"instagram": "metsahallitus_forststyrelsen",
 				"twitter": "metsahallitus",
 				"website": "https://www.metsa.fi/"
 			},
@@ -317689,7 +318470,7 @@
 		"Q63436906": {
 			"description": "chain of tanning salons in the UK",
 			"identities": {
-				"facebook": "indigosunretail",
+				"facebook": "indigosunuk",
 				"instagram": "indigosuntanning",
 				"website": "https://www.indigosun.co.uk"
 			},
@@ -317697,6 +318478,9 @@
 			"locationInfoWebsites": [
 				"https://www.indigosun.co.uk/locations"
 			],
+			"logos": {
+				"facebook": "https://graph.facebook.com/indigosunuk/picture?type=large"
+			},
 			"officialWebsites": [
 				"https://www.indigosun.co.uk"
 			]
@@ -317717,6 +318501,21 @@
 			},
 			"officialWebsites": [
 				"https://www.fab.mil.br/"
+			]
+		},
+		"Q6346093": {
+			"description": "chain of coffee shops in Norway",
+			"identities": {
+				"facebook": "kaffebrenneriet",
+				"instagram": "kaffebrenneriet.no",
+				"website": "https://www.kaffebrenneriet.no/"
+			},
+			"label": "Kaffebrenneriet",
+			"logos": {
+				"facebook": "https://graph.facebook.com/kaffebrenneriet/picture?type=large"
+			},
+			"officialWebsites": [
+				"https://www.kaffebrenneriet.no/"
 			]
 		},
 		"Q634710": {
@@ -317839,8 +318638,13 @@
 		},
 		"Q63533453": {
 			"description": "electric grid provider in Spain",
+			"identities": {
+				"website": "https://www.ufd.es/"
+			},
 			"label": "Uni\u00f3n Fenosa Distribuci\u00f3n",
-			"officialWebsites": []
+			"officialWebsites": [
+				"https://www.ufd.es/"
+			]
 		},
 		"Q635484": {
 			"description": "Italy-based international luxury fashion house",
@@ -319964,7 +320768,7 @@
 			]
 		},
 		"Q64139027": {
-			"description": "Dutch online and offline retailer of clothing, shoes, bags and accessories",
+			"description": "Dutch retailer of clothing, shoes, bags and accessories",
 			"identities": {
 				"facebook": "144173012295385",
 				"instagram": "omoda",
@@ -320775,17 +321579,6 @@
 				"https://www.khnp.co.kr/eng/"
 			]
 		},
-		"Q643215": {
-			"description": "city in British Columbia, Canada",
-			"identities": {
-				"twitter": "cityofcoquitlam",
-				"website": "https://www.coquitlam.ca/"
-			},
-			"label": "Coquitlam",
-			"officialWebsites": [
-				"https://www.coquitlam.ca/"
-			]
-		},
 		"Q643228": {
 			"description": "Verbandsgemeinde in Rhineland-Palatinate, Germany",
 			"identities": {
@@ -321533,8 +322326,20 @@
 		},
 		"Q64575203": {
 			"description": "public transport network of the Chaumont conurbation in France",
+			"identities": {
+				"facebook": "100071337105752",
+				"twitter": "cmonbus",
+				"website": "https://www.cmonbus.com"
+			},
 			"label": "CMonbus",
-			"officialWebsites": []
+			"logos": {
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo C'monBus (Chaumont).svg"
+			},
+			"officialWebsites": [
+				"https://www.cmonbus.com",
+				"http://lebus-chaumont.com",
+				"http://www.ville-chaumont.fr/lebus/index.html"
+			]
 		},
 		"Q6458636": {
 			"description": "private hospital operator in South Africa",
@@ -323193,7 +323998,7 @@
 			]
 		},
 		"Q6499202": {
-			"description": "American multinational department store chain",
+			"description": "American department store chain",
 			"identities": {
 				"facebook": "sears",
 				"instagram": "sears",
@@ -323246,16 +324051,6 @@
 			},
 			"officialWebsites": [
 				"https://www.peoplesjewellers.com/"
-			]
-		},
-		"Q65": {
-			"description": "seat of Los Angeles County, and largest city in California, United States",
-			"label": "Los Angeles",
-			"logos": {
-				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Wordmark of Los Angeles, California.svg"
-			},
-			"officialWebsites": [
-				"https://lacity.gov/"
 			]
 		},
 		"Q65007482": {
@@ -323362,6 +324157,25 @@
 			"officialWebsites": [
 				"https://fmcna.com/",
 				"http://www.fmc-ag.com"
+			]
+		},
+		"Q6503164": {
+			"description": "consolidated government of Jacksonville and Duval County in Florida, United States",
+			"identities": {
+				"facebook": "CityofJax",
+				"instagram": "cityofjax",
+				"twitter": "CityofJax",
+				"website": "https://www.jacksonville.gov/"
+			},
+			"label": "City of Jacksonville",
+			"logos": {
+				"facebook": "https://graph.facebook.com/CityofJax/picture?type=large",
+				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FSeal%20of%20Jacksonville%2C%20Florida.png&width=150"
+			},
+			"officialWebsites": [
+				"https://www.jacksonville.gov/",
+				"http://www.ci.jax.fl.us/",
+				"http://www.coj.net/"
 			]
 		},
 		"Q65040183": {
@@ -326061,6 +326875,7 @@
 			"description": "Transit bus system in Orange County, California",
 			"identities": {
 				"facebook": "ocbus",
+				"instagram": "rideocbus",
 				"twitter": "RideOCBus",
 				"website": "https://www.octa.net/getting-around/bus/oc-bus/bus-overview/"
 			},
@@ -326069,7 +326884,8 @@
 				"https://www.octa.net/getting-around/bus/oc-bus/routes-and-schedules/routes-and-schedules/"
 			],
 			"logos": {
-				"facebook": "https://graph.facebook.com/ocbus/picture?type=large"
+				"facebook": "https://graph.facebook.com/ocbus/picture?type=large",
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/OC Bus logo.svg"
 			},
 			"officialWebsites": [
 				"https://www.octa.net/getting-around/bus/oc-bus/bus-overview/"
@@ -327330,7 +328146,7 @@
 			"description": "Central university located in New Delhi",
 			"identities": {
 				"facebook": "UniversityofDelhi",
-				"website": "http://www.du.ac.in"
+				"website": "https://www.du.ac.in/"
 			},
 			"label": "University of Delhi",
 			"logos": {
@@ -327338,7 +328154,7 @@
 				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FDelhi%20University's%20official%20logo.png&width=150"
 			},
 			"officialWebsites": [
-				"http://www.du.ac.in"
+				"https://www.du.ac.in/"
 			]
 		},
 		"Q6651763": {
@@ -330439,9 +331255,6 @@
 				"website": "https://www.ave.cz"
 			},
 			"label": "AVE",
-			"logos": {
-				"facebook": "https://graph.facebook.com/AVEcz.CZ/picture?type=large"
-			},
 			"officialWebsites": [
 				"https://www.ave.cz"
 			]
@@ -332770,14 +333583,14 @@
 		"Q685485": {
 			"description": "railway line in the metropolitan area of Bilbao, Spain",
 			"identities": {
-				"website": "http://www.renfe.com/viajeros/cercanias/bilbao/index.html"
+				"website": "https://www.renfe.com/es/es/cercanias/cercanias-bilbao"
 			},
 			"label": "Cercan\u00edas Bilbao",
 			"logos": {
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Cercanias Logo.svg"
 			},
 			"officialWebsites": [
-				"http://www.renfe.com/viajeros/cercanias/bilbao/index.html"
+				"https://www.renfe.com/es/es/cercanias/cercanias-bilbao"
 			]
 		},
 		"Q685533": {
@@ -336640,8 +337453,13 @@
 				"https://hop-on-hop-off-tickets.com"
 			]
 		},
+		"Q6981018": {
+			"description": "organization",
+			"label": "natur\u00e9O",
+			"officialWebsites": []
+		},
 		"Q698140": {
-			"description": "multi-purpose public venue in Vienna, Austria, with a public bath and stages, serving millions of people yearly",
+			"description": "multi-purpose public venue in Vienna, Austria, with a public bath and stages",
 			"identities": {
 				"website": "https://www.stadthalle.com/"
 			},
@@ -339215,7 +340033,7 @@
 			},
 			"label": "German Research Foundation",
 			"logos": {
-				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/DFG-logo-blau.svg"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo German Research Foundation GRF.svg"
 			},
 			"officialWebsites": [
 				"https://www.dfg.de/",
@@ -339240,6 +340058,7 @@
 			"identities": {
 				"facebook": "oboticario",
 				"instagram": "oboticario",
+				"threads": "oboticario",
 				"twitter": "oBoticario",
 				"website": "https://www.boticario.com/",
 				"youtube": "UCBzHXqTZlKVe_aoDU5cbfRw"
@@ -339339,11 +340158,11 @@
 			"description": "community college in Ocean County, New Jersey, U.S.",
 			"identities": {
 				"twitter": "oceanedu",
-				"website": "http://www.ocean.edu/"
+				"website": "https://www.ocean.edu/"
 			},
 			"label": "Ocean County College",
 			"officialWebsites": [
-				"http://www.ocean.edu/"
+				"https://www.ocean.edu/"
 			]
 		},
 		"Q707602": {
@@ -340482,13 +341301,22 @@
 			"description": "public bycycle sharing system in Oslo, Norway",
 			"identities": {
 				"facebook": "bysykkeloslo",
-				"twitter": "oslobysykkel"
+				"instagram": "oslobysykkel",
+				"twitter": "oslobysykkel",
+				"website": "https://oslobysykkel.no/en"
 			},
 			"label": "Oslo Bysykkel",
+			"locationInfoWebsites": [
+				"https://oslobysykkel.no/stasjoner",
+				"https://oslobysykkel.no/en/stations"
+			],
 			"logos": {
 				"facebook": "https://graph.facebook.com/bysykkeloslo/picture?type=large"
 			},
-			"officialWebsites": []
+			"officialWebsites": [
+				"https://oslobysykkel.no/",
+				"https://oslobysykkel.no/en"
+			]
 		},
 		"Q7107051": {
 			"description": "provider and maintainer of rapid transit wagons and equipment",
@@ -343567,7 +344395,7 @@
 			]
 		},
 		"Q721162": {
-			"description": "telecommunications company predominantly serving Australian customers",
+			"description": "Australian telecommunications company",
 			"identities": {
 				"facebook": "Telstra",
 				"instagram": "telstra",
@@ -345537,7 +346365,7 @@
 				"snapchat": "coachnyc",
 				"threads": "coach",
 				"twitter": "coach",
-				"website": "http://www.coach.com",
+				"website": "https://www.coach.com",
 				"weibo": "coachchina",
 				"youtube": "UC0Ecp-GtoM5xxRC4hvSLirg"
 			},
@@ -345547,7 +346375,7 @@
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Coach New Logo.svg"
 			},
 			"officialWebsites": [
-				"http://www.coach.com",
+				"https://www.coach.com",
 				"https://japan.coach.com/",
 				"https://www.coachoutlet.com/"
 			]
@@ -346590,7 +347418,7 @@
 			]
 		},
 		"Q730893": {
-			"description": "swedish beauty company",
+			"description": "Swedish beauty company",
 			"identities": {
 				"facebook": "oriflame",
 				"instagram": "oriflame",
@@ -347770,9 +348598,6 @@
 				"website": "https://robinsonsmalls.com/"
 			},
 			"label": "Robinsons Malls",
-			"logos": {
-				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FRobinsons%20Malls%20Logo.png&width=150"
-			},
 			"officialWebsites": [
 				"https://robinsonsmalls.com/",
 				"http://www.robinsonsmalls.com/"
@@ -348884,7 +349709,7 @@
 			"label": "Coldwell Banker",
 			"logos": {
 				"facebook": "https://graph.facebook.com/coldwellbanker/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Coldwell Banker logo.svg"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Coldwell Banker logo 2026.svg"
 			},
 			"officialWebsites": [
 				"https://www.coldwellbanker.com",
@@ -351878,11 +352703,13 @@
 		"Q749474": {
 			"description": "Mexican financial group",
 			"identities": {
+				"facebook": "Banamex",
 				"twitter": "Citibanamex",
 				"website": "http://www.banamex.com/es/conoce_banamex/quienes_somos/grupo_financiero_banamex.htm"
 			},
 			"label": "Financial Group Banamex",
 			"logos": {
+				"facebook": "https://graph.facebook.com/Banamex/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Banamex.svg"
 			},
 			"officialWebsites": [
@@ -351892,9 +352719,13 @@
 		"Q7495163": {
 			"description": "high school in Ridgecrest, Kern County, California",
 			"identities": {
+				"facebook": "burroughsburros",
 				"website": "https://www.edline.net/pages/Burroughs_HS/"
 			},
 			"label": "Sherman E. Burroughs High School",
+			"logos": {
+				"facebook": "https://graph.facebook.com/burroughsburros/picture?type=large"
+			},
 			"officialWebsites": [
 				"https://www.edline.net/pages/Burroughs_HS/"
 			]
@@ -352217,6 +353048,7 @@
 			"identities": {
 				"facebook": "ruter.no",
 				"instagram": "ruter_no",
+				"snapchat": "ruter_no",
 				"twitter": "Ruter",
 				"website": "https://ruter.no"
 			},
@@ -353199,8 +354031,17 @@
 		},
 		"Q7545650": {
 			"description": "school district in the U.S. state of New York",
+			"identities": {
+				"facebook": "SmithtownSchools",
+				"website": "https://www.smithtown.k12.ny.us/"
+			},
 			"label": "Smithtown Central School District",
-			"officialWebsites": []
+			"logos": {
+				"facebook": "https://graph.facebook.com/SmithtownSchools/picture?type=large"
+			},
+			"officialWebsites": [
+				"https://www.smithtown.k12.ny.us/"
+			]
 		},
 		"Q7545728": {
 			"description": "restaurant chain in Canada",
@@ -354369,6 +355210,9 @@
 				"website": "https://www.speedway.com/"
 			},
 			"label": "Speedway",
+			"locationInfoWebsites": [
+				"https://www.speedway.com/locations"
+			],
 			"logos": {
 				"facebook": "https://graph.facebook.com/SpeedwayStores/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Speedway LLC logo.svg"
@@ -355770,10 +356614,11 @@
 		"Q76206398": {
 			"description": "power producer in Norway",
 			"identities": {
-				"website": "http://www.eviny.no"
+				"website": "https://fornybar.eviny.no/"
 			},
 			"label": "Eviny Fornybar",
 			"officialWebsites": [
+				"https://fornybar.eviny.no/",
 				"http://www.eviny.no"
 			]
 		},
@@ -360653,6 +361498,9 @@
 		"Q783490": {
 			"description": "flag",
 			"label": "flag of the Association of Southeast Asian Nations",
+			"logos": {
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Infobox ASEAN flag.svg"
+			},
 			"officialWebsites": []
 		},
 		"Q7834921": {
@@ -361838,7 +362686,7 @@
 				"facebook": "unionbankph",
 				"instagram": "unionbankph",
 				"twitter": "unionbankph",
-				"website": "http://www.unionbankph.com",
+				"website": "https://www.unionbankph.com",
 				"youtube": "UC1VWqsyBFfw_rvbs8xmpgYg"
 			},
 			"label": "Union Bank of the Philippines",
@@ -361847,6 +362695,7 @@
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/UnionBank PH logo.svg"
 			},
 			"officialWebsites": [
+				"https://www.unionbankph.com",
 				"http://www.unionbankph.com"
 			]
 		},
@@ -362901,7 +363750,7 @@
 			"label": "Avon Products Inc.",
 			"logos": {
 				"facebook": "https://graph.facebook.com/Avon/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Avon Products logo (2023).svg"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Avon 2026.svg"
 			},
 			"officialWebsites": [
 				"https://www.avonworldwide.com/",
@@ -365058,14 +365907,16 @@
 		"Q7979844": {
 			"description": "convenience store chain based in Powell, Tennessee",
 			"identities": {
-				"website": "http://www.weigels.com"
+				"facebook": "weigelsstores",
+				"website": "https://www.weigels.com"
 			},
 			"label": "Weigel's",
 			"logos": {
+				"facebook": "https://graph.facebook.com/weigelsstores/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FWeigel's%20logo-black.png&width=150"
 			},
 			"officialWebsites": [
-				"http://www.weigels.com"
+				"https://www.weigels.com"
 			]
 		},
 		"Q798": {
@@ -365397,7 +366248,7 @@
 			"label": "West Elm",
 			"logos": {
 				"facebook": "https://graph.facebook.com/westelm/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FWest%20Elm%20logo.png&width=150"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/West Elm logo.svg"
 			},
 			"officialWebsites": [
 				"https://www.westelm.com"
@@ -365871,18 +366722,18 @@
 				"facebook": "WetzelsPretzels",
 				"instagram": "wetzelspretzels",
 				"twitter": "wetzelspretzels",
-				"website": "https://www.wetzels.com/home"
+				"website": "https://www.wetzels.com/"
 			},
 			"label": "Wetzel's Pretzels",
 			"logos": {
 				"facebook": "https://graph.facebook.com/WetzelsPretzels/picture?type=large"
 			},
 			"officialWebsites": [
-				"https://www.wetzels.com/home"
+				"https://www.wetzels.com/"
 			]
 		},
 		"Q7991690": {
-			"description": "Bus agency serving Whatcom County, Washington, USA",
+			"description": "bus agency serving Whatcom County, Washington, United States",
 			"identities": {
 				"website": "https://www.ridewta.com/"
 			},
@@ -366000,7 +366851,7 @@
 				"twitter": "WhiteStuffUK",
 				"website": "https://www.whitestuff.com/global/"
 			},
-			"label": "White Stuff Clothing",
+			"label": "White Stuff",
 			"logos": {
 				"facebook": "https://graph.facebook.com/WhiteStuffUK/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FWhite-stuff-logo.gif&width=150"
@@ -368005,14 +368856,11 @@
 				}
 			],
 			"identities": {
-				"facebook": "bancosantander",
-				"instagram": "santander_es",
 				"twitter": "santander_es",
 				"website": "http://www.bancopastor.es/"
 			},
 			"label": "Banco Pastor",
 			"logos": {
-				"facebook": "https://graph.facebook.com/bancosantander/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FLogo%20pastor168x78.gif%3Bpv91c0cc0e0080a771.gif&width=150"
 			},
 			"officialWebsites": [
@@ -368225,9 +369073,13 @@
 		"Q806501": {
 			"description": "elevated rapid transit system in the Bangkok Metropolitan Region",
 			"identities": {
+				"facebook": "BTSSkyTrain",
 				"website": "https://www.bts.co.th/eng/index.html"
 			},
 			"label": "BTS Skytrain",
+			"logos": {
+				"facebook": "https://graph.facebook.com/BTSSkyTrain/picture?type=large"
+			},
 			"officialWebsites": [
 				"https://www.bts.co.th/eng/index.html"
 			]
@@ -368404,14 +369256,15 @@
 		"Q806653": {
 			"description": "Polish Bank",
 			"identities": {
-				"facebook": "santanderbankpolska",
-				"instagram": "santanderbankpolska",
+				"facebook": "erstepl",
+				"instagram": "erste_bankpolska",
 				"twitter": "SantanderBankPL",
 				"website": "https://www.erste.pl/",
 				"youtube": "UCbBDnfG5Ofxbw2om35P6YQw"
 			},
 			"label": "Erste Bank Polska",
 			"logos": {
+				"facebook": "https://graph.facebook.com/erstepl/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Erste Logo 2023.svg"
 			},
 			"officialWebsites": [
@@ -370570,11 +371423,13 @@
 		"Q8210810": {
 			"description": "local government body",
 			"identities": {
+				"facebook": "AyuntamientodeValladolid",
 				"twitter": "AyuntamientoVLL",
 				"website": "https://www.valladolid.es/es"
 			},
 			"label": "Valladolid City Council",
 			"logos": {
+				"facebook": "https://graph.facebook.com/AyuntamientodeValladolid/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Valladolid-COA.svg"
 			},
 			"officialWebsites": [
@@ -370738,14 +371593,14 @@
 			"description": "manufacturer of shoes and sportswear",
 			"identities": {
 				"facebook": "563689403486806",
-				"website": "https://mephistousa.com/"
+				"website": "https://www.mephisto.com/"
 			},
 			"label": "Mephisto",
 			"logos": {
 				"facebook": "https://graph.facebook.com/563689403486806/picture?type=large"
 			},
 			"officialWebsites": [
-				"http://www.mephisto.com",
+				"https://www.mephisto.com/",
 				"https://mephistousa.com/"
 			]
 		},
@@ -372112,7 +372967,7 @@
 			"label": "Ferrocarrils de la Generalitat de Catalunya",
 			"logos": {
 				"facebook": "https://graph.facebook.com/FerrocarrilsdelaGeneralitat/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferrocarrils de la Generalitat de Catalunya logo (2019).svg"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/FGC logo (2019).svg"
 			},
 			"officialWebsites": [
 				"https://www.fgc.cat/"
@@ -373190,7 +374045,7 @@
 			"label": "Vodafone Ukraine",
 			"logos": {
 				"facebook": "https://graph.facebook.com/VFUkraine/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Vodafone Logo.svg"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Vodafone logo 2017.svg"
 			},
 			"officialWebsites": [
 				"https://www.vodafone.ua/",
@@ -374095,7 +374950,7 @@
 			"label": "Bharti Airtel",
 			"logos": {
 				"facebook": "https://graph.facebook.com/AirtelIndia/picture?type=large",
-				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Bharti Airtel logo.svg"
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Airtel logo.svg"
 			},
 			"officialWebsites": [
 				"https://www.airtel.com",
@@ -379420,6 +380275,26 @@
 				"https://bostonpizza.com/"
 			]
 		},
+		"Q894583": {
+			"description": "library system in Boston, Massachusetts",
+			"identities": {
+				"facebook": "bostonpubliclibrary",
+				"instagram": "bplboston",
+				"linkedin": "boston-public-library",
+				"twitter": "BPLBoston",
+				"website": "https://www.bpl.org/",
+				"youtube": "UCReaDHRdbH-uSgL-34FZRCA",
+				"youtubeHandle": "bostonpubliclibraryofficial"
+			},
+			"label": "Boston Public Library",
+			"logos": {
+				"facebook": "https://graph.facebook.com/bostonpubliclibrary/picture?type=large",
+				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Seal of the Boston Public Library.svg"
+			},
+			"officialWebsites": [
+				"https://www.bpl.org/"
+			]
+		},
 		"Q894870": {
 			"description": "Italian cosmetics company",
 			"identities": {
@@ -382248,10 +383123,14 @@
 		"Q92212": {
 			"description": "city with powiat rights of Poland",
 			"identities": {
+				"facebook": "MiastoOpole",
+				"instagram": "przebojowe_opole",
+				"twitter": "miasto_opole",
 				"website": "http://www.opole.pl"
 			},
 			"label": "Opole",
 			"logos": {
+				"facebook": "https://graph.facebook.com/MiastoOpole/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FLogo%20of%20Opole.png&width=150"
 			},
 			"officialWebsites": [
@@ -382513,7 +383392,8 @@
 			},
 			"label": "Ergo Hestia",
 			"logos": {
-				"facebook": "https://graph.facebook.com/ERGOHestia/picture?type=large"
+				"facebook": "https://graph.facebook.com/ERGOHestia/picture?type=large",
+				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FLogo%20Grupy%20ERGO%20Hestia.png&width=150"
 			},
 			"officialWebsites": [
 				"http://www.ergohestia.pl"
@@ -385333,7 +386213,7 @@
 				"website": "https://www.eurobank.gr",
 				"youtube": "UC5eMXKH6-4uWU2MK8tj-nzw"
 			},
-			"label": "Eurobank Ergasias",
+			"label": "Eurobank",
 			"logos": {
 				"facebook": "https://graph.facebook.com/319859041765749/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/wiki/Special:FilePath/Eurobank logo 2021.svg"
@@ -385623,18 +386503,24 @@
 			]
 		},
 		"Q95722097": {
-			"description": "Tea store in Malaysia",
+			"description": "Beverage store chain in Malaysia",
 			"identities": {
-				"facebook": "tealiveasia",
-				"website": "https://www.tealive.com.my/"
+				"facebook": "tealiveph",
+				"instagram": "tealiveph",
+				"tiktok": "tealivephilippines",
+				"website": "https://tealive.com.ph"
 			},
 			"label": "Tealive",
+			"locationInfoWebsites": [
+				"https://www.loob.com.my/global"
+			],
 			"logos": {
-				"facebook": "https://graph.facebook.com/tealiveasia/picture?type=large",
+				"facebook": "https://graph.facebook.com/tealiveph/picture?type=large",
 				"wikidata": "https://commons.wikimedia.org/w/index.php?title=Special%3ARedirect%2Ffile%2FTealife%20logo.png&width=150"
 			},
 			"officialWebsites": [
-				"https://www.tealive.com.my/"
+				"https://www.tealive.com.my/",
+				"https://tealive.com.ph"
 			]
 		},
 		"Q95736969": {
@@ -387576,6 +388462,7 @@
 			"identities": {
 				"facebook": "CacauShow",
 				"instagram": "cacaushow",
+				"threads": "cacaushow",
 				"twitter": "cacaushow",
 				"website": "https://www.cacaushow.com.br",
 				"youtube": "UCjqkvuygAknApMU1lIX5cYw"
@@ -390321,7 +391208,7 @@
 			]
 		},
 		"Q988751": {
-			"description": "city in Oregon, USA",
+			"description": "city in Lincoln County, Oregon, United States",
 			"identities": {
 				"website": "http://www.lincolncity.org/"
 			},
@@ -390877,8 +391764,13 @@
 		},
 		"Q99614176": {
 			"description": "medical store established by the Kerala State Civil Supplies Corporation (Supplyco)",
+			"identities": {
+				"website": "https://supplycokerala.com/"
+			},
 			"label": "Supplyco Medical Store",
-			"officialWebsites": []
+			"officialWebsites": [
+				"https://supplycokerala.com/"
+			]
 		},
 		"Q99620868": {
 			"description": "German appliance retail chain",
@@ -391420,8 +392312,13 @@
 		},
 		"Q99960935": {
 			"description": "medical stores promoted by Government of Kerala through its department of cooperatives, aiming to bring medicines at lower cost in the market",
+			"identities": {
+				"website": "https://consumerfed.net/neethi-medical-store/"
+			},
 			"label": "Neethi Medical Store",
-			"officialWebsites": []
+			"officialWebsites": [
+				"https://consumerfed.net/neethi-medical-store/"
+			]
 		},
 		"Q99964922": {
 			"description": "healthcare organization",

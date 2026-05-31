@@ -1,9 +1,9 @@
 {
 	"_meta": {
-		"generated": "2026-05-15T14:45:12.496Z",
-		"hash": "d95106017465b4a49271bbf67e08cd2f",
-		"url": "https://cdn.jsdelivr.net/npm/name-suggestion-index@7.2.20260515/dist/json/nsi.json",
-		"version": "7.2.20260515"
+		"generated": "2026-05-30T15:58:55.737Z",
+		"hash": "32fe3fbfdb57e8e2ba0378150234fe64",
+		"url": "https://cdn.jsdelivr.net/npm/name-suggestion-index@7.2.20260530/dist/json/nsi.json",
+		"version": "7.2.20260530"
 	},
 	"nsi": {
 		"brands/advertising/totem": {
@@ -62,6 +62,21 @@
 						"advertising": "totem",
 						"brand": "76",
 						"brand:wikidata": "Q1658320"
+					}
+				},
+				{
+					"displayName": "7Sette",
+					"fromTemplate": true,
+					"id": "7sette-996b0f",
+					"locationSet": {
+						"include": [
+							"it"
+						]
+					},
+					"tags": {
+						"advertising": "totem",
+						"brand": "7Sette",
+						"brand:wikidata": "Q139764897"
 					}
 				},
 				{
@@ -3347,6 +3362,21 @@
 					}
 				},
 				{
+					"displayName": "Flaga",
+					"fromTemplate": true,
+					"id": "flaga-bb27a8",
+					"locationSet": {
+						"include": [
+							"cz"
+						]
+					},
+					"tags": {
+						"advertising": "totem",
+						"brand": "Flaga",
+						"brand:wikidata": "Q135843213"
+					}
+				},
+				{
 					"displayName": "Flash",
 					"fromTemplate": true,
 					"id": "flash-2d75ef",
@@ -5283,6 +5313,26 @@
 					}
 				},
 				{
+					"displayName": "Love's Alternative Energy",
+					"fromTemplate": true,
+					"id": "lovesalternativeenergy-5708fd",
+					"locationSet": {
+						"include": [
+							"ca",
+							"us"
+						]
+					},
+					"matchNames": [
+						"trillium cng",
+						"trillium usa, gain clean fuel cng"
+					],
+					"tags": {
+						"advertising": "totem",
+						"brand": "Love's Alternative Energy",
+						"brand:wikidata": "Q139895750"
+					}
+				},
+				{
 					"displayName": "Lukoil",
 					"fromTemplate": true,
 					"id": "lukoil-2514f0",
@@ -7001,6 +7051,21 @@
 						"advertising": "totem",
 						"brand": "Prim",
 						"brand:wikidata": "Q58218055"
+					}
+				},
+				{
+					"displayName": "Primagas",
+					"fromTemplate": true,
+					"id": "primagas-bb27a8",
+					"locationSet": {
+						"include": [
+							"cz"
+						]
+					},
+					"tags": {
+						"advertising": "totem",
+						"brand": "Primagas",
+						"brand:wikidata": "Q54935547"
 					}
 				},
 				{
@@ -8950,6 +9015,21 @@
 						"advertising": "totem",
 						"brand": "Tom Thumb",
 						"brand:wikidata": "Q7817826"
+					}
+				},
+				{
+					"displayName": "Tomegas",
+					"fromTemplate": true,
+					"id": "tomegas-bb27a8",
+					"locationSet": {
+						"include": [
+							"cz"
+						]
+					},
+					"tags": {
+						"advertising": "totem",
+						"brand": "Tomegas",
+						"brand:wikidata": "Q133257590"
 					}
 				},
 				{
@@ -14183,9 +14263,9 @@
 						"brand": "Arab African International Bank",
 						"brand:ar": "\u0627\u0644\u0628\u0646\u0643 \u0627\u0644\u0639\u0631\u0628\u064a \u0627\u0644\u0625\u0641\u0631\u064a\u0642\u064a \u0627\u0644\u062f\u0648\u0644\u064a",
 						"brand:en": "Arab African International Bank",
-						"brand:wikidata": "Q126391861",
+						"brand:wikidata": "Q12184644",
 						"operator": "Arab African International Bank",
-						"operator:wikidata": "Q126391861"
+						"operator:wikidata": "Q12184644"
 					}
 				},
 				{
@@ -14711,9 +14791,9 @@
 					"tags": {
 						"amenity": "atm",
 						"brand": "Bam",
-						"brand:wikidata": "Q129652114",
+						"brand:wikidata": "Q5718037",
 						"operator": "Bam",
-						"operator:wikidata": "Q129652114"
+						"operator:wikidata": "Q5718037"
 					}
 				},
 				{
@@ -19505,6 +19585,29 @@
 					}
 				},
 				{
+					"displayName": "Caixa Rural Galega",
+					"fromTemplate": true,
+					"id": "caixaruralgalega-3f0c51",
+					"locationSet": {
+						"include": [
+							"es-c.geojson",
+							"es-lu.geojson",
+							"es-or.geojson",
+							"es-po.geojson"
+						]
+					},
+					"matchNames": [
+						"caja rural gallega"
+					],
+					"tags": {
+						"amenity": "atm",
+						"brand": "Caixa Rural Galega",
+						"brand:wikidata": "Q12384941",
+						"operator": "Caixa Rural Galega",
+						"operator:wikidata": "Q12384941"
+					}
+				},
+				{
 					"displayName": "Caixabank (Espa\u00f1a)",
 					"fromTemplate": true,
 					"id": "caixabank-b48e80",
@@ -19539,23 +19642,6 @@
 					}
 				},
 				{
-					"displayName": "Caja Rural",
-					"fromTemplate": true,
-					"id": "cajarural-b48e80",
-					"locationSet": {
-						"include": [
-							"es"
-						]
-					},
-					"tags": {
-						"amenity": "atm",
-						"brand": "Caja Rural",
-						"brand:wikidata": "Q3649971",
-						"operator": "Caja Rural",
-						"operator:wikidata": "Q3649971"
-					}
-				},
-				{
 					"displayName": "Caja Rural de Arag\u00f3n",
 					"fromTemplate": true,
 					"id": "cajaruraldearagon-b48e80",
@@ -19573,6 +19659,25 @@
 						"brand:wikidata": "Q5719155",
 						"operator": "Caja Rural de Arag\u00f3n",
 						"operator:wikidata": "Q5719155"
+					}
+				},
+				{
+					"displayName": "Caja Rural de Asturias",
+					"fromTemplate": true,
+					"id": "cajaruraldeasturias-3cace8",
+					"locationSet": {
+						"include": [
+							"es-o.geojson"
+						]
+					},
+					"tags": {
+						"amenity": "atm",
+						"brand": "Caja Rural de Asturias",
+						"brand:ast": "Caxa Rural d'Asturies",
+						"brand:es": "Caja Rural de Asturias",
+						"brand:wikidata": "Q5739398",
+						"operator": "Caja Rural de Asturias",
+						"operator:wikidata": "Q5739398"
 					}
 				},
 				{
@@ -22829,7 +22934,7 @@
 				{
 					"displayName": "First Interstate Bank",
 					"fromTemplate": true,
-					"id": "firstinterstatebancsystem-93d3a2",
+					"id": "firstinterstatebank-93d3a2",
 					"locationSet": {
 						"include": [
 							"us"
@@ -22839,13 +22944,15 @@
 						"1st interstate",
 						"1st interstate bancsystem",
 						"1st interstate bank",
-						"first interstate"
+						"first interstate",
+						"first interstate bancsystem",
+						"great western bank"
 					],
 					"tags": {
 						"amenity": "atm",
-						"brand": "First Interstate BancSystem",
+						"brand": "First Interstate Bank",
 						"brand:wikidata": "Q5453107",
-						"operator": "First Interstate BancSystem",
+						"operator": "First Interstate Bank",
 						"operator:wikidata": "Q5453107"
 					}
 				},
@@ -22987,23 +23094,6 @@
 						"brand:wikidata": "Q130383275",
 						"operator": "First Neighborhood Bank",
 						"operator:wikidata": "Q130383275"
-					}
-				},
-				{
-					"displayName": "First Republic Bank",
-					"fromTemplate": true,
-					"id": "firstrepublicbank-93d3a2",
-					"locationSet": {
-						"include": [
-							"us"
-						]
-					},
-					"tags": {
-						"amenity": "atm",
-						"brand": "First Republic Bank",
-						"brand:wikidata": "Q5453752",
-						"operator": "First Republic Bank",
-						"operator:wikidata": "Q5453752"
 					}
 				},
 				{
@@ -23619,23 +23709,6 @@
 						"brand:wikidata": "Q1543702",
 						"operator": "Graub\u00fcndner Kantonalbank",
 						"operator:wikidata": "Q1543702"
-					}
-				},
-				{
-					"displayName": "Great Western Bank",
-					"fromTemplate": true,
-					"id": "greatwesternbank-93d3a2",
-					"locationSet": {
-						"include": [
-							"us"
-						]
-					},
-					"tags": {
-						"amenity": "atm",
-						"brand": "Great Western Bank",
-						"brand:wikidata": "Q5600185",
-						"operator": "Great Western Bank",
-						"operator:wikidata": "Q5600185"
 					}
 				},
 				{
@@ -29966,6 +30039,24 @@
 					}
 				},
 				{
+					"displayName": "Security First Bank (Nebraska and South Dakota)",
+					"fromTemplate": true,
+					"id": "securityfirstbank-7db575",
+					"locationSet": {
+						"include": [
+							"us-ne.geojson",
+							"us-sd.geojson"
+						]
+					},
+					"tags": {
+						"amenity": "atm",
+						"brand": "Security First Bank",
+						"brand:wikidata": "Q139972572",
+						"operator": "Security First Bank",
+						"operator:wikidata": "Q139972572"
+					}
+				},
+				{
 					"displayName": "Security Service Federal Credit Union",
 					"fromTemplate": true,
 					"id": "securityservicefederalcreditunion-93d3a2",
@@ -30154,6 +30245,25 @@
 						"brand:wikidata": "Q124465825",
 						"operator": "SHB",
 						"operator:wikidata": "Q124465825"
+					}
+				},
+				{
+					"displayName": "Shinhan Bank",
+					"fromTemplate": true,
+					"id": "shinhanbank-93d3a2",
+					"locationSet": {
+						"include": [
+							"us"
+						]
+					},
+					"tags": {
+						"amenity": "atm",
+						"brand": "Shinhan Bank",
+						"brand:en": "Shinhan Bank",
+						"brand:ko": "\uc2e0\ud55c\uc740\ud589",
+						"brand:wikidata": "Q487230",
+						"operator": "Shinhan Bank",
+						"operator:wikidata": "Q487230"
 					}
 				},
 				{
@@ -41497,7 +41607,7 @@
 						"brand": "Arab African International Bank",
 						"brand:ar": "\u0627\u0644\u0628\u0646\u0643 \u0627\u0644\u0639\u0631\u0628\u064a \u0627\u0644\u0625\u0641\u0631\u064a\u0642\u064a \u0627\u0644\u062f\u0648\u0644\u064a",
 						"brand:en": "Arab African International Bank",
-						"brand:wikidata": "Q126391861",
+						"brand:wikidata": "Q12184644",
 						"name": "Arab African International Bank",
 						"name:ar": "\u0627\u0644\u0628\u0646\u0643 \u0627\u0644\u0639\u0631\u0628\u064a \u0627\u0644\u0625\u0641\u0631\u064a\u0642\u064a \u0627\u0644\u062f\u0648\u0644\u064a",
 						"name:en": "Arab African International Bank"
@@ -42001,7 +42111,7 @@
 					"tags": {
 						"amenity": "bank",
 						"brand": "Bam",
-						"brand:wikidata": "Q129652114",
+						"brand:wikidata": "Q5718037",
 						"name": "Bam",
 						"official_name": "Banco Agromercantil de Guatemala"
 					}
@@ -46463,6 +46573,27 @@
 					}
 				},
 				{
+					"displayName": "Caixa Rural Galega",
+					"id": "caixaruralgalega-349aaf",
+					"locationSet": {
+						"include": [
+							"es-c.geojson",
+							"es-lu.geojson",
+							"es-or.geojson",
+							"es-po.geojson"
+						]
+					},
+					"matchNames": [
+						"caja rural gallega"
+					],
+					"tags": {
+						"amenity": "bank",
+						"brand": "Caixa Rural Galega",
+						"brand:wikidata": "Q12384941",
+						"name": "Caixa Rural Galega"
+					}
+				},
+				{
 					"displayName": "Caixabank (Espa\u00f1a)",
 					"id": "caixabank-ce59ab",
 					"locationSet": {
@@ -46493,21 +46624,6 @@
 					}
 				},
 				{
-					"displayName": "Caja Rural",
-					"id": "cajarural-ce59ab",
-					"locationSet": {
-						"include": [
-							"es"
-						]
-					},
-					"tags": {
-						"amenity": "bank",
-						"brand": "Caja Rural",
-						"brand:wikidata": "Q3649971",
-						"name": "Caja Rural"
-					}
-				},
-				{
 					"displayName": "Caja Rural de Arag\u00f3n",
 					"id": "cajaruraldearagon-ce59ab",
 					"locationSet": {
@@ -46523,6 +46639,25 @@
 						"brand": "Caja Rural de Arag\u00f3n",
 						"brand:wikidata": "Q5719155",
 						"name": "Caja Rural de Arag\u00f3n"
+					}
+				},
+				{
+					"displayName": "Caja Rural de Asturias",
+					"id": "cajaruraldeasturias-ad89e8",
+					"locationSet": {
+						"include": [
+							"es-o.geojson"
+						]
+					},
+					"tags": {
+						"amenity": "bank",
+						"brand": "Caja Rural de Asturias",
+						"brand:ast": "Caxa Rural d'Asturies",
+						"brand:es": "Caja Rural de Asturias",
+						"brand:wikidata": "Q5739398",
+						"name": "Caja Rural de Asturias",
+						"name:ast": "Caxa Rural d'Asturies",
+						"name:es": "Caja Rural de Asturias"
 					}
 				},
 				{
@@ -49547,11 +49682,13 @@
 						"1st interstate",
 						"1st interstate bancsystem",
 						"1st interstate bank",
-						"first interstate"
+						"first interstate",
+						"first interstate bancsystem",
+						"great western bank"
 					],
 					"tags": {
 						"amenity": "bank",
-						"brand": "First Interstate BancSystem",
+						"brand": "First Interstate Bank",
 						"brand:wikidata": "Q5453107",
 						"name": "First Interstate Bank"
 					}
@@ -49682,21 +49819,6 @@
 						"brand": "First Neighborhood Bank",
 						"brand:wikidata": "Q130383275",
 						"name": "First Neighborhood Bank"
-					}
-				},
-				{
-					"displayName": "First Republic Bank",
-					"id": "firstrepublicbank-ea2e2d",
-					"locationSet": {
-						"include": [
-							"us"
-						]
-					},
-					"tags": {
-						"amenity": "bank",
-						"brand": "First Republic Bank",
-						"brand:wikidata": "Q5453752",
-						"name": "First Republic Bank"
 					}
 				},
 				{
@@ -50264,21 +50386,6 @@
 						"short_name": "GKB",
 						"short_name:de": "GKB",
 						"short_name:it": "BCG"
-					}
-				},
-				{
-					"displayName": "Great Western Bank",
-					"id": "greatwesternbank-ea2e2d",
-					"locationSet": {
-						"include": [
-							"us"
-						]
-					},
-					"tags": {
-						"amenity": "bank",
-						"brand": "Great Western Bank",
-						"brand:wikidata": "Q5600185",
-						"name": "Great Western Bank"
 					}
 				},
 				{
@@ -56148,6 +56255,22 @@
 					}
 				},
 				{
+					"displayName": "Security First Bank (Nebraska and South Dakota)",
+					"id": "securityfirstbank-9d6bb6",
+					"locationSet": {
+						"include": [
+							"us-ne.geojson",
+							"us-sd.geojson"
+						]
+					},
+					"tags": {
+						"amenity": "bank",
+						"brand": "Security First Bank",
+						"brand:wikidata": "Q139972572",
+						"name": "Security First Bank"
+					}
+				},
+				{
 					"displayName": "Security Service Federal Credit Union",
 					"id": "securityservicefederalcreditunion-ea2e2d",
 					"locationSet": {
@@ -56324,6 +56447,25 @@
 						"brand": "SHB",
 						"brand:wikidata": "Q124465825",
 						"name": "SHB"
+					}
+				},
+				{
+					"displayName": "Shinhan Bank",
+					"id": "shinhanbank-ea2e2d",
+					"locationSet": {
+						"include": [
+							"us"
+						]
+					},
+					"tags": {
+						"amenity": "bank",
+						"brand": "Shinhan Bank",
+						"brand:en": "Shinhan Bank",
+						"brand:ko": "\uc2e0\ud55c\uc740\ud589",
+						"brand:wikidata": "Q487230",
+						"name": "Shinhan Bank",
+						"name:en": "Shinhan Bank",
+						"name:ko": "\uc2e0\ud55c\uc740\ud589"
 					}
 				},
 				{
@@ -66433,6 +66575,7 @@
 					"generic": [
 						"^(atm|bank|credit union)$",
 						"^(\u94f6\u884c|\u9280\u884c)$",
+						"^caja rural$",
 						"^cajero automatico bancared$",
 						"^\u0431\u0430\u043d\u043a$",
 						"^\u0628\u0627\u0646\u06a9$"
@@ -68949,6 +69092,22 @@
 						"name": "Donkey Republic",
 						"operator": "Donkey Republic",
 						"operator:type": "private"
+					}
+				},
+				{
+					"displayName": "Dott",
+					"id": "dott-06d22c",
+					"locationSet": {
+						"include": [
+							"001"
+						]
+					},
+					"tags": {
+						"amenity": "bicycle_rental",
+						"bicycle_rental": "docking_station",
+						"brand": "Dott",
+						"brand:wikidata": "Q107463014",
+						"name": "Dott"
 					}
 				},
 				{
@@ -74573,6 +74732,26 @@
 					}
 				},
 				{
+					"displayName": "Baker Hansen",
+					"id": "bakerhansen-d290fd",
+					"locationSet": {
+						"include": [
+							"no"
+						]
+					},
+					"preserveTags": [
+						"^name"
+					],
+					"tags": {
+						"amenity": "cafe",
+						"brand": "Baker Hansen",
+						"brand:wikidata": "Q11960022",
+						"cuisine": "bakery;coffee_shop",
+						"name": "Baker Hansen",
+						"takeaway": "yes"
+					}
+				},
+				{
 					"displayName": "Bakers + Baristas",
 					"id": "bakersbaristas-ff9b1e",
 					"locationSet": {
@@ -77042,6 +77221,23 @@
 					}
 				},
 				{
+					"displayName": "Haferkater",
+					"id": "haferkater-c024da",
+					"locationSet": {
+						"include": [
+							"de"
+						]
+					},
+					"tags": {
+						"amenity": "cafe",
+						"brand": "Haferkater",
+						"brand:wikidata": "Q117306689",
+						"cuisine": "coffee_shop;porridge",
+						"name": "Haferkater",
+						"takeaway": "yes"
+					}
+				},
+				{
 					"displayName": "Happy Lemon",
 					"id": "happylemon-859a55",
 					"locationSet": {
@@ -77610,6 +77806,43 @@
 					}
 				},
 				{
+					"displayName": "Junbi",
+					"id": "junbi-243cad",
+					"locationSet": {
+						"include": [
+							"us"
+						]
+					},
+					"tags": {
+						"amenity": "cafe",
+						"brand": "Junbi",
+						"brand:wikidata": "Q133863594",
+						"cuisine": "tea",
+						"name": "Junbi",
+						"takeaway": "yes"
+					}
+				},
+				{
+					"displayName": "Kaffebrenneriet",
+					"id": "kaffebrenneriet-d290fd",
+					"locationSet": {
+						"include": [
+							"no"
+						]
+					},
+					"preserveTags": [
+						"^name"
+					],
+					"tags": {
+						"amenity": "cafe",
+						"brand": "Kaffebrenneriet",
+						"brand:wikidata": "Q6346093",
+						"cuisine": "coffee_shop",
+						"name": "Kaffebrenneriet",
+						"takeaway": "yes"
+					}
+				},
+				{
 					"displayName": "Kahve D\u00fcnyas\u0131",
 					"id": "kahvedunyasi-9278bc",
 					"locationSet": {
@@ -77793,6 +78026,25 @@
 						"brand:wikidata": "Q2046903",
 						"cuisine": "coffee_shop",
 						"name": "Le Pain Quotidien",
+						"takeaway": "yes"
+					}
+				},
+				{
+					"displayName": "Lollicup",
+					"id": "lollicup-319cac",
+					"locationSet": {
+						"include": [
+							"us-ca.geojson",
+							"us-co.geojson",
+							"us-ut.geojson"
+						]
+					},
+					"tags": {
+						"amenity": "cafe",
+						"brand": "Lollicup",
+						"brand:wikidata": "Q16961135",
+						"cuisine": "bubble_tea",
+						"name": "Lollicup",
 						"takeaway": "yes"
 					}
 				},
@@ -78019,7 +78271,7 @@
 						"amenity": "cafe",
 						"brand": "Matcha Cafe Maiko",
 						"brand:wikidata": "Q113528897",
-						"cuisine": "coffee_shop",
+						"cuisine": "tea",
 						"name": "Matcha Cafe Maiko",
 						"takeaway": "yes"
 					}
@@ -78381,6 +78633,31 @@
 						"brand:wikidata": "Q6944483",
 						"cuisine": "coffee_shop",
 						"name": "Muzz Buzz",
+						"takeaway": "yes"
+					}
+				},
+				{
+					"displayName": "Nana's Green Tea",
+					"id": "nanasgreentea-481368",
+					"locationSet": {
+						"include": [
+							"au",
+							"ca",
+							"sg",
+							"tw",
+							"us"
+						]
+					},
+					"tags": {
+						"amenity": "cafe",
+						"brand": "Nana's Green Tea",
+						"brand:en": "Nana's Green Tea",
+						"brand:ja": "\u30ca\u30ca\u30ba\u30b0\u30ea\u30fc\u30f3\u30c6\u30a3\u30fc",
+						"brand:wikidata": "Q28682440",
+						"cuisine": "tea",
+						"name": "Nana's Green Tea",
+						"name:en": "Nana's Green Tea",
+						"name:ja": "\u30ca\u30ca\u30ba\u30b0\u30ea\u30fc\u30f3\u30c6\u30a3\u30fc",
 						"takeaway": "yes"
 					}
 				},
@@ -79636,10 +79913,20 @@
 				},
 				{
 					"displayName": "Tealive",
-					"id": "tealive-2aa1ef",
+					"id": "tealive-66d1a3",
 					"locationSet": {
 						"include": [
-							"my"
+							"ae",
+							"bn",
+							"ca",
+							"in",
+							"kh",
+							"mm",
+							"mu",
+							"my",
+							"ph",
+							"sg",
+							"vn"
 						]
 					},
 					"tags": {
@@ -79944,6 +80231,7 @@
 					"tags": {
 						"amenity": "cafe",
 						"brand": "The Italian Coffee Company",
+						"brand:wikidata": "Q126896645",
 						"cuisine": "coffee_shop",
 						"name": "The Italian Coffee Company",
 						"takeaway": "yes"
@@ -80358,6 +80646,7 @@
 					"tags": {
 						"amenity": "cafe",
 						"brand": "Vivari",
+						"brand:wikidata": "Q139549831",
 						"cuisine": "coffee_shop",
 						"name": "Vivari",
 						"takeaway": "yes"
@@ -93967,6 +94256,7 @@
 						"brand:wikidata": "Q139679401",
 						"cuisine": "burger",
 						"name": "Bioburger",
+						"organic": "only",
 						"takeaway": "yes"
 					}
 				},
@@ -104330,6 +104620,24 @@
 					}
 				},
 				{
+					"displayName": "R\u014dti Modern Mediterranean",
+					"id": "rotimodernmediterranean-e4cf42",
+					"locationSet": {
+						"include": [
+							"gb-eng",
+							"us"
+						]
+					},
+					"tags": {
+						"amenity": "fast_food",
+						"brand": "R\u014dti Modern Mediterranean",
+						"brand:wikidata": "Q137217049",
+						"cuisine": "mediterranean",
+						"name": "R\u014dti Modern Mediterranean",
+						"takeaway": "yes"
+					}
+				},
+				{
 					"displayName": "Roy Rogers",
 					"id": "royrogers-4d2ff4",
 					"locationSet": {
@@ -112726,6 +113034,21 @@
 					}
 				},
 				{
+					"displayName": "7Sette",
+					"id": "7sette-e8f712",
+					"locationSet": {
+						"include": [
+							"it"
+						]
+					},
+					"tags": {
+						"amenity": "fuel",
+						"brand": "7Sette",
+						"brand:wikidata": "Q139764897",
+						"name": "7Sette"
+					}
+				},
+				{
 					"displayName": "8 \u00e0 Huit",
 					"id": "8ahuit-3772a0",
 					"locationSet": {
@@ -116082,6 +116405,21 @@
 					}
 				},
 				{
+					"displayName": "Flaga",
+					"id": "flaga-45c895",
+					"locationSet": {
+						"include": [
+							"cz"
+						]
+					},
+					"tags": {
+						"amenity": "fuel",
+						"brand": "Flaga",
+						"brand:wikidata": "Q135843213",
+						"name": "Flaga"
+					}
+				},
+				{
 					"displayName": "Flash",
 					"id": "flash-9021ca",
 					"locationSet": {
@@ -118029,6 +118367,27 @@
 					}
 				},
 				{
+					"displayName": "Love's Alternative Energy",
+					"id": "lovesalternativeenergy-337af2",
+					"locationSet": {
+						"include": [
+							"ca",
+							"us"
+						]
+					},
+					"matchNames": [
+						"trillium cng",
+						"trillium usa, gain clean fuel cng"
+					],
+					"tags": {
+						"amenity": "fuel",
+						"brand": "Love's Alternative Energy",
+						"brand:wikidata": "Q139895750",
+						"fuel:cng": "yes",
+						"name": "Love's Alternative Energy"
+					}
+				},
+				{
 					"displayName": "Lukoil",
 					"id": "lukoil-4cd09c",
 					"locationSet": {
@@ -119752,6 +120111,21 @@
 						"brand": "Prim",
 						"brand:wikidata": "Q58218055",
 						"name": "Prim"
+					}
+				},
+				{
+					"displayName": "Primagas",
+					"id": "primagas-45c895",
+					"locationSet": {
+						"include": [
+							"cz"
+						]
+					},
+					"tags": {
+						"amenity": "fuel",
+						"brand": "Primagas",
+						"brand:wikidata": "Q54935547",
+						"name": "Primagas"
 					}
 				},
 				{
@@ -121726,6 +122100,21 @@
 						"brand": "Tom Thumb",
 						"brand:wikidata": "Q7817826",
 						"name": "Tom Thumb"
+					}
+				},
+				{
+					"displayName": "Tomegas",
+					"id": "tomegas-45c895",
+					"locationSet": {
+						"include": [
+							"cz"
+						]
+					},
+					"tags": {
+						"amenity": "fuel",
+						"brand": "Tomegas",
+						"brand:wikidata": "Q133257590",
+						"name": "Tomegas"
 					}
 				},
 				{
@@ -127603,6 +127992,20 @@
 						"amenity": "kindergarten",
 						"brand": "Diakonie",
 						"brand:wikidata": "Q126501"
+					}
+				},
+				{
+					"displayName": "Espira",
+					"id": "espira-87cca0",
+					"locationSet": {
+						"include": [
+							"no"
+						]
+					},
+					"tags": {
+						"amenity": "kindergarten",
+						"brand": "Espira",
+						"brand:wikidata": "Q21592512"
 					}
 				},
 				{
@@ -150689,6 +151092,23 @@
 					}
 				},
 				{
+					"displayName": "La Pizza de Nico",
+					"id": "lapizzadenico-dee615",
+					"locationSet": {
+						"include": [
+							"fr"
+						]
+					},
+					"tags": {
+						"amenity": "restaurant",
+						"brand": "La Pizza de Nico",
+						"brand:wikidata": "Q139917217",
+						"cuisine": "pizza",
+						"name": "La Pizza de Nico",
+						"takeaway": "yes"
+					}
+				},
+				{
 					"displayName": "La Place",
 					"id": "laplace-179420",
 					"locationSet": {
@@ -154438,13 +154858,12 @@
 				},
 				{
 					"displayName": "Sibuya",
-					"id": "sibuya-8b30b3",
+					"id": "sibuya-eac336",
 					"locationSet": {
 						"include": [
-							"q16390686",
-							"q228",
-							"q2915956",
-							"q5765"
+							"ad",
+							"es",
+							"pt"
 						]
 					},
 					"tags": {
@@ -155466,6 +155885,22 @@
 					}
 				},
 				{
+					"displayName": "The Kickin' Crab",
+					"id": "thekickincrab-96af40",
+					"locationSet": {
+						"include": [
+							"us"
+						]
+					},
+					"tags": {
+						"amenity": "restaurant",
+						"brand": "The Kickin' Crab",
+						"brand:wikidata": "Q124366383",
+						"cuisine": "seafood",
+						"name": "The Kickin' Crab"
+					}
+				},
+				{
 					"displayName": "The Melting Pot",
 					"id": "themeltingpot-96af40",
 					"locationSet": {
@@ -155622,6 +156057,53 @@
 						"brand:wikidata": "Q7801833",
 						"cuisine": "mexican",
 						"name": "Tijuana Flats"
+					}
+				},
+				{
+					"displayName": "Tim Ho Wan",
+					"id": "timhowan-5497f7",
+					"locationSet": {
+						"include": [
+							"au",
+							"jp",
+							"kr",
+							"ph",
+							"sg",
+							"us",
+							"vn"
+						]
+					},
+					"tags": {
+						"amenity": "restaurant",
+						"brand": "Tim Ho Wan",
+						"brand:en": "Tim Ho Wan",
+						"brand:wikidata": "Q11153709",
+						"brand:zh": "\u6dfb\u597d\u904b",
+						"cuisine": "dim_sum",
+						"name": "Tim Ho Wan",
+						"name:en": "Tim Ho Wan",
+						"name:zh": "\u6dfb\u597d\u904b"
+					}
+				},
+				{
+					"displayName": "Tim Ho Wan \u6dfb\u597d\u904b",
+					"id": "timhowan-edf541",
+					"locationSet": {
+						"include": [
+							"hk",
+							"mo"
+						]
+					},
+					"tags": {
+						"amenity": "restaurant",
+						"brand": "Tim Ho Wan \u6dfb\u597d\u904b",
+						"brand:en": "Tim Ho Wan",
+						"brand:wikidata": "Q11153709",
+						"brand:zh": "\u6dfb\u597d\u904b",
+						"cuisine": "dim_sum",
+						"name": "Tim Ho Wan \u6dfb\u597d\u904b",
+						"name:en": "Tim Ho Wan",
+						"name:zh": "\u6dfb\u597d\u904b"
 					}
 				},
 				{
@@ -159070,6 +159552,31 @@
 						"name": "\u6dae\u4e43\u8449",
 						"name:en": "Syabuyo",
 						"name:zh": "\u6dae\u4e43\u8449"
+					}
+				},
+				{
+					"displayName": "\u6dfb\u597d\u904b",
+					"id": "timhowan-46d384",
+					"locationSet": {
+						"exclude": [
+							"hk",
+							"mo"
+						],
+						"include": [
+							"cn",
+							"tw"
+						]
+					},
+					"tags": {
+						"amenity": "restaurant",
+						"brand": "\u6dfb\u597d\u904b",
+						"brand:en": "Tim Ho Wan",
+						"brand:wikidata": "Q11153709",
+						"brand:zh": "\u6dfb\u597d\u904b",
+						"cuisine": "dim_sum",
+						"name": "\u6dfb\u597d\u904b",
+						"name:en": "Tim Ho Wan",
+						"name:zh": "\u6dfb\u597d\u904b"
 					}
 				},
 				{
@@ -162740,7 +163247,7 @@
 						"brand:en": "Greenway",
 						"brand:ka": "\u10d2\u10e0\u10d8\u10dc\u10d5\u10d4\u10d8",
 						"brand:ru": "\u0413\u0440\u0438\u043d\u0432\u0435\u0439",
-						"brand:wikidata": "Q134735986",
+						"brand:wikidata": "Q59843664",
 						"name": "\u10d2\u10e0\u10d8\u10dc\u10d5\u10d4\u10d8",
 						"name:en": "Greenway",
 						"name:ka": "\u10d2\u10e0\u10d8\u10dc\u10d5\u10d4\u10d8",
@@ -164851,22 +165358,6 @@
 					}
 				},
 				{
-					"displayName": "Zona Azul",
-					"id": "zonaazul-9a306d",
-					"locationSet": {
-						"include": [
-							"es"
-						]
-					},
-					"tags": {
-						"amenity": "vending_machine",
-						"brand": "Zona Azul",
-						"brand:wikidata": "Q6052214",
-						"name": "Zona Azul",
-						"vending": "parking_tickets"
-					}
-				},
-				{
 					"displayName": "\u0410\u0440\u0442\u0435\u0437\u0438\u0430\u043d\u0441\u043a\u0430\u044f \u0432\u043e\u0434\u0430",
 					"id": "6cc3c0-eb9a2c",
 					"locationSet": {
@@ -165588,6 +166079,7 @@
 						"^parqu\u00edmetro$",
 						"^taromatas$",
 						"^zigarettenautomat$",
+						"^zona azul$",
 						"^\u81ea\u8ca9\u6a5f$"
 					]
 				},
@@ -199493,6 +199985,25 @@
 					}
 				},
 				{
+					"displayName": "Fast Escova",
+					"id": "fastescova-afbef9",
+					"locationSet": {
+						"include": [
+							"br"
+						]
+					},
+					"matchTags": [
+						"leisure/tanning_salon",
+						"shop/hairdresser"
+					],
+					"tags": {
+						"brand": "Fast Escova",
+						"brand:wikidata": "Q139851332",
+						"name": "Fast Escova",
+						"shop": "beauty"
+					}
+				},
+				{
 					"displayName": "G Point",
 					"id": "gpoint-ca09a7",
 					"locationSet": {
@@ -199662,6 +200173,21 @@
 						"brand": "Milan Laser Hair Removal",
 						"brand:wikidata": "Q133042646",
 						"name": "Milan Laser Hair Removal",
+						"shop": "beauty"
+					}
+				},
+				{
+					"displayName": "My Salon Suite",
+					"id": "mysalonsuite-cc0daa",
+					"locationSet": {
+						"include": [
+							"us"
+						]
+					},
+					"tags": {
+						"brand": "My Salon Suite",
+						"brand:wikidata": "Q126909004",
+						"name": "My Salon Suite",
 						"shop": "beauty"
 					}
 				},
@@ -202550,6 +203076,21 @@
 						"brand": "GoldBet",
 						"brand:wikidata": "Q119972678",
 						"name": "GoldBet",
+						"shop": "bookmaker"
+					}
+				},
+				{
+					"displayName": "inbet",
+					"id": "inbet-2c18db",
+					"locationSet": {
+						"include": [
+							"bg"
+						]
+					},
+					"tags": {
+						"brand": "inbet",
+						"brand:wikidata": "Q114053810",
+						"name": "inbet",
 						"shop": "bookmaker"
 					}
 				},
@@ -209760,6 +210301,7 @@
 					"tags": {
 						"brand": "Interstate Batteries",
 						"brand:wikidata": "Q12060773",
+						"car_parts": "battery",
 						"name": "Interstate Batteries",
 						"shop": "car_parts"
 					}
@@ -218869,7 +219411,7 @@
 					}
 				},
 				{
-					"displayName": "Amazing red",
+					"displayName": "Amazing Red",
 					"id": "amazingred-7b6907",
 					"locationSet": {
 						"include": [
@@ -218877,8 +219419,9 @@
 						]
 					},
 					"tags": {
-						"brand": "Amazing red",
-						"name": "Amazing red",
+						"brand": "Amazing Red",
+						"brand:wikidata": "Q139816885",
+						"name": "Amazing Red",
 						"shop": "clothes"
 					}
 				},
@@ -221327,15 +221870,18 @@
 				},
 				{
 					"displayName": "Charuel",
-					"id": "charuel-fddf70",
+					"id": "charuel-99f5b9",
 					"locationSet": {
 						"include": [
 							"az",
-							"ru"
+							"kz",
+							"ru",
+							"uz"
 						]
 					},
 					"tags": {
 						"brand": "Charuel",
+						"brand:wikidata": "Q139816894",
 						"name": "Charuel",
 						"shop": "clothes"
 					}
@@ -224818,6 +225364,7 @@
 					},
 					"tags": {
 						"brand": "Henderson",
+						"brand:wikidata": "Q139817040",
 						"name": "Henderson",
 						"shop": "clothes"
 					}
@@ -224846,7 +225393,7 @@
 						]
 					},
 					"tags": {
-						"brand": "Hering Kids",
+						"brand": "Hering",
 						"brand:wikidata": "Q5119055",
 						"clothes": "children",
 						"name": "Hering Kids",
@@ -226045,6 +226592,7 @@
 					},
 					"tags": {
 						"brand": "Kanzler",
+						"brand:wikidata": "Q139817047",
 						"name": "Kanzler",
 						"shop": "clothes"
 					}
@@ -229346,7 +229894,7 @@
 					},
 					"tags": {
 						"brand": "ONLY",
-						"brand:wikidata": "Q61799370",
+						"brand:wikidata": "Q12329792",
 						"name": "ONLY",
 						"shop": "clothes"
 					}
@@ -239865,6 +240413,29 @@
 					}
 				},
 				{
+					"displayName": "Deli de Luca",
+					"id": "delideluca-2da37b",
+					"locationSet": {
+						"include": [
+							"no"
+						]
+					},
+					"matchTags": [
+						"amenity/fast_food",
+						"amenity/restaurant",
+						"shop/deli"
+					],
+					"preserveTags": [
+						"^name"
+					],
+					"tags": {
+						"brand": "Deli de Luca",
+						"brand:wikidata": "Q11965047",
+						"name": "Deli de Luca",
+						"shop": "convenience"
+					}
+				},
+				{
 					"displayName": "Delikatesy Centrum",
 					"id": "delikatesycentrum-95f41b",
 					"locationSet": {
@@ -246831,6 +247402,30 @@
 					}
 				},
 				{
+					"displayName": "\u0410\u0422\u0411-\u041c\u0430\u0440\u043a\u0435\u0442",
+					"id": "atbmarket-023e9c",
+					"locationSet": {
+						"include": [
+							"ua"
+						]
+					},
+					"matchNames": [
+						"atb",
+						"\u0430\u0442\u0431",
+						"\u0442\u043e\u0432 \"\u0430\u0442\u0431-\u043c\u0430\u0440\u043a\u0435\u0442\""
+					],
+					"tags": {
+						"brand": "\u0410\u0422\u0411-\u041c\u0430\u0440\u043a\u0435\u0442",
+						"brand:en": "ATB-Market",
+						"brand:uk": "\u0410\u0422\u0411-\u041c\u0430\u0440\u043a\u0435\u0442",
+						"brand:wikidata": "Q4054103",
+						"name": "\u0410\u0422\u0411-\u041c\u0430\u0440\u043a\u0435\u0442",
+						"name:en": "ATB-Market",
+						"name:uk": "\u0410\u0422\u0411-\u041c\u0430\u0440\u043a\u0435\u0442",
+						"shop": "convenience"
+					}
+				},
+				{
 					"displayName": "\u0411\u0430\u0434\u044c\u043e\u0440\u0438\u0439",
 					"id": "5bf142-023e9c",
 					"locationSet": {
@@ -247728,6 +248323,27 @@
 					"tags": {
 						"brand": "\u041b\u0438\u043b\u0438\u044f",
 						"name": "\u041b\u0438\u043b\u0438\u044f",
+						"shop": "convenience"
+					}
+				},
+				{
+					"displayName": "\u041b\u043e\u0442\u041e\u041a",
+					"id": "587825-023e9c",
+					"locationSet": {
+						"include": [
+							"ua"
+						]
+					},
+					"matchNames": [
+						"lotok"
+					],
+					"matchTags": [
+						"shop/supermarket"
+					],
+					"tags": {
+						"brand": "\u041b\u043e\u0442\u041e\u041a",
+						"brand:wikidata": "Q117670659",
+						"name": "\u041b\u043e\u0442\u041e\u041a",
 						"shop": "convenience"
 					}
 				},
@@ -268500,6 +269116,7 @@
 						"brand": "Botanic",
 						"brand:wikidata": "Q2911642",
 						"name": "Botanic",
+						"organic": "yes",
 						"shop": "garden_centre"
 					}
 				},
@@ -274080,6 +274697,24 @@
 						"brand": "Pillow Talk",
 						"brand:wikidata": "Q120648495",
 						"name": "Pillow Talk",
+						"shop": "household_linen"
+					}
+				},
+				{
+					"displayName": "Princess",
+					"id": "princess-84d058",
+					"locationSet": {
+						"include": [
+							"no"
+						]
+					},
+					"preserveTags": [
+						"^name"
+					],
+					"tags": {
+						"brand": "Princess",
+						"brand:wikidata": "Q127790786",
+						"name": "Princess",
 						"shop": "household_linen"
 					}
 				},
@@ -279785,6 +280420,24 @@
 						"brand": "Superkeukens",
 						"brand:wikidata": "Q124339554",
 						"name": "Superkeukens",
+						"shop": "kitchen"
+					}
+				},
+				{
+					"displayName": "Tilbords",
+					"id": "tilbords-17151f",
+					"locationSet": {
+						"include": [
+							"no"
+						]
+					},
+					"matchTags": [
+						"shop/houseware"
+					],
+					"tags": {
+						"brand": "Tilbords",
+						"brand:wikidata": "Q19392507",
+						"name": "Tilbords",
 						"shop": "kitchen"
 					}
 				},
@@ -287161,6 +287814,21 @@
 						"brand:short": "Boots",
 						"brand:wikidata": "Q4944037",
 						"name": "Boots Opticians",
+						"shop": "optician"
+					}
+				},
+				{
+					"displayName": "Brilleland",
+					"id": "brilleland-4ee896",
+					"locationSet": {
+						"include": [
+							"no"
+						]
+					},
+					"tags": {
+						"brand": "Brilleland",
+						"brand:wikidata": "Q11962280",
+						"name": "Brilleland",
 						"shop": "optician"
 					}
 				},
@@ -300124,6 +300792,27 @@
 					}
 				},
 				{
+					"displayName": "Anton Sport",
+					"id": "antonsport-6faf2d",
+					"locationSet": {
+						"include": [
+							"no"
+						]
+					},
+					"matchTags": [
+						"shop/bicycle"
+					],
+					"preserveTags": [
+						"^name"
+					],
+					"tags": {
+						"brand": "Anton Sport",
+						"brand:wikidata": "Q11958427",
+						"name": "Anton Sport",
+						"shop": "sports"
+					}
+				},
+				{
 					"displayName": "Arei Outdoor Gear",
 					"id": "areioutdoorgear-f9c896",
 					"locationSet": {
@@ -304541,6 +305230,7 @@
 						"brand": "Bio C' Bon",
 						"brand:wikidata": "Q54312551",
 						"name": "Bio C' Bon",
+						"organic": "only",
 						"shop": "supermarket"
 					}
 				},
@@ -309267,6 +309957,25 @@
 					}
 				},
 				{
+					"displayName": "Kazyon Market \u0643\u0627\u0632\u064a\u0648\u0646 \u0645\u0627\u0631\u0643\u062a\u200f",
+					"id": "kazyonmarket-dc016e",
+					"locationSet": {
+						"include": [
+							"ma"
+						]
+					},
+					"tags": {
+						"brand": "Kazyon Market \u0643\u0627\u0632\u064a\u0648\u0646 \u0645\u0627\u0631\u0643\u062a",
+						"brand:ar": "\u0643\u0627\u0632\u064a\u0648\u0646 \u0645\u0627\u0631\u0643\u062a",
+						"brand:fr": "Kazyon Market",
+						"brand:wikidata": "Q139891834",
+						"name": "Kazyon Market \u0643\u0627\u0632\u064a\u0648\u0646 \u0645\u0627\u0631\u0643\u062a",
+						"name:ar": "\u0643\u0627\u0632\u064a\u0648\u0646 \u0645\u0627\u0631\u0643\u062a",
+						"name:fr": "Kazyon Market",
+						"shop": "supermarket"
+					}
+				},
+				{
 					"displayName": "Ketal",
 					"id": "ketal-cbfbb4",
 					"locationSet": {
@@ -309582,6 +310291,7 @@
 						"brand": "L'Eau Vive",
 						"brand:wikidata": "Q89200423",
 						"name": "L'Eau Vive",
+						"organic": "only",
 						"shop": "supermarket"
 					}
 				},
@@ -310190,6 +310900,22 @@
 					}
 				},
 				{
+					"displayName": "Marcel & fils",
+					"id": "marcelandfils-c16b1c",
+					"locationSet": {
+						"include": [
+							"fr"
+						]
+					},
+					"tags": {
+						"brand": "Marcel & fils",
+						"brand:wikidata": "Q125022585",
+						"name": "Marcel & fils",
+						"organic": "only",
+						"shop": "supermarket"
+					}
+				},
+				{
 					"displayName": "March\u00e9 Adonis",
 					"id": "marcheadonis-76454b",
 					"locationSet": {
@@ -310237,6 +310963,25 @@
 						"name": "Mariano's Fresh Market",
 						"shop": "supermarket",
 						"short_name": "Mariano's"
+					}
+				},
+				{
+					"displayName": "Marjane City \u0645\u0631\u062c\u0627\u0646 \u0633\u064a\u062a\u064a",
+					"id": "marjanecity-dc016e",
+					"locationSet": {
+						"include": [
+							"ma"
+						]
+					},
+					"tags": {
+						"brand": "Marjane City \u0645\u0631\u062c\u0627\u0646 \u0633\u064a\u062a\u064a",
+						"brand:ar": "\u0645\u0631\u062c\u0627\u0646 \u0633\u064a\u062a\u064a",
+						"brand:fr": "Marjane City",
+						"brand:wikidata": "Q136333353",
+						"name": "Marjane City \u0645\u0631\u062c\u0627\u0646 \u0633\u064a\u062a\u064a",
+						"name:ar": "\u0645\u0631\u062c\u0627\u0646 \u0633\u064a\u062a\u064a",
+						"name:fr": "Marjane City",
+						"shop": "supermarket"
 					}
 				},
 				{
@@ -311663,6 +312408,7 @@
 						"brand": "Naturalia",
 						"brand:wikidata": "Q3337081",
 						"name": "Naturalia",
+						"organic": "yes",
 						"shop": "supermarket"
 					}
 				},
@@ -311694,6 +312440,22 @@
 						"brand": "Nature's Basket",
 						"brand:wikidata": "Q28174237",
 						"name": "Nature's Basket",
+						"shop": "supermarket"
+					}
+				},
+				{
+					"displayName": "natur\u00e9O",
+					"id": "natureo-c16b1c",
+					"locationSet": {
+						"include": [
+							"fr"
+						]
+					},
+					"tags": {
+						"brand": "natur\u00e9O",
+						"brand:wikidata": "Q6981018",
+						"name": "natur\u00e9O",
+						"organic": "only",
 						"shop": "supermarket"
 					}
 				},
@@ -312239,11 +313001,10 @@
 				},
 				{
 					"displayName": "P\u00e3o de A\u00e7\u00facar",
-					"id": "paodeacucar-14dbfa",
+					"id": "paodeacucar-20f2a8",
 					"locationSet": {
 						"include": [
-							"br",
-							"pt"
+							"br"
 						]
 					},
 					"tags": {
@@ -313629,6 +314390,7 @@
 						"brand": "Sheng Siong",
 						"brand:wikidata": "Q3481878",
 						"name": "Sheng Siong",
+						"name:zh": "\u6607\u677e\u8d85\u5e02",
 						"shop": "supermarket"
 					}
 				},
@@ -314298,46 +315060,19 @@
 					}
 				},
 				{
-					"displayName": "Supeco (Espa\u00f1a)",
-					"id": "supeco-0513f1",
+					"displayName": "Supeco",
+					"id": "supeco-4a1a88",
 					"locationSet": {
 						"include": [
-							"es"
-						]
-					},
-					"tags": {
-						"brand": "Supeco",
-						"brand:wikidata": "Q110067041",
-						"name": "Supeco",
-						"shop": "supermarket"
-					}
-				},
-				{
-					"displayName": "Supeco (France)",
-					"id": "supeco-94a8a9",
-					"locationSet": {
-						"include": [
-							"fx"
-						]
-					},
-					"tags": {
-						"brand": "Supeco",
-						"brand:wikidata": "Q110067293",
-						"name": "Supeco",
-						"shop": "supermarket"
-					}
-				},
-				{
-					"displayName": "Supeco (Rom\u00e2nia)",
-					"id": "supeco-62a473",
-					"locationSet": {
-						"include": [
+							"es",
+							"fx",
+							"ma",
 							"ro"
 						]
 					},
 					"tags": {
 						"brand": "Supeco",
-						"brand:wikidata": "Q110066889",
+						"brand:wikidata": "Q110067293",
 						"name": "Supeco",
 						"shop": "supermarket"
 					}
@@ -316514,9 +317249,6 @@
 						"\u0441\u0443\u043f\u0435\u0440\u043c\u0430\u0440\u043a\u0435\u0442 \u0430\u0442\u0431",
 						"\u0442\u043e\u0432 \"\u0430\u0442\u0431-\u043c\u0430\u0440\u043a\u0435\u0442\""
 					],
-					"matchTags": [
-						"shop/convenience"
-					],
 					"tags": {
 						"brand": "\u0410\u0422\u0411-\u041c\u0430\u0440\u043a\u0435\u0442",
 						"brand:en": "ATB-Market",
@@ -317142,24 +317874,6 @@
 					}
 				},
 				{
-					"displayName": "\u041a\u0432\u0430\u0440\u0442\u0430\u043b",
-					"id": "212655-94881c",
-					"locationSet": {
-						"include": [
-							"ua"
-						]
-					},
-					"matchNames": [
-						"kvartal"
-					],
-					"tags": {
-						"brand": "\u041a\u0432\u0430\u0440\u0442\u0430\u043b",
-						"brand:wikidata": "Q25446563",
-						"name": "\u041a\u0432\u0430\u0440\u0442\u0430\u043b",
-						"shop": "supermarket"
-					}
-				},
-				{
 					"displayName": "\u041a\u0438\u0440\u043e\u0432\u0441\u043a\u0438\u0439",
 					"id": "87ac35-d5eaac",
 					"locationSet": {
@@ -317303,24 +318017,6 @@
 						"name": "Lidl",
 						"name:sr": "\u041b\u0438\u0434\u043b",
 						"name:sr-Latn": "Lidl",
-						"shop": "supermarket"
-					}
-				},
-				{
-					"displayName": "\u041b\u043e\u0442\u041e\u041a",
-					"id": "587825-94881c",
-					"locationSet": {
-						"include": [
-							"ua"
-						]
-					},
-					"matchNames": [
-						"lotok"
-					],
-					"tags": {
-						"brand": "\u041b\u043e\u0442\u041e\u041a",
-						"brand:wikidata": "Q117670659",
-						"name": "\u041b\u043e\u0442\u041e\u041a",
 						"shop": "supermarket"
 					}
 				},
@@ -318891,7 +319587,7 @@
 				},
 				{
 					"displayName": "\ub86f\ub370\uc288\ud37c",
-					"id": "87a10a-12b833",
+					"id": "lottesuper-12b833",
 					"locationSet": {
 						"include": [
 							"kr"
@@ -318899,16 +319595,18 @@
 					},
 					"tags": {
 						"brand": "\ub86f\ub370\uc288\ud37c",
+						"brand:en": "Lotte Super",
 						"brand:ko": "\ub86f\ub370\uc288\ud37c",
 						"brand:wikidata": "Q12594199",
 						"name": "\ub86f\ub370\uc288\ud37c",
+						"name:en": "Lotte Super",
 						"name:ko": "\ub86f\ub370\uc288\ud37c",
 						"shop": "supermarket"
 					}
 				},
 				{
 					"displayName": "\uc6b0\ub9ac\ub9c8\ud2b8",
-					"id": "ee59eb-12b833",
+					"id": "woorimart-12b833",
 					"locationSet": {
 						"include": [
 							"kr"
@@ -318916,8 +319614,10 @@
 					},
 					"tags": {
 						"brand": "\uc6b0\ub9ac\ub9c8\ud2b8",
+						"brand:en": "Woori Mart",
 						"brand:ko": "\uc6b0\ub9ac\ub9c8\ud2b8",
 						"name": "\uc6b0\ub9ac\ub9c8\ud2b8",
+						"name:en": "Woori Mart",
 						"name:ko": "\uc6b0\ub9ac\ub9c8\ud2b8",
 						"shop": "supermarket"
 					}
@@ -318936,6 +319636,7 @@
 						"brand:ko": "\ud558\ub098\ub85c\ub9c8\ud2b8",
 						"brand:wikidata": "Q12590611",
 						"name": "\ud558\ub098\ub85c\ub9c8\ud2b8",
+						"name:en": "Hanaro Mart",
 						"name:ko": "\ud558\ub098\ub85c\ub9c8\ud2b8",
 						"shop": "supermarket"
 					}
@@ -339577,6 +340278,21 @@
 					}
 				},
 				{
+					"displayName": "Postillion Hotels",
+					"id": "postillionhotels-a4f814",
+					"locationSet": {
+						"include": [
+							"nl"
+						]
+					},
+					"tags": {
+						"brand": "Postillion Hotels",
+						"brand:wikidata": "Q4754837",
+						"name": "Postillion Hotels",
+						"tourism": "hotel"
+					}
+				},
+				{
 					"displayName": "Pousadas de Portugal",
 					"id": "pousadasdeportugal-599262",
 					"locationSet": {
@@ -345820,7 +346536,8 @@
 					},
 					"matchNames": [
 						"great britain",
-						"uk"
+						"uk",
+						"union flag"
 					],
 					"tags": {
 						"country": "GB",
@@ -356970,7 +357687,7 @@
 					"tags": {
 						"amenity": "charging_station",
 						"operator": "Acea Energia",
-						"operator:wikidata": "Q113465154"
+						"operator:wikidata": "Q3604235"
 					}
 				},
 				{
@@ -371909,7 +372626,8 @@
 					"tags": {
 						"amenity": "college",
 						"operator": "Dunamare onderwijs",
-						"operator:type": "private"
+						"operator:type": "private",
+						"operator:wikidata": "Q139555308"
 					}
 				},
 				{
@@ -372765,7 +373483,7 @@
 						"amenity": "community_centre",
 						"operator": "City of Los Angeles",
 						"operator:type": "government",
-						"operator:wikidata": "Q65"
+						"operator:wikidata": "Q5589234"
 					}
 				},
 				{
@@ -388685,6 +389403,21 @@
 					}
 				},
 				{
+					"displayName": "Ayuntamiento de Valladolid",
+					"id": "ayuntamientodevalladolid-e633b6",
+					"locationSet": {
+						"include": [
+							"es-va.geojson"
+						]
+					},
+					"tags": {
+						"amenity": "kindergarten",
+						"operator": "Ayuntamiento de Valladolid",
+						"operator:type": "government",
+						"operator:wikidata": "Q8210810"
+					}
+				},
+				{
 					"displayName": "Bayerisches Rotes Kreuz",
 					"id": "bayerischesroteskreuz-fd062c",
 					"locationSet": {
@@ -392533,6 +393266,21 @@
 					}
 				},
 				{
+					"displayName": "Boston Public Library",
+					"id": "bostonpubliclibrary-6c4c1b",
+					"locationSet": {
+						"include": [
+							"us-ma.geojson"
+						]
+					},
+					"tags": {
+						"amenity": "library",
+						"operator": "Boston Public Library",
+						"operator:type": "public",
+						"operator:wikidata": "Q894583"
+					}
+				},
+				{
 					"displayName": "Bournemouth, Christchurch and Poole Council",
 					"id": "bournemouthchristchurchandpoolecouncil-1a7c11",
 					"locationSet": {
@@ -392988,6 +393736,7 @@
 					"tags": {
 						"amenity": "library",
 						"operator": "Cornwall Council",
+						"operator:en": "Cornwall Council",
 						"operator:kw": "Konsel Kernow",
 						"operator:type": "government",
 						"operator:wikidata": "Q3774189"
@@ -396344,6 +397093,7 @@
 					"tags": {
 						"amenity": "parking",
 						"operator": "Cornwall Council",
+						"operator:en": "Cornwall Council",
 						"operator:kw": "Konsel Kernow",
 						"operator:type": "government",
 						"operator:wikidata": "Q3774189"
@@ -437737,6 +438487,8 @@
 					"tags": {
 						"amenity": "school",
 						"operator": "Cornwall Council",
+						"operator:en": "Cornwall Council",
+						"operator:kw": "Konsel Kernow",
 						"operator:type": "government",
 						"operator:wikidata": "Q3774189"
 					}
@@ -446598,6 +447350,25 @@
 						"operator": "Governor Generoso South District",
 						"operator:type": "government",
 						"operator:wikidata": "Q130491373"
+					}
+				},
+				{
+					"displayName": "Grace Schools",
+					"id": "graceschools-26e9df",
+					"locationSet": {
+						"include": [
+							"gb"
+						]
+					},
+					"matchNames": [
+						"diocese of ely multi-academy trust",
+						"the diocese of ely multi-academy trust"
+					],
+					"tags": {
+						"amenity": "school",
+						"operator": "Grace Schools",
+						"operator:type": "private",
+						"operator:wikidata": "Q121704464"
 					}
 				},
 				{
@@ -464670,25 +465441,6 @@
 					}
 				},
 				{
-					"displayName": "Our Lady of The Magnificat Multi-Academy Company",
-					"id": "ourladyofthemagnificatmultiacademycompany-7a837c",
-					"locationSet": {
-						"include": [
-							"gb-eng"
-						]
-					},
-					"matchNames": [
-						"our lady of the magnificat",
-						"our lady of the magnificat multi-academy"
-					],
-					"tags": {
-						"amenity": "school",
-						"operator": "Our Lady of The Magnificat Multi-Academy Company",
-						"operator:type": "private",
-						"operator:wikidata": "Q122616302"
-					}
-				},
-				{
 					"displayName": "Outwood Grange Academies Trust",
 					"id": "outwoodgrangeacademiestrust-26e9df",
 					"locationSet": {
@@ -478174,6 +478926,26 @@
 					}
 				},
 				{
+					"displayName": "St Raphael The Archangel Catholic Multi-Academy Trust",
+					"id": "straphaelthearchangelcatholicmultiacademytrust-7a837c",
+					"locationSet": {
+						"include": [
+							"gb-eng"
+						]
+					},
+					"matchNames": [
+						"our lady of the magnificat",
+						"our lady of the magnificat multi-academy",
+						"our lady of the magnificat multi-academy company"
+					],
+					"tags": {
+						"amenity": "school",
+						"operator": "St Raphael The Archangel Catholic Multi-Academy Trust",
+						"operator:type": "private",
+						"operator:wikidata": "Q122616302"
+					}
+				},
+				{
 					"displayName": "St Teresa of Calcutta Catholic Academy Trust",
 					"id": "stteresaofcalcuttacatholicacademytrust-7a837c",
 					"locationSet": {
@@ -481899,25 +482671,6 @@
 						"operator": "The Diocese of Coventry Multi-Academy Trust",
 						"operator:type": "private",
 						"operator:wikidata": "Q122616261"
-					}
-				},
-				{
-					"displayName": "The Diocese of Ely Multi-Academy Trust",
-					"id": "thedioceseofelymultiacademytrust-26e9df",
-					"locationSet": {
-						"include": [
-							"gb"
-						]
-					},
-					"matchNames": [
-						"diocese of ely multi-academy trust"
-					],
-					"tags": {
-						"amenity": "school",
-						"operator": "The Diocese of Ely Multi-Academy Trust",
-						"operator:short": "DEMAT",
-						"operator:type": "private",
-						"operator:wikidata": "Q121704464"
 					}
 				},
 				{
@@ -496167,7 +496920,7 @@
 						"brand:wikidata": "Q48797419",
 						"operator": "City of Portland",
 						"operator:type": "government",
-						"operator:wikidata": "Q6106",
+						"operator:wikidata": "Q5589293",
 						"toilets:disposal": "flush"
 					}
 				},
@@ -497640,6 +498393,22 @@
 						"operator:short": "\u010cD",
 						"operator:type": "public",
 						"operator:wikidata": "Q304944",
+						"vending": "public_transport_tickets"
+					}
+				},
+				{
+					"displayName": "Ferrocarrils de la Generalitat de Catalunya",
+					"id": "ferrocarrilsdelageneralitatdecatalunya-d94bff",
+					"locationSet": {
+						"include": [
+							"es"
+						]
+					},
+					"tags": {
+						"amenity": "vending_machine",
+						"operator": "Ferrocarrils de la Generalitat de Catalunya",
+						"operator:short": "FGC",
+						"operator:wikidata": "Q83819",
 						"vending": "public_transport_tickets"
 					}
 				},
@@ -512674,6 +513443,21 @@
 					}
 				},
 				{
+					"displayName": "Hillsborough County Conservation and Environmental Lands Management",
+					"id": "hillsboroughcountyconservationandenvironmentallandsmanagement-611b25",
+					"locationSet": {
+						"include": [
+							"us-fl.geojson"
+						]
+					},
+					"tags": {
+						"leisure": "nature_reserve",
+						"operator": "Hillsborough County Conservation and Environmental Lands Management",
+						"operator:type": "government",
+						"operator:wikidata": "Q139916297"
+					}
+				},
+				{
 					"displayName": "Johannesburg City Parks and Zoo",
 					"id": "johannesburgcityparksandzoo-e7313b",
 					"locationSet": {
@@ -513282,6 +514066,22 @@
 						"operator": "Barnet Council",
 						"operator:type": "government",
 						"operator:wikidata": "Q4861611"
+					}
+				},
+				{
+					"displayName": "Bartlett Park District",
+					"fromTemplate": true,
+					"id": "bartlettparkdistrict-6b40ef",
+					"locationSet": {
+						"include": [
+							"us-il.geojson"
+						]
+					},
+					"tags": {
+						"leisure": "nature_reserve",
+						"operator": "Bartlett Park District",
+						"operator:type": "public",
+						"operator:wikidata": "Q139913917"
 					}
 				},
 				{
@@ -514692,7 +515492,7 @@
 						"leisure": "nature_reserve",
 						"operator": "City of Cleveland",
 						"operator:type": "government",
-						"operator:wikidata": "Q37320"
+						"operator:wikidata": "Q139385923"
 					}
 				},
 				{
@@ -514788,7 +515588,7 @@
 						"leisure": "nature_reserve",
 						"operator": "City of Coquitlam",
 						"operator:type": "government",
-						"operator:wikidata": "Q643215"
+						"operator:wikidata": "Q139888158"
 					}
 				},
 				{
@@ -515686,7 +516486,7 @@
 						"leisure": "nature_reserve",
 						"operator": "City of Jacksonville",
 						"operator:type": "government",
-						"operator:wikidata": "Q16568"
+						"operator:wikidata": "Q6503164"
 					}
 				},
 				{
@@ -518294,15 +519094,17 @@
 				{
 					"displayName": "Elk Grove Park District",
 					"fromTemplate": true,
-					"id": "elkgroveparkdistrict-0d1563",
+					"id": "elkgroveparkdistrict-6b40ef",
 					"locationSet": {
 						"include": [
-							"001"
+							"us-il.geojson"
 						]
 					},
 					"tags": {
 						"leisure": "nature_reserve",
-						"operator": "Elk Grove Park District"
+						"operator": "Elk Grove Park District",
+						"operator:type": "public",
+						"operator:wikidata": "Q139913214"
 					}
 				},
 				{
@@ -518891,6 +519693,22 @@
 					}
 				},
 				{
+					"displayName": "Hanover Park Park District",
+					"fromTemplate": true,
+					"id": "hanoverparkparkdistrict-6b40ef",
+					"locationSet": {
+						"include": [
+							"us-il.geojson"
+						]
+					},
+					"tags": {
+						"leisure": "nature_reserve",
+						"operator": "Hanover Park Park District",
+						"operator:type": "public",
+						"operator:wikidata": "Q139903164"
+					}
+				},
+				{
 					"displayName": "Hanover Township",
 					"fromTemplate": true,
 					"id": "hanovertownship-bec98d",
@@ -519045,22 +519863,23 @@
 					}
 				},
 				{
-					"displayName": "Hillsborough County (Florida)",
+					"displayName": "Hillsborough County Parks and Recreation Department",
 					"fromTemplate": true,
-					"id": "hillsboroughcounty-611b25",
+					"id": "hillsboroughcountyparksandrecreationdepartment-611b25",
 					"locationSet": {
 						"include": [
 							"us-fl.geojson"
 						]
 					},
 					"matchNames": [
+						"hillsborough county",
 						"hillsborough county parks, receration and conservation department"
 					],
 					"tags": {
 						"leisure": "nature_reserve",
-						"operator": "Hillsborough County",
+						"operator": "Hillsborough County Parks and Recreation Department",
 						"operator:type": "government",
-						"operator:wikidata": "Q488874"
+						"operator:wikidata": "Q139916268"
 					}
 				},
 				{
@@ -525464,6 +526283,21 @@
 					}
 				},
 				{
+					"displayName": "Bartlett Park District",
+					"id": "bartlettparkdistrict-17eabc",
+					"locationSet": {
+						"include": [
+							"us-il.geojson"
+						]
+					},
+					"tags": {
+						"leisure": "park",
+						"operator": "Bartlett Park District",
+						"operator:type": "public",
+						"operator:wikidata": "Q139913917"
+					}
+				},
+				{
 					"displayName": "Batavia Park District",
 					"id": "bataviaparkdistrict-17eabc",
 					"locationSet": {
@@ -526786,7 +527620,7 @@
 						"leisure": "park",
 						"operator": "City of Cleveland",
 						"operator:type": "government",
-						"operator:wikidata": "Q37320"
+						"operator:wikidata": "Q139385923"
 					}
 				},
 				{
@@ -526876,7 +527710,7 @@
 						"leisure": "park",
 						"operator": "City of Coquitlam",
 						"operator:type": "government",
-						"operator:wikidata": "Q643215"
+						"operator:wikidata": "Q139888158"
 					}
 				},
 				{
@@ -527718,7 +528552,7 @@
 						"leisure": "park",
 						"operator": "City of Jacksonville",
 						"operator:type": "government",
-						"operator:wikidata": "Q16568"
+						"operator:wikidata": "Q6503164"
 					}
 				},
 				{
@@ -530166,15 +531000,17 @@
 				},
 				{
 					"displayName": "Elk Grove Park District",
-					"id": "elkgroveparkdistrict-15b72d",
+					"id": "elkgroveparkdistrict-17eabc",
 					"locationSet": {
 						"include": [
-							"001"
+							"us-il.geojson"
 						]
 					},
 					"tags": {
 						"leisure": "park",
-						"operator": "Elk Grove Park District"
+						"operator": "Elk Grove Park District",
+						"operator:type": "public",
+						"operator:wikidata": "Q139913214"
 					}
 				},
 				{
@@ -530727,6 +531563,21 @@
 					}
 				},
 				{
+					"displayName": "Hanover Park Park District",
+					"id": "hanoverparkparkdistrict-17eabc",
+					"locationSet": {
+						"include": [
+							"us-il.geojson"
+						]
+					},
+					"tags": {
+						"leisure": "park",
+						"operator": "Hanover Park Park District",
+						"operator:type": "public",
+						"operator:wikidata": "Q139903164"
+					}
+				},
+				{
 					"displayName": "Hanover Township",
 					"id": "hanovertownship-dc67ca",
 					"locationSet": {
@@ -530872,21 +531723,22 @@
 					}
 				},
 				{
-					"displayName": "Hillsborough County (Florida)",
-					"id": "hillsboroughcounty-38b713",
+					"displayName": "Hillsborough County Parks and Recreation Department",
+					"id": "hillsboroughcountyparksandrecreationdepartment-38b713",
 					"locationSet": {
 						"include": [
 							"us-fl.geojson"
 						]
 					},
 					"matchNames": [
+						"hillsborough county",
 						"hillsborough county parks, receration and conservation department"
 					],
 					"tags": {
 						"leisure": "park",
-						"operator": "Hillsborough County",
+						"operator": "Hillsborough County Parks and Recreation Department",
 						"operator:type": "government",
-						"operator:wikidata": "Q488874"
+						"operator:wikidata": "Q139916268"
 					}
 				},
 				{
@@ -538342,7 +539194,7 @@
 					"tags": {
 						"man_made": "charge_point",
 						"operator": "Acea Energia",
-						"operator:wikidata": "Q113465154"
+						"operator:wikidata": "Q3604235"
 					}
 				},
 				{
@@ -578709,7 +579561,7 @@
 					"tags": {
 						"man_made": "surveillance",
 						"operator": "Broward County",
-						"operator:wikidata": "Q494624"
+						"operator:wikidata": "Q139439366"
 					}
 				},
 				{
@@ -599310,6 +600162,21 @@
 						"office": "government",
 						"operator": "Ayuntamiento de Santa Cruz de Tenerife",
 						"operator:wikidata": "Q5714931"
+					}
+				},
+				{
+					"displayName": "Ayuntamiento de Valladolid",
+					"id": "ayuntamientodevalladolid-a8d5ed",
+					"locationSet": {
+						"include": [
+							"es-va.geojson"
+						]
+					},
+					"tags": {
+						"office": "government",
+						"operator": "Ayuntamiento de Valladolid",
+						"operator:type": "government",
+						"operator:wikidata": "Q8210810"
 					}
 				},
 				{
@@ -751089,10 +751956,10 @@
 				{
 					"displayName": "CyRide",
 					"fromTemplate": true,
-					"id": "cyride-f7d4fb",
+					"id": "cyride-eab26d",
 					"locationSet": {
 						"include": [
-							"us"
+							"us-ia.geojson"
 						]
 					},
 					"tags": {
@@ -751291,10 +752158,10 @@
 				{
 					"displayName": "DCTA",
 					"fromTemplate": true,
-					"id": "dentoncountytransportationauthority-f7d4fb",
+					"id": "dentoncountytransportationauthority-85ae9e",
 					"locationSet": {
 						"include": [
-							"us"
+							"us-tx.geojson"
 						]
 					},
 					"tags": {
@@ -753247,10 +754114,10 @@
 				{
 					"displayName": "Foraneo",
 					"fromTemplate": true,
-					"id": "foraneo-147fb6",
+					"id": "foraneo-e21d06",
 					"locationSet": {
 						"include": [
-							"001"
+							"mx"
 						]
 					},
 					"tags": {
@@ -755298,15 +756165,17 @@
 				{
 					"displayName": "Integrovan\u00fd dopravn\u00fd syst\u00e9m Plus",
 					"fromTemplate": true,
-					"id": "integrovanydopravnysystemplus-147fb6",
+					"id": "integrovanydopravnysystemplus-a116ce",
 					"locationSet": {
 						"include": [
-							"001"
+							"cz",
+							"sk"
 						]
 					},
 					"tags": {
 						"highway": "bus_stop",
-						"network": "Integrovan\u00fd dopravn\u00fd syst\u00e9m Plus"
+						"network": "Integrovan\u00fd dopravn\u00fd syst\u00e9m Plus",
+						"network:wikidata": "Q105957236"
 					}
 				},
 				{
@@ -756353,10 +757222,10 @@
 				{
 					"displayName": "Kocaeli Otob\u00fcsleri",
 					"fromTemplate": true,
-					"id": "kocaeliotobusleri-147fb6",
+					"id": "kocaeliotobusleri-9b428f",
 					"locationSet": {
 						"include": [
-							"001"
+							"tr"
 						]
 					},
 					"tags": {
@@ -757072,10 +757941,10 @@
 				{
 					"displayName": "Le Fil",
 					"fromTemplate": true,
-					"id": "lefil-147fb6",
+					"id": "lefil-db7894",
 					"locationSet": {
 						"include": [
-							"001"
+							"fx"
 						]
 					},
 					"tags": {
@@ -757959,10 +758828,10 @@
 				{
 					"displayName": "LTFRB PUB",
 					"fromTemplate": true,
-					"id": "ltfrbpub-147fb6",
+					"id": "ltfrbpub-07dab3",
 					"locationSet": {
 						"include": [
-							"001"
+							"ph"
 						]
 					},
 					"tags": {
@@ -757973,10 +758842,10 @@
 				{
 					"displayName": "LTFRB PUJ",
 					"fromTemplate": true,
-					"id": "ltfrbpuj-147fb6",
+					"id": "ltfrbpuj-07dab3",
 					"locationSet": {
 						"include": [
-							"001"
+							"ph"
 						]
 					},
 					"tags": {
@@ -762237,15 +763106,16 @@
 				{
 					"displayName": "NSW TrainLink",
 					"fromTemplate": true,
-					"id": "nswtrainlink-147fb6",
+					"id": "nswtrainlink-5e6177",
 					"locationSet": {
 						"include": [
-							"001"
+							"au"
 						]
 					},
 					"tags": {
 						"highway": "bus_stop",
-						"network": "NSW TrainLink"
+						"network": "NSW TrainLink",
+						"network:wikidata": "Q124606117"
 					}
 				},
 				{
@@ -771578,6 +772448,8 @@
 					"tags": {
 						"highway": "bus_stop",
 						"network": "Transport for Cornwall",
+						"network:en": "Transport for Cornwall",
+						"network:kw": "Karyans rag Kernow",
 						"network:wikidata": "Q117290050"
 					}
 				},
@@ -776397,15 +777269,17 @@
 				{
 					"displayName": "Zarz\u0105d Transportu Metropolitalnego",
 					"fromTemplate": true,
-					"id": "zarzadtransportumetropolitalnego-147fb6",
+					"id": "zarzadtransportumetropolitalnego-ad52c2",
 					"locationSet": {
 						"include": [
-							"001"
+							"pl"
 						]
 					},
 					"tags": {
 						"highway": "bus_stop",
-						"network": "Zarz\u0105d Transportu Metropolitalnego"
+						"network": "Zarz\u0105d Transportu Metropolitalnego",
+						"network:short": "ZTM",
+						"network:wikidata": "Q48862619"
 					}
 				},
 				{
@@ -785722,6 +786596,36 @@
 						"railway": "halt",
 						"train": "yes"
 					}
+				},
+				{
+					"displayName": "\u0423\u043a\u0440\u0437\u0430\u043b\u0456\u0437\u043d\u0438\u0446\u044f",
+					"fromTemplate": true,
+					"id": "ukrainianrailways-77c3d1",
+					"locationSet": {
+						"include": [
+							"ua"
+						]
+					},
+					"tags": {
+						"network": "\u0423\u043a\u0440\u0437\u0430\u043b\u0456\u0437\u043d\u0438\u0446\u044f",
+						"network:en": "Ukrainian Railways",
+						"network:short": "\u0423\u0417",
+						"network:short:uk": "\u0423\u0417",
+						"network:short:uk-Latn": "UZ",
+						"network:uk": "\u0423\u043a\u0440\u0437\u0430\u043b\u0456\u0437\u043d\u0438\u0446\u044f",
+						"network:uk-Latn": "Ukrzaliznytsia",
+						"network:wikidata": "Q923337",
+						"operator": "\u0423\u043a\u0440\u0437\u0430\u043b\u0456\u0437\u043d\u0438\u0446\u044f",
+						"operator:en": "Ukrainian Railways",
+						"operator:short": "\u0423\u0417",
+						"operator:short:uk": "\u0423\u0417",
+						"operator:short:uk-Latn": "UZ",
+						"operator:uk": "\u0423\u043a\u0440\u0437\u0430\u043b\u0456\u0437\u043d\u0438\u0446\u044f",
+						"operator:uk-Latn": "Ukrzaliznytsia",
+						"operator:wikidata": "Q923337",
+						"railway": "halt",
+						"train": "yes"
+					}
 				}
 			],
 			"properties": {
@@ -785747,7 +786651,8 @@
 						"integrovanaregionalnidopravakralovehradeckehoapardubickehokraje",
 						"integrovanydopravnisystemjihomoravskehokraje",
 						"integrovanydopravnisystemolomouckehokraje",
-						"prazskaintegrovanadoprava"
+						"prazskaintegrovanadoprava",
+						"ukrainianrailways"
 					],
 					"templateSource": "transit/route/train",
 					"templateTags": {
@@ -786327,7 +787232,6 @@
 						"operator:wikidata": "Q2476154",
 						"public_transport": "station",
 						"railway": "station",
-						"service": "commuter",
 						"train": "yes"
 					}
 				},
@@ -799771,10 +800675,10 @@
 				},
 				{
 					"displayName": "CyRide",
-					"id": "cyride-a21cc9",
+					"id": "cyride-3c4d25",
 					"locationSet": {
 						"include": [
-							"us"
+							"us-ia.geojson"
 						]
 					},
 					"tags": {
@@ -799960,10 +800864,10 @@
 				},
 				{
 					"displayName": "DCTA",
-					"id": "dentoncountytransportationauthority-a21cc9",
+					"id": "dentoncountytransportationauthority-071d6c",
 					"locationSet": {
 						"include": [
-							"us"
+							"us-tx.geojson"
 						]
 					},
 					"tags": {
@@ -801792,10 +802696,10 @@
 				},
 				{
 					"displayName": "Foraneo",
-					"id": "foraneo-a45453",
+					"id": "foraneo-7ed7e0",
 					"locationSet": {
 						"include": [
-							"001"
+							"mx"
 						]
 					},
 					"tags": {
@@ -803714,14 +804618,16 @@
 				},
 				{
 					"displayName": "Integrovan\u00fd dopravn\u00fd syst\u00e9m Plus",
-					"id": "integrovanydopravnysystemplus-a45453",
+					"id": "integrovanydopravnysystemplus-8ddd1e",
 					"locationSet": {
 						"include": [
-							"001"
+							"cz",
+							"sk"
 						]
 					},
 					"tags": {
 						"network": "Integrovan\u00fd dopravn\u00fd syst\u00e9m Plus",
+						"network:wikidata": "Q105957236",
 						"route": "bus"
 					}
 				},
@@ -804700,10 +805606,10 @@
 				},
 				{
 					"displayName": "Kocaeli Otob\u00fcsleri",
-					"id": "kocaeliotobusleri-a45453",
+					"id": "kocaeliotobusleri-8150d4",
 					"locationSet": {
 						"include": [
-							"001"
+							"tr"
 						]
 					},
 					"tags": {
@@ -805371,10 +806277,10 @@
 				},
 				{
 					"displayName": "Le Fil",
-					"id": "lefil-a45453",
+					"id": "lefil-add5eb",
 					"locationSet": {
 						"include": [
-							"001"
+							"fx"
 						]
 					},
 					"tags": {
@@ -806205,10 +807111,10 @@
 				},
 				{
 					"displayName": "LTFRB PUB",
-					"id": "ltfrbpub-a45453",
+					"id": "ltfrbpub-3785bf",
 					"locationSet": {
 						"include": [
-							"001"
+							"ph"
 						]
 					},
 					"tags": {
@@ -806218,10 +807124,10 @@
 				},
 				{
 					"displayName": "LTFRB PUJ",
-					"id": "ltfrbpuj-a45453",
+					"id": "ltfrbpuj-3785bf",
 					"locationSet": {
 						"include": [
-							"001"
+							"ph"
 						]
 					},
 					"tags": {
@@ -810225,14 +811131,15 @@
 				},
 				{
 					"displayName": "NSW TrainLink",
-					"id": "nswtrainlink-a45453",
+					"id": "nswtrainlink-95a292",
 					"locationSet": {
 						"include": [
-							"001"
+							"au"
 						]
 					},
 					"tags": {
 						"network": "NSW TrainLink",
+						"network:wikidata": "Q124606117",
 						"route": "bus"
 					}
 				},
@@ -818995,6 +819902,8 @@
 					},
 					"tags": {
 						"network": "Transport for Cornwall",
+						"network:en": "Transport for Cornwall",
+						"network:kw": "Karyans rag Kernow",
 						"network:wikidata": "Q117290050",
 						"route": "bus"
 					}
@@ -823516,14 +824425,16 @@
 				},
 				{
 					"displayName": "Zarz\u0105d Transportu Metropolitalnego",
-					"id": "zarzadtransportumetropolitalnego-a45453",
+					"id": "zarzadtransportumetropolitalnego-9340cc",
 					"locationSet": {
 						"include": [
-							"001"
+							"pl"
 						]
 					},
 					"tags": {
 						"network": "Zarz\u0105d Transportu Metropolitalnego",
+						"network:short": "ZTM",
+						"network:wikidata": "Q48862619",
 						"route": "bus"
 					}
 				},
@@ -833190,8 +834101,7 @@
 						"network:wikidata": "Q1054798",
 						"operator": "Renfe",
 						"operator:wikidata": "Q2476154",
-						"route": "train",
-						"service": "commuter"
+						"route": "train"
 					}
 				},
 				{
